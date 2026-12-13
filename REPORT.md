@@ -207,8 +207,9 @@ interference, consistent with Price et al. It does not identify the transmitter.
 - T4 searches only ±2 days and 12 scans; P20-02 shows a recurrence can come weeks later.
 - 22 of 59 candidates were not scored: 18 with no public data found by our queries, 3 not run (T21-01/02: TESS rawspec files index
   slowly over HTTP; G21-08 is Parkes and was not set up), and P24-06, whose public cadence our catalog missed (A7). Their literature-only
-  verdicts are weak. T4 is a ±3 kHz window around the predicted frequency, and different target names need not mean independent
-  directions (GJ412A is 0.007° from P24-01's GJ412B and supplies its 11.7 maximum).
+  verdicts are weak. T4 searches a window of 1 kHz plus the expected drift around the predicted frequency, at most ±3 kHz (±1 kHz for the
+  P24-01 scans), and different target names need not mean independent directions (GJ412A is 0.007° from P24-01's GJ412B and gives
+  11.7 there, next to the 11.8 maximum from HIP53160).
 - Phase 2 is not validated. Its sample was 33 random storage slices of HIP-target L-band cadences from 2016–2019; 90 of its 198 windows
   are rev 1A files. With 0 of 9 gate injections recovered, the 95% upper bound on recovery is about 34%.
 - Single-dish ON–OFF only; no new observations.

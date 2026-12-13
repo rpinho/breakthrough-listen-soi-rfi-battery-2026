@@ -55,4 +55,4 @@ The standard BL pipeline, as we ran it, missed every injected signal of our ON-o
 
 - "We re-checked published Breakthrough Listen signals of interest with one battery written down before the data. 26 of the 28 with
   a nearby hit triggered an interference indicator; the other two were already called interference by their authors."
-- "As we ran it, the standard pipeline missed every injected signal of our ON-only grid at setigen S/N 8 to 25. That limits what our re-search with it can say."
+- "As we ran it, the standard pipeline missed every injected signal of our ON-only grid (run A) at setigen S/N 8 to 25. That limits what our re-search with it can say."

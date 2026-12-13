@@ -154,7 +154,8 @@ are disclosed as post-outcome corrections; the first scorecard is kept in the gi
    filters scans by receiver before matching the date, so it discarded a same-day GBT cadence (AGBT17A_999_44, scans 0038–0043) whose
    coverage, 1797.9–2802.8 MHz, includes the signal. It was not scored. The scorecard now gives P24-06 data_status
    PUBLIC_DATA_NOT_SCORED with a note; its literature-only verdict (UNEXPLAINED, flag NOT_RUN) is unchanged. The referee's exploratory
-   peaks are not used. Unscored accounting: 18 no public data found, 3 not run, 1 missed.
+   peaks are not used. Unscored accounting: 18 no public data found, 3 not run, 1 missed. The bundled `data/cadences.json` is
+   left as it was produced (P24-06 there is NO_MATCHING_SCAN), so the replay stays exact; the correction is applied in `src/verdict.py`.
 2. Added the observed/Earth drift ratio column (`drift_ratio_obs_over_earth`) promised by A2.
 3. Reproduction instructions now separate the exact replay (bundled catalog, the 36 scored ordinary IDs plus BLC1) from a rerun of
    `catalog.py`, which would build refilled Parkes pools.

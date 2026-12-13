@@ -1,3 +1,34 @@
+commit 9c5b8672a41bb10e4662e858b56eb9f0657a3416
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:29:47-05:00
+
+    v1.0.1: text fixes from the round-3 confirmation pass
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ FREEZE_AMENDMENTS.md           |  3 ++-
+ LAUNCH_FACTS.md                |  2 +-
+ PRIOR_ART.md                   |  2 +-
+ REPORT.md                      |  5 +++--
+ referee/round3_response.md     |  2 +-
+ referee/round4_confirmation.md | 18 ++++++++++++++++++
+ 6 files changed, 26 insertions(+), 6 deletions(-)
+
+commit 68f994ea22b2c9f0520ea13e533b3fb25912cfef
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:27:11-05:00
+
+    release: DOI 10.5281/zenodo.25146704, receipt, status
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ LAUNCH_FACTS.md         |  2 +-
+ README.md               |  2 ++
+ STATUS.md               |  9 +++------
+ tools/zenodo_deposit.py | 38 ++++++++++++++++++++++++++++++++++++++
+ zenodo_receipt.json     |  7 +++++++
+ 5 files changed, 51 insertions(+), 7 deletions(-)
+
 commit 0d76f59968852a2c5dcb00b5581996f087a6ad55
 Author: seti_radio_1213 lane <lane@localhost>
 Date:   2026-12-13T02:24:02-05:00

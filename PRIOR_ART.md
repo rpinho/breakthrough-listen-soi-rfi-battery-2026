@@ -48,7 +48,7 @@ not proof of absence.
 
 ## Best public method and what we add
 - Best public baseline for the Ma SOIs: Margot 2023 (5/8 RFI) and Phuderoso (6/8 RFI). We re-measure their
-  signals with BL's standard turboSETI pipeline and compare where our verdicts agree (REPORT §6); this is not a reproduction of
+  signals with BL's standard turboSETI pipeline and compare where our verdicts agree (REPORT §4); this is not a reproduction of
   their methods.
 - What this lane can add: one battery committed to git before candidate data (a local history, not a public
   timestamped registration), applied the same way across selected families (Ma, BLC1, survey event tables), including the Enriquez/Price/Traas events one by one;
