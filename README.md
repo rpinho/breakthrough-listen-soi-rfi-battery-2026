@@ -1,6 +1,6 @@
 # Breakthrough Listen signals of interest, re-checked with one RFI battery written down before the data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146704.svg)](https://doi.org/10.5281/zenodo.25146704)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146703.svg)](https://doi.org/10.5281/zenodo.25146703)
 
 The question: when the same frozen set of interference tests is applied to the published Breakthrough Listen signals of interest that
 have public data, what is left?
