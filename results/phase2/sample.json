@@ -1,0 +1,4988 @@
+[
+ {
+  "win_id": "P2-01",
+  "target": "HIP76375",
+  "chunk": 256,
+  "f_center": 1174.8046875,
+  "scans": [
+   {
+    "target": "HIP76375",
+    "mjd": 57584.146828703706,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_12687_Hip76375_0057.gpuspec.0000.h5",
+    "md5sum": "34a24a4132f574a65ec5c3015ba12b11",
+    "ra": 233.9829166667,
+    "decl": 39.8311102778
+   },
+   {
+    "target": "HIP75198",
+    "mjd": 57584.150821759256,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_13031_Hip75198_0058.gpuspec.0000.h5",
+    "md5sum": "a3afd9f823306eada054f6f469a48a75",
+    "ra": 230.5,
+    "decl": 42.0954994444
+   },
+   {
+    "target": "HIP76375",
+    "mjd": 57584.15479166667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_13374_Hip76375_0059.gpuspec.0000.h5",
+    "md5sum": "eb0371ebb09065ca3934523cd8ceb4ca",
+    "ra": 233.9829166667,
+    "decl": 39.83111
+   },
+   {
+    "target": "HIP75428",
+    "mjd": 57584.15881944444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_13723_Hip75428_0060.gpuspec.0000.h5",
+    "md5sum": "3cd974381fb0e38bc2937723db0412c2",
+    "ra": 231.1520875,
+    "decl": 43.3109702778
+   },
+   {
+    "target": "HIP76375",
+    "mjd": 57584.1628587963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_14071_Hip76375_0061.gpuspec.0000.h5",
+    "md5sum": "0142a2bfa293403537cbfaec30e40671",
+    "ra": 233.9829166667,
+    "decl": 39.83111
+   },
+   {
+    "target": "HIP75536",
+    "mjd": 57584.16685185185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_14416_Hip75536_0062.gpuspec.0000.h5",
+    "md5sum": "75ecf0211910b49a493246a07463ab90",
+    "ra": 231.47333,
+    "decl": 42.19308
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP72389",
+    "mjd": 57584.14229166666,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_12295_Hip72389_0056.gpuspec.0000.h5",
+    "md5sum": "8eefc33da5448c3d79ec85a8e8560dd7",
+    "ra": 222.0083375,
+    "decl": 56.1592277778
+   },
+   {
+    "target": "HIP73005",
+    "mjd": 57584.13837962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_11956_Hip73005_0055.gpuspec.0000.h5",
+    "md5sum": "3a1388362b03e2fd1990bde218991a24",
+    "ra": 223.7874958333,
+    "decl": 53.6822202778
+   },
+   {
+    "target": "HIP72152",
+    "mjd": 57584.13454861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_11625_Hip72152_0054.gpuspec.0000.h5",
+    "md5sum": "8afd782a3dabf4a454313bd436112ff6",
+    "ra": 221.3725,
+    "decl": 54.9513869444
+   },
+   {
+    "target": "HIP73005",
+    "mjd": 57584.13071759259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_11295_Hip73005_0053.gpuspec.0000.h5",
+    "md5sum": "51b1e6c9eb72d8166cb047eb1810ec27",
+    "ra": 223.7874958333,
+    "decl": 53.6822222222
+   },
+   {
+    "target": "HIP71896",
+    "mjd": 57584.12677083333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_10954_Hip71896_0052.gpuspec.0000.h5",
+    "md5sum": "abd84be7b8db1b8ba8e5bb2dd246b8f1",
+    "ra": 220.5808333333,
+    "decl": 56.522275
+   },
+   {
+    "target": "HIP73005",
+    "mjd": 57584.12283564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_10614_Hip73005_0051.gpuspec.0000.h5",
+    "md5sum": "f214554b591dbb353d5fdde812e2f3ab",
+    "ra": 223.7875,
+    "decl": 53.6822202778
+   },
+   {
+    "target": "HIP73715",
+    "mjd": 57584.11824074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_10217_Hip73715_0050.gpuspec.0000.h5",
+    "md5sum": "5a0b073d423141847b8bb813676a5411",
+    "ra": 226.0250208333,
+    "decl": 77.3718086111
+   },
+   {
+    "target": "HIP72607",
+    "mjd": 57584.11430555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_09876_Hip72607_0049.gpuspec.0000.h5",
+    "md5sum": "f767d96b63a9cc67b8e75bca694ed042",
+    "ra": 222.6758208333,
+    "decl": 74.155275
+   },
+   {
+    "target": "HIP73047",
+    "mjd": 57584.110439814816,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_09542_Hip73047_0048.gpuspec.0000.h5",
+    "md5sum": "2df532e41a608e6b4e11641d447f7682",
+    "ra": 223.9328958333,
+    "decl": 76.3066372222
+   },
+   {
+    "target": "HIP72607",
+    "mjd": 57584.1065625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_09208_Hip72607_0047.gpuspec.0000.h5",
+    "md5sum": "1edb9f68739636ac36f26e16f10fb4c3",
+    "ra": 222.6758166667,
+    "decl": 74.1552725
+   },
+   {
+    "target": "HIP72307",
+    "mjd": 57584.10275462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_08878_Hip72307_0046.gpuspec.0000.h5",
+    "md5sum": "ebaacc5cb5b4fbd0284f24b05d179e6e",
+    "ra": 221.7924916667,
+    "decl": 76.0422472222
+   },
+   {
+    "target": "HIP72607",
+    "mjd": 57584.09892361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_238/holding/spliced_blc0001020304050607_guppi_57584_08548_Hip72607_0045.gpuspec.0000.h5",
+    "md5sum": "6f9bde3aeccd114ee04c720777d39a8e",
+    "ra": 222.675825,
+    "decl": 74.1552744444
+   }
+  ]
+ },
+ {
+  "win_id": "P2-02",
+  "target": "HIP10416",
+  "chunk": 248,
+  "f_center": 1187.4191843719027,
+  "scans": [
+   {
+    "target": "HIP10416",
+    "mjd": 57525.64726851852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_55925_HIP10416_0003.gpuspec.0000.h5",
+    "md5sum": "bbb238b2299195bcd5a15dcf6d47e540",
+    "ra": 33.5562291667,
+    "decl": -3.0416658333
+   },
+   {
+    "target": "HIP9545",
+    "mjd": 57525.6512037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_56265_HIP9545_0004.gpuspec.0000.h5",
+    "md5sum": "83e007db42f102886604d37c15615b99",
+    "ra": 30.666675,
+    "decl": -1.0533277778
+   },
+   {
+    "target": "HIP10416",
+    "mjd": 57525.65513888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_56605_HIP10416_0005.gpuspec.0000.h5",
+    "md5sum": "ba86fba6a996291be007a4dd2e86e765",
+    "ra": 33.5562291667,
+    "decl": -3.0416619444
+   },
+   {
+    "target": "HIP9563",
+    "mjd": 57525.65908564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_56945_HIP9563_0006.gpuspec.0000.h5",
+    "md5sum": "5cecb8f74c17e58d00ec6c5146322e7f",
+    "ra": 30.7166541667,
+    "decl": -2.3002827778
+   },
+   {
+    "target": "HIP10416",
+    "mjd": 57525.66302083333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_57285_HIP10416_0007.gpuspec.0000.h5",
+    "md5sum": "bce989b2a7e90c7001e9cd68f01b52eb",
+    "ra": 33.5562416667,
+    "decl": -3.0416655556
+   },
+   {
+    "target": "HIP9566",
+    "mjd": 57525.666967592595,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_57626_HIP9566_0008.gpuspec.0000.h5",
+    "md5sum": "063de7a8b35f0b11439617967db2e2ba",
+    "ra": 30.7249875,
+    "decl": -0.8038916667
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP11000",
+    "mjd": 57525.6709837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_57974_HIP11000_0009.gpuspec.0000.h5",
+    "md5sum": "4ea5c795f08f14aeefe89c43032cbdff",
+    "ra": 35.4362458333,
+    "decl": -5.7986127778
+   },
+   {
+    "target": "DIAG_PSR_J0034-0721",
+    "mjd": 57525.64271990741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_55531_DIAG_PSR_J0034-0721_0002.gpuspec.0000.h5",
+    "md5sum": "2756e918adfb98e49dac437b6fa17e4a",
+    "ra": 8.53665,
+    "decl": -7.31306
+   },
+   {
+    "target": "HIP10208",
+    "mjd": 57525.67491898148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_58313_HIP10208_0010.gpuspec.0000.h5",
+    "md5sum": "bcb011297061d37840de6402a194c2f8",
+    "ra": 32.8249916667,
+    "decl": -5.0355544444
+   },
+   {
+    "target": "DIAG_PSR_J0034-0721",
+    "mjd": 57525.63586805556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_54939_DIAG_PSR_J0034-0721_0002.gpuspec.0000.h5",
+    "md5sum": "23d985cd14c7c9e4e052e11da1baabc1",
+    "ra": 8.53667,
+    "decl": -7.31306
+   },
+   {
+    "target": "HIP11000",
+    "mjd": 57525.67884259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_58652_HIP11000_0011.gpuspec.0000.h5",
+    "md5sum": "30efc777bb28c9ce321da62e5cee82cb",
+    "ra": 35.43625,
+    "decl": -5.7986144444
+   },
+   {
+    "target": "HIP10252",
+    "mjd": 57525.682754629626,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_58991_HIP10252_0012.gpuspec.0000.h5",
+    "md5sum": "5e2d4fd151bbf952dc02f7d5c744a9c2",
+    "ra": 32.970825,
+    "decl": -4.3136144444
+   },
+   {
+    "target": "HIP11000",
+    "mjd": 57525.686689814815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_59330_HIP11000_0013.gpuspec.0000.h5",
+    "md5sum": "c559b9e6729021035165f2a502913d30",
+    "ra": 35.4362458333,
+    "decl": -5.7986108333
+   },
+   {
+    "target": "HIP10360",
+    "mjd": 57525.6905787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_59666_HIP10360_0014.gpuspec.0000.h5",
+    "md5sum": "bf0ec1b7f0a82c3abaaaf99081590c99",
+    "ra": 33.3875,
+    "decl": -8.9252786111
+   },
+   {
+    "target": "HIP11029",
+    "mjd": 57525.69446759259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_60002_HIP11029_0015.gpuspec.0000.h5",
+    "md5sum": "a2ce8dce0eb3a0343f5727c6a1cdb7a1",
+    "ra": 35.5066583333,
+    "decl": -9.9
+   },
+   {
+    "target": "HIP10167",
+    "mjd": 57525.6990625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_60400_HIP10167_0016.gpuspec.0000.h5",
+    "md5sum": "1feb9048ca20af0eda97e6ae0d20e915",
+    "ra": 32.6875,
+    "decl": 12.9263955556
+   },
+   {
+    "target": "HIP11029",
+    "mjd": 57525.703680555554,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_60798_HIP11029_0017.gpuspec.0000.h5",
+    "md5sum": "35e992806a62389f2ab7256fecd4a3a5",
+    "ra": 35.5066583333,
+    "decl": -9.9000038889
+   },
+   {
+    "target": "HIP10249",
+    "mjd": 57525.70826388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_194/holding/spliced_blc0001020304050607_guppi_57525_61194_HIP10249_0018.gpuspec.0000.h5",
+    "md5sum": "c903e229b29849ab172e3d1c2b92dfb1",
+    "ra": 32.9541666667,
+    "decl": 12.9066655556
+   }
+  ]
+ },
+ {
+  "win_id": "P2-03",
+  "target": "HIP109822",
+  "chunk": 82,
+  "f_center": 1684.5703125,
+  "scans": [
+   {
+    "target": "HIP109822",
+    "mjd": 57601.320925925924,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_27728_Hip109822_0027.gpuspec.0000.h5",
+    "md5sum": "62142ce66794291f100b2113893b9c65",
+    "ra": 333.6591541667,
+    "decl": -14.8577805556
+   },
+   {
+    "target": "HIP108647",
+    "mjd": 57601.32487268518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_28069_Hip108647_0028.gpuspec.0000.h5",
+    "md5sum": "b663d49c844cd89aadd54b8bf7ac2eb8",
+    "ra": 330.1591541667,
+    "decl": -12.9319175
+   },
+   {
+    "target": "HIP109822",
+    "mjd": 57601.32880787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_28410_Hip109822_0029.gpuspec.0000.h5",
+    "md5sum": "d7538e04a339ea198072f29057230fbf",
+    "ra": 333.6591458333,
+    "decl": -14.8577791667
+   },
+   {
+    "target": "HIP108649",
+    "mjd": 57601.33275462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_28751_Hip108649_0030.gpuspec.0000.h5",
+    "md5sum": "0afea9e052f97e3890d95c98ec2795c8",
+    "ra": 330.1616666667,
+    "decl": -14.5134761111
+   },
+   {
+    "target": "HIP109822",
+    "mjd": 57601.33671296296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_29092_Hip109822_0031.gpuspec.0000.h5",
+    "md5sum": "930c4c25c862c960689b0cdb8ccf0e3e",
+    "ra": 333.6591583333,
+    "decl": -14.8577791667
+   },
+   {
+    "target": "HIP108692",
+    "mjd": 57601.34065972222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_29434_Hip108692_0032.gpuspec.0000.h5",
+    "md5sum": "745043b4dc10ab4aa15d635c3d3eda37",
+    "ra": 330.2708208333,
+    "decl": -13.6505844444
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP110341",
+    "mjd": 57601.34525462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_29831_Hip110341_0033.gpuspec.0000.h5",
+    "md5sum": "1de089abb9e8b46e02a210d108b2df58",
+    "ra": 335.2324875,
+    "decl": 8.1866719444
+   },
+   {
+    "target": "HIP108806",
+    "mjd": 57601.31618055556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_27318_Hip108806_0026.gpuspec.0000.h5",
+    "md5sum": "4eec1b30318f7ab342f505fc1b9cefc6",
+    "ra": 330.6274916667,
+    "decl": 11.3711413889
+   },
+   {
+    "target": "HIP109218",
+    "mjd": 57601.349270833336,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_30177_Hip109218_0034.gpuspec.0000.h5",
+    "md5sum": "13ecad2e99fd5be2a34e1812c4022a67",
+    "ra": 331.8804125,
+    "decl": 9.6710338889
+   },
+   {
+    "target": "HIP109638",
+    "mjd": 57601.31217592592,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_26972_Hip109638_0025.gpuspec.0000.h5",
+    "md5sum": "8bf4f4f7344a77b4ead58f4d2d6bff3f",
+    "ra": 333.1499958333,
+    "decl": 8.5502797222
+   },
+   {
+    "target": "HIP110341",
+    "mjd": 57601.35326388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_30522_Hip110341_0035.gpuspec.0000.h5",
+    "md5sum": "c65324d0e158a4de37f11e06433ea9e3",
+    "ra": 335.2324833333,
+    "decl": 8.1866733333
+   },
+   {
+    "target": "HIP108766",
+    "mjd": 57601.30815972222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_26626_Hip108766_0024.gpuspec.0000.h5",
+    "md5sum": "6616ec54dda55721975b2e8b350c8c01",
+    "ra": 330.5041583333,
+    "decl": 10.9738036111
+   },
+   {
+    "target": "HIP109341",
+    "mjd": 57601.3572337963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_30865_Hip109341_0036.gpuspec.0000.h5",
+    "md5sum": "938601c7ea9ade59ed2292f0b3cdfb76",
+    "ra": 332.2666541667,
+    "decl": 9.4511163889
+   },
+   {
+    "target": "HIP109638",
+    "mjd": 57601.30416666667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_26280_Hip109638_0023.gpuspec.0000.h5",
+    "md5sum": "faacc27fea3d984a6ed9072058d9342a",
+    "ra": 333.1499875,
+    "decl": 8.5502786111
+   },
+   {
+    "target": "HIP110341",
+    "mjd": 57601.3612037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_31208_Hip110341_0037.gpuspec.0000.h5",
+    "md5sum": "abe9de0ecdc20b93d24fe1535f54e892",
+    "ra": 335.2324958333,
+    "decl": 8.1866686111
+   },
+   {
+    "target": "HIP108669",
+    "mjd": 57601.300150462965,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_25934_Hip108669_0022.gpuspec.0000.h5",
+    "md5sum": "5aaeb023cbb17012168f1199670501dd",
+    "ra": 330.2241583333,
+    "decl": 9.9406680556
+   },
+   {
+    "target": "HIP109658",
+    "mjd": 57601.36517361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_31552_Hip109658_0038.gpuspec.0000.h5",
+    "md5sum": "cdf1506d58924c2395ad9a99126fae67",
+    "ra": 333.2179166667,
+    "decl": 11.3913583333
+   },
+   {
+    "target": "HIP109638",
+    "mjd": 57601.29614583333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_250/holding/spliced_blc0001020304050607_guppi_57601_25588_Hip109638_0021.gpuspec.0000.h5",
+    "md5sum": "9dea35d56114aa4130b910f26cd916b8",
+    "ra": 333.1499875,
+    "decl": 8.5502802778
+   }
+  ]
+ },
+ {
+  "win_id": "P2-04",
+  "target": "HIP19855",
+  "chunk": 202,
+  "f_center": 1274.3835751672448,
+  "scans": [
+   {
+    "target": "HIP19855",
+    "mjd": 57455.00046296296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_00040_HIP19855_0021.gpuspec.0000.h5",
+    "md5sum": "03a7231b712964e032547a4ee045e512",
+    "ra": 63.8566625,
+    "decl": 6.1988847222
+   },
+   {
+    "target": "HIP19855_OFF",
+    "mjd": 57455.004224537035,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_00366_HIP19855_OFF_0022.gpuspec.0000.h5",
+    "md5sum": "f2ba06077eb98c77c0286c6d3743bbcb",
+    "ra": 63.8566541667,
+    "decl": 8.19889
+   },
+   {
+    "target": "HIP19855",
+    "mjd": 57455.007997685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_00692_HIP19855_0023.gpuspec.0000.h5",
+    "md5sum": "f5dbf534dbfcfad72342743f518b2179",
+    "ra": 63.85665,
+    "decl": 6.1988969444
+   },
+   {
+    "target": "HIP19855_OFF",
+    "mjd": 57455.011770833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_01018_HIP19855_OFF_0024.gpuspec.0000.h5",
+    "md5sum": "e17b1bbd1d1db566ec6cc2455910a440",
+    "ra": 63.8566625,
+    "decl": 8.1988819444
+   },
+   {
+    "target": "HIP19855",
+    "mjd": 57455.015555555554,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_01345_HIP19855_0025.gpuspec.0000.h5",
+    "md5sum": "371236f089ae8dfe747e6a46ed4ac8de",
+    "ra": 63.8566625,
+    "decl": 6.1988994444
+   },
+   {
+    "target": "HIP19855_OFF",
+    "mjd": 57455.01935185185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_01672_HIP19855_OFF_0026.gpuspec.0000.h5",
+    "md5sum": "fb790e55f081728cc1ea71bf3aba2065",
+    "ra": 63.856675,
+    "decl": 8.1988902778
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP26366",
+    "mjd": 57455.02384259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_02060_HIP26366_0027.gpuspec.0000.h5",
+    "md5sum": "efce94c83c93b5d3bc10c6c04913249b",
+    "ra": 84.2266625,
+    "decl": 9.2891819444
+   },
+   {
+    "target": "GJ166",
+    "mjd": 57454.9925,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_85752_GJ166_0019.gpuspec.0000.h5",
+    "md5sum": "27563877fbaa3d07a46589db03c7b5f0",
+    "ra": 63.8075,
+    "decl": -7.01
+   },
+   {
+    "target": "HIP26366_OFF",
+    "mjd": 57455.02761574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_02387_HIP26366_OFF_0028.gpuspec.0000.h5",
+    "md5sum": "f6d144715c252c2d2d8e8fbc5ad5c483",
+    "ra": 84.2266625,
+    "decl": 11.2891680556
+   },
+   {
+    "target": "GJ166_OFF",
+    "mjd": 57454.988703703704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_85425_GJ166_OFF_0018.gpuspec.0000.h5",
+    "md5sum": "07396ed26b249a0d2ce5b897d74167df",
+    "ra": 63.8075,
+    "decl": -5.0100005556
+   },
+   {
+    "target": "HIP26366",
+    "mjd": 57455.03140046296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_02714_HIP26366_0029.gpuspec.0000.h5",
+    "md5sum": "687572e0e2ae63dfcb5d90ea08d18b12",
+    "ra": 84.2266583333,
+    "decl": 9.2891786111
+   },
+   {
+    "target": "GJ166",
+    "mjd": 57454.984930555554,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_85098_GJ166_0017.gpuspec.0000.h5",
+    "md5sum": "81ac5fac25ab241a760bbe4a3eda7341",
+    "ra": 63.8074791667,
+    "decl": -7.0100072222
+   },
+   {
+    "target": "HIP26366_OFF",
+    "mjd": 57455.03519675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_03041_HIP26366_OFF_0030.gpuspec.0000.h5",
+    "md5sum": "084c048f5277a22901aa7c7d506f3860",
+    "ra": 84.2266625,
+    "decl": 11.2891805556
+   },
+   {
+    "target": "GJ166_OFF",
+    "mjd": 57454.981145833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_84771_GJ166_OFF_0016.gpuspec.0000.h5",
+    "md5sum": "8b0ee0fec0a25087f927366339716ead",
+    "ra": 63.8074833333,
+    "decl": -5.0100075
+   },
+   {
+    "target": "HIP26366",
+    "mjd": 57455.03896990741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57455_03368_HIP26366_0031.gpuspec.0000.h5",
+    "md5sum": "25885a9d2a0d4ebd0ed8dc2a34f9dcf7",
+    "ra": 84.2266375,
+    "decl": 9.2891594444
+   },
+   {
+    "target": "GJ166",
+    "mjd": 57454.97734953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_84444_GJ166_0015.gpuspec.0000.h5",
+    "md5sum": "4ff9e6db5d0dc705188d257a0278b275",
+    "ra": 63.8074916667,
+    "decl": -7.0099991667
+   },
+   {
+    "target": "HIP19832_OFF",
+    "mjd": 57454.97337962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_84101_HIP19832_OFF_0014.gpuspec.0000.h5",
+    "md5sum": "4945b180c8fbf8baac408cb737eda690",
+    "ra": 63.7899875,
+    "decl": -2.2591655556
+   },
+   {
+    "target": "HIP19832",
+    "mjd": 57454.96959490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_77/holding/spliced_blc02030405_2bit_guppi_57454_83774_HIP19832_0013.gpuspec.0000.h5",
+    "md5sum": "6ddf20896a8bbc7926d2aa24eca6e59a",
+    "ra": 63.7899875,
+    "decl": -4.2591697222
+   }
+  ]
+ },
+ {
+  "win_id": "P2-05",
+  "target": "HIP94779",
+  "chunk": 268,
+  "f_center": 1139.6484375,
+  "scans": [
+   {
+    "target": "HIP94779",
+    "mjd": 57754.899872685186,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_77749_HIP94779_0017.gpuspec.0000.h5",
+    "md5sum": "d73c70a41cef10f4edf157d64b75ac65",
+    "ra": 289.2749291667,
+    "decl": 53.3688808333
+   },
+   {
+    "target": "HIP93979",
+    "mjd": 57754.903761574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_78086_HIP93979_0018.gpuspec.0000.h5",
+    "md5sum": "736f7971193b9c1d54fc1b5518ab57f9",
+    "ra": 287.0207666667,
+    "decl": 55.3980080556
+   },
+   {
+    "target": "HIP94779",
+    "mjd": 57754.90767361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_78423_HIP94779_0019.gpuspec.0000.h5",
+    "md5sum": "881e4cb9cbb8c274c6a31b0c32b6b5f6",
+    "ra": 289.2749208333,
+    "decl": 53.3688813889
+   },
+   {
+    "target": "HIP94000",
+    "mjd": 57754.91155092593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_78759_HIP94000_0020.gpuspec.0000.h5",
+    "md5sum": "e7475c1ecd602c87858dfff2ed73c5e8",
+    "ra": 287.0840875,
+    "decl": 55.3305530556
+   },
+   {
+    "target": "HIP94779",
+    "mjd": 57754.91543981482,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_79095_HIP94779_0021.gpuspec.0000.h5",
+    "md5sum": "c666e5071c752ca9c80c3d9cf29b4e49",
+    "ra": 289.2749208333,
+    "decl": 53.3689091667
+   },
+   {
+    "target": "HIP94293",
+    "mjd": 57754.919386574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_79436_HIP94293_0022.gpuspec.0000.h5",
+    "md5sum": "269356e318f7defa701c2cc4ec4aaba4",
+    "ra": 287.8932541667,
+    "decl": 56.4444530556
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP95575",
+    "mjd": 57754.923483796294,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_79790_HIP95575_0023.gpuspec.0000.h5",
+    "md5sum": "c6f6b56f9ff234529f64312f0574585e",
+    "ra": 291.611175,
+    "decl": 49.4680716667
+   },
+   {
+    "target": "HIP93490",
+    "mjd": 57754.89549768518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_77371_HIP93490_0016.gpuspec.0000.h5",
+    "md5sum": "1824b84a805954d5a765bb7b9b9fe7ae",
+    "ra": 285.5945083333,
+    "decl": 69.4417511111
+   },
+   {
+    "target": "HIP94472",
+    "mjd": 57754.927349537036,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_80124_HIP94472_0024.gpuspec.0000.h5",
+    "md5sum": "78d9d7a206f1a2b47b7ab62270839d49",
+    "ra": 288.4116,
+    "decl": 50.9086791667
+   },
+   {
+    "target": "HIP94376",
+    "mjd": 57754.89164351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_77038_HIP94376_0015.gpuspec.0000.h5",
+    "md5sum": "23aa0eb98ac12e60cd22c0fed1efe657",
+    "ra": 288.1395083333,
+    "decl": 67.6616558333
+   },
+   {
+    "target": "HIP95575",
+    "mjd": 57754.931226851855,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_80458_HIP95575_0025.gpuspec.0000.h5",
+    "md5sum": "deb0e40501217528fca16f534a6b694a",
+    "ra": 291.6111708333,
+    "decl": 49.4680680556
+   },
+   {
+    "target": "HIP93306",
+    "mjd": 57754.887719907405,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_76699_HIP93306_0014.gpuspec.0000.h5",
+    "md5sum": "f45e0e44aa3cd30a0857f0d3a1af3168",
+    "ra": 285.0724291667,
+    "decl": 70.7332155556
+   },
+   {
+    "target": "HIP94565",
+    "mjd": 57754.93509259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_80793_HIP94565_0026.gpuspec.0000.h5",
+    "md5sum": "db038367683bc4d32c8161bc0799729f",
+    "ra": 288.6874083333,
+    "decl": 51.1451144444
+   },
+   {
+    "target": "HIP94376",
+    "mjd": 57754.883784722224,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_76360_HIP94376_0013.gpuspec.0000.h5",
+    "md5sum": "5860cc3492bf08806f03bff70fa0b11d",
+    "ra": 288.1395041667,
+    "decl": 67.6616780556
+   },
+   {
+    "target": "HIP95575",
+    "mjd": 57754.93896990741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_81128_HIP95575_0027.gpuspec.0000.h5",
+    "md5sum": "fd1d41102f1c25f062d0c67f95edab72",
+    "ra": 291.6111791667,
+    "decl": 49.4680727778
+   },
+   {
+    "target": "HIP93187",
+    "mjd": 57754.879953703705,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_76028_HIP93187_0012.gpuspec.0000.h5",
+    "md5sum": "3291019bfab79397f99e1b5560a42183",
+    "ra": 284.7191,
+    "decl": 69.5312411111
+   },
+   {
+    "target": "HIP94721",
+    "mjd": 57754.9428587963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_81464_HIP94721_0028.gpuspec.0000.h5",
+    "md5sum": "e7a787570285835dc1d1317175d7b3cc",
+    "ra": 289.1124375,
+    "decl": 51.4095272222
+   },
+   {
+    "target": "HIP94376",
+    "mjd": 57754.87609953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_108/holding/spliced_blc0001020304050607_guppi_57754_75696_HIP94376_0011.gpuspec.0000.h5",
+    "md5sum": "1bd043c1594811d899213f61ac20e256",
+    "ra": 288.1395166667,
+    "decl": 67.6616627778
+   }
+  ]
+ },
+ {
+  "win_id": "P2-06",
+  "target": "HIP78072",
+  "chunk": 119,
+  "f_center": 1521.1625642653617,
+  "scans": [
+   {
+    "target": "HIP78072",
+    "mjd": 57455.501064814816,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_43292_HIP78072_0021.gpuspec.0000.h5",
+    "md5sum": "23a6ba73742fc93ca3273f9704da34fa",
+    "ra": 239.1145791667,
+    "decl": 15.6558497222
+   },
+   {
+    "target": "HIP78072_OFF",
+    "mjd": 57455.50487268518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_43622_HIP78072_OFF_0022.gpuspec.0000.h5",
+    "md5sum": "72d46341a68b5b4bdcabf8de9e104b9e",
+    "ra": 239.1145916667,
+    "decl": 17.6558408333
+   },
+   {
+    "target": "HIP78072",
+    "mjd": 57455.5087037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_43952_HIP78072_0023.gpuspec.0000.h5",
+    "md5sum": "6c8744020c679a73119dd12dc6fb0b51",
+    "ra": 239.114575,
+    "decl": 15.6558311111
+   },
+   {
+    "target": "HIP78072_OFF",
+    "mjd": 57455.512511574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_44282_HIP78072_OFF_0024.gpuspec.0000.h5",
+    "md5sum": "f6bba97cf6d6b5d6f7234cdc9e575df5",
+    "ra": 239.1145791667,
+    "decl": 17.6558297222
+   },
+   {
+    "target": "HIP78072",
+    "mjd": 57455.51634259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_44612_HIP78072_0025.gpuspec.0000.h5",
+    "md5sum": "e077bbd6146cd67f8bfc24beb5cebc1b",
+    "ra": 239.1145875,
+    "decl": 15.6558452778
+   },
+   {
+    "target": "HIP78072_OFF",
+    "mjd": 57455.520150462966,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_44942_HIP78072_OFF_0026.gpuspec.0000.h5",
+    "md5sum": "8fb66fb174e0d78d3450f0a4f1e7e238",
+    "ra": 239.1145833333,
+    "decl": 17.6558361111
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP73996_OFF",
+    "mjd": 57455.44902777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_38796_HIP73996_OFF_0008.gpuspec.0000.h5",
+    "md5sum": "fab3fe4b7c12f0cbd8d0390a568f9e1c",
+    "ra": 226.8258583333,
+    "decl": 26.8683513889
+   },
+   {
+    "target": "HIP73996",
+    "mjd": 57455.44513888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_38461_HIP73996_0007.gpuspec.0000.h5",
+    "md5sum": "a631ff4da18c0464e1708995a1c90f36",
+    "ra": 226.8258333333,
+    "decl": 24.8683402778
+   },
+   {
+    "target": "HIP73996_OFF",
+    "mjd": 57455.44126157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_38125_HIP73996_OFF_0006.gpuspec.0000.h5",
+    "md5sum": "2a1323191c297a4cc14b2d339912528a",
+    "ra": 226.8258208333,
+    "decl": 26.8683230556
+   },
+   {
+    "target": "HIP73996",
+    "mjd": 57455.437372685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_37789_HIP73996_0005.gpuspec.0000.h5",
+    "md5sum": "319df08481a3ed31e9ae881a28c23fac",
+    "ra": 226.8258208333,
+    "decl": 24.8683336111
+   },
+   {
+    "target": "HIP73996_OFF",
+    "mjd": 57455.433483796296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_37453_HIP73996_OFF_0004.gpuspec.0000.h5",
+    "md5sum": "d0873b7a7cece95b5d835e1a9b0a4661",
+    "ra": 226.8258416667,
+    "decl": 26.8683402778
+   },
+   {
+    "target": "HIP73996",
+    "mjd": 57455.42959490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_37117_HIP73996_0003.gpuspec.0000.h5",
+    "md5sum": "edaed0b4e8446e682e9e8ec3fc66865e",
+    "ra": 226.8258333333,
+    "decl": 24.8683288889
+   }
+  ]
+ },
+ {
+  "win_id": "P2-07",
+  "target": "HIP14954",
+  "chunk": 128,
+  "f_center": 1494.4033967727948,
+  "scans": [
+   {
+    "target": "HIP14954",
+    "mjd": 57436.981041666666,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_84762_HIP14954_0021.gpuspec.0000.h5",
+    "md5sum": "8173bbddbf2f22206a88cecbf65ce8a8",
+    "ra": 48.1941541667,
+    "decl": -1.4814061111
+   },
+   {
+    "target": "HIP14954_OFF",
+    "mjd": 57436.98484953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_85091_HIP14954_OFF_0022.gpuspec.0000.h5",
+    "md5sum": "720b8ae9472ad557a72a9aa0d6caaafa",
+    "ra": 48.1941625,
+    "decl": 1.1963863889
+   },
+   {
+    "target": "HIP14954",
+    "mjd": 57436.988645833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_85420_HIP14954_0023.gpuspec.0000.h5",
+    "md5sum": "177d6c0db44737ce355d3699c651eae3",
+    "ra": 48.1941625,
+    "decl": -1.4813925
+   },
+   {
+    "target": "HIP14954_OFF",
+    "mjd": 57436.9924537037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_85749_HIP14954_OFF_0024.gpuspec.0000.h5",
+    "md5sum": "964444b433534bf979be5238a7e6480e",
+    "ra": 48.1941666667,
+    "decl": 1.1963897222
+   },
+   {
+    "target": "HIP14954",
+    "mjd": 57436.99626157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_86077_HIP14954_0025.gpuspec.0000.h5",
+    "md5sum": "98db7d77206f18e89776d4c9a894bbef",
+    "ra": 48.19415,
+    "decl": -1.4813869444
+   },
+   {
+    "target": "HIP14954_OFF",
+    "mjd": 57437.00005787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57437_00005_HIP14954_OFF_0026.gpuspec.0000.h5",
+    "md5sum": "cbf1024bdbca7f439a89afa1b0bafcce",
+    "ra": 48.1941541667,
+    "decl": 1.1963836111
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP15197",
+    "mjd": 57437.004166666666,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57437_00361_HIP15197_0027.gpuspec.0000.h5",
+    "md5sum": "aac4680b16021681e94f7963f96cc673",
+    "ra": 48.958325,
+    "decl": -7.8583258333
+   },
+   {
+    "target": "HIP14729_OFF",
+    "mjd": 57436.97672453704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_84389_HIP14729_OFF_0020.gpuspec.0000.h5",
+    "md5sum": "34ec58f7a90dbea556e77601bccfb700",
+    "ra": 47.5641583333,
+    "decl": 14.0497169444
+   },
+   {
+    "target": "HIP15197_OFF",
+    "mjd": 57437.00796296296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57437_00688_HIP15197_OFF_0028.gpuspec.0000.h5",
+    "md5sum": "4a0a8a4390b50771b8661911f70af8c1",
+    "ra": 48.9583375,
+    "decl": -5.8583319444
+   },
+   {
+    "target": "HIP14729",
+    "mjd": 57436.97293981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_84062_HIP14729_0019.gpuspec.0000.h5",
+    "md5sum": "088215e447cab2c4b78b640638394b05",
+    "ra": 47.5641583333,
+    "decl": 12.0497233333
+   },
+   {
+    "target": "HIP15197",
+    "mjd": 57437.01174768519,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57437_01015_HIP15197_0029.gpuspec.0000.h5",
+    "md5sum": "0a148ff7c6fc498eecb6d1b47ffd644a",
+    "ra": 48.9583208333,
+    "decl": -7.8583452778
+   },
+   {
+    "target": "HIP14729_OFF",
+    "mjd": 57436.969143518516,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_83735_HIP14729_OFF_0018.gpuspec.0000.h5",
+    "md5sum": "e45b079b1638af8faf4f2ce94794c848",
+    "ra": 47.5641458333,
+    "decl": 14.0497336111
+   },
+   {
+    "target": "HIP15197_OFF",
+    "mjd": 57437.01552083333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57437_01342_HIP15197_OFF_0030.gpuspec.0000.h5",
+    "md5sum": "e66a1547bc171ecc953c9b993f89319c",
+    "ra": 48.9583291667,
+    "decl": -5.8583486111
+   },
+   {
+    "target": "HIP14729",
+    "mjd": 57436.9653587963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_83408_HIP14729_0017.gpuspec.0000.h5",
+    "md5sum": "e4d053ca385f83d367f4e7a94c0c960c",
+    "ra": 47.5641458333,
+    "decl": 12.04972
+   },
+   {
+    "target": "HIP15197",
+    "mjd": 57437.01930555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57437_01669_HIP15197_0031.gpuspec.0000.h5",
+    "md5sum": "7f193bf9ca9da7dbaf05d35281aae49c",
+    "ra": 48.9583291667,
+    "decl": -7.85834
+   },
+   {
+    "target": "HIP14729_OFF",
+    "mjd": 57436.96158564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_83081_HIP14729_OFF_0016.gpuspec.0000.h5",
+    "md5sum": "047f322cd939c9bbc22967dcfeb3f302",
+    "ra": 47.5641541667,
+    "decl": 14.0497211111
+   },
+   {
+    "target": "HIP14729",
+    "mjd": 57436.95780092593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_82754_HIP14729_0015.gpuspec.0000.h5",
+    "md5sum": "8710f95d04785481e25bc51c21982255",
+    "ra": 47.56415,
+    "decl": 12.0497238889
+   },
+   {
+    "target": "HIP14445_OFF",
+    "mjd": 57436.9537037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_48/holding/spliced_blc02030405_2bit_guppi_57436_82401_HIP14445_OFF_0014.gpuspec.0000.h5",
+    "md5sum": "0f72d0e3f4f83ea39e953ba503d81c23",
+    "ra": 46.6129125,
+    "decl": 3.9608275
+   }
+  ]
+ },
+ {
+  "win_id": "P2-08",
+  "target": "HIP14632",
+  "chunk": 85,
+  "f_center": 1672.0574400706143,
+  "scans": [
+   {
+    "target": "HIP14632",
+    "mjd": 57536.6228125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_53812_HIP14632_0009.gpuspec.0000.h5",
+    "md5sum": "2ab301836c94b90b9e6bef494f0946b0",
+    "ra": 47.275425,
+    "decl": 49.6127777778
+   },
+   {
+    "target": "HIP13774",
+    "mjd": 57536.6268287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_54159_HIP13774_0010.gpuspec.0000.h5",
+    "md5sum": "04bc74de9baa34e9c100aa2f9278fbc7",
+    "ra": 44.3141666667,
+    "decl": 46.0199486111
+   },
+   {
+    "target": "HIP14632",
+    "mjd": 57536.63082175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_54504_HIP14632_0011.gpuspec.0000.h5",
+    "md5sum": "157c2eef6a5cf10a10d53ed2671dd47d",
+    "ra": 47.2754166667,
+    "decl": 49.6127752778
+   },
+   {
+    "target": "HIP13802",
+    "mjd": 57536.6349537037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_54861_HIP13802_0012.gpuspec.0000.h5",
+    "md5sum": "e93fb43d35c1a9ffcc7cdd8724ba1137",
+    "ra": 44.4362458333,
+    "decl": 44.5266677778
+   },
+   {
+    "target": "HIP14632",
+    "mjd": 57536.639085648145,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_55218_HIP14632_0013.gpuspec.0000.h5",
+    "md5sum": "71e74f05eb28f1b97ad92c2da7adee3f",
+    "ra": 47.2754,
+    "decl": 49.6127852778
+   },
+   {
+    "target": "HIP13804",
+    "mjd": 57536.643159722225,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_55569_HIP13804_0014.gpuspec.0000.h5",
+    "md5sum": "18b07acd19cb7b30aa5153d721fa800e",
+    "ra": 44.44165,
+    "decl": 44.5240752778
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP14669",
+    "mjd": 57536.647152777776,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_55915_HIP14669_0015.gpuspec.0000.h5",
+    "md5sum": "343af98b27d49973085b4de0e719a81e",
+    "ra": 47.3754041667,
+    "decl": 45.7308269444
+   },
+   {
+    "target": "HIP13063",
+    "mjd": 57536.61850694445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_53439_HIP13063_0008.gpuspec.0000.h5",
+    "md5sum": "e6e591256ce0c47af2337caf84b0aa23",
+    "ra": 41.9804125,
+    "decl": 55.6136119444
+   },
+   {
+    "target": "HIP13840",
+    "mjd": 57536.65109953703,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_56256_HIP13840_0016.gpuspec.0000.h5",
+    "md5sum": "3844a2fd616c3dd57a48398730322011",
+    "ra": 44.5374916667,
+    "decl": 42.1112813889
+   },
+   {
+    "target": "HIP13665",
+    "mjd": 57536.61451388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_53094_HIP13665_0007.gpuspec.0000.h5",
+    "md5sum": "ece1092086842f74cde9c187c21effc7",
+    "ra": 43.9883291667,
+    "decl": 61.5211127778
+   },
+   {
+    "target": "HIP14669",
+    "mjd": 57536.65503472222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_56596_HIP14669_0017.gpuspec.0000.h5",
+    "md5sum": "7a993ca46d7a0030a9086d266e4b4b6c",
+    "ra": 47.3754083333,
+    "decl": 45.7308438889
+   },
+   {
+    "target": "HIP12865",
+    "mjd": 57536.610555555555,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_52752_HIP12865_0006.gpuspec.0000.h5",
+    "md5sum": "d933dad8346b7db3b825bc6418420b75",
+    "ra": 41.3454125,
+    "decl": 56.5643616667
+   },
+   {
+    "target": "HIP13665",
+    "mjd": 57536.60658564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_52410_HIP13665_0005.gpuspec.0000.h5",
+    "md5sum": "1dd4f3cf1e246211b390b5315217b209",
+    "ra": 43.9883125,
+    "decl": 61.5211183333
+   },
+   {
+    "target": "HIP14669",
+    "mjd": 57536.663125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_57294_HIP14669_0019.gpuspec.0000.h5",
+    "md5sum": "5e67cbab81c0bebc6a4ad7f4677b24ea",
+    "ra": 47.3753958333,
+    "decl": 45.7308344444
+   },
+   {
+    "target": "HIP12816",
+    "mjd": 57536.60259259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_52065_HIP12816_0004.gpuspec.0000.h5",
+    "md5sum": "7bfed18e41a92964026fa6a476e12433",
+    "ra": 41.1929166667,
+    "decl": 55.7399175
+   },
+   {
+    "target": "HIP13665",
+    "mjd": 57536.598599537036,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_51719_HIP13665_0003.gpuspec.0000.h5",
+    "md5sum": "60efc70ce122c9a9ba22cd7087aee61e",
+    "ra": 43.9883208333,
+    "decl": 61.5211152778
+   },
+   {
+    "target": "HIP14084",
+    "mjd": 57536.667337962965,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_57658_HIP14084_0020.gpuspec.0000.h5",
+    "md5sum": "e79b989228089c173bf696666a819c8a",
+    "ra": 45.400825,
+    "decl": 42.7015536111
+   },
+   {
+    "target": "DIAG_PSR_J0248+6021",
+    "mjd": 57536.59479166667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_207/holding/spliced_blc0001020304050607_guppi_57536_51390_DIAG_PSR_J0248+6021_0002.gpuspec.0000.h5",
+    "md5sum": "dbd5bc1cc2e5955ba15f880925b0bcf5",
+    "ra": 42.0775,
+    "decl": 60.35945
+   }
+  ]
+ },
+ {
+  "win_id": "P2-09",
+  "target": "HIP83006",
+  "chunk": 232,
+  "f_center": 1245.1171875,
+  "scans": [
+   {
+    "target": "HIP83006",
+    "mjd": 57670.804976851854,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_69551_HIP83006_0003.gpuspec.0000.h5",
+    "md5sum": "a31e1f4beb146d210c032cd41c585ab3",
+    "ra": 254.424925,
+    "decl": 47.3630622222
+   },
+   {
+    "target": "HIP81895",
+    "mjd": 57670.80924768518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_69919_HIP81895_0004.gpuspec.0000.h5",
+    "md5sum": "a799c404c728e381f5332cd07b4c8778",
+    "ra": 250.9174208333,
+    "decl": 50.6686191667
+   },
+   {
+    "target": "HIP83006",
+    "mjd": 57670.81351851852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_70288_HIP83006_0005.gpuspec.0000.h5",
+    "md5sum": "09591bda7f1f685203b166f19c69ae4f",
+    "ra": 254.4249333333,
+    "decl": 47.3630580556
+   },
+   {
+    "target": "HIP81959",
+    "mjd": 57670.81775462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_70654_HIP81959_0006.gpuspec.0000.h5",
+    "md5sum": "4548bb6ee4552e463b81a95490b32848",
+    "ra": 251.1436708333,
+    "decl": 49.8630877778
+   },
+   {
+    "target": "HIP83006",
+    "mjd": 57670.82199074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_71021_HIP83006_0007.gpuspec.0000.h5",
+    "md5sum": "9e1b8c2e272ab8a088726a9b045e97db",
+    "ra": 254.4249083333,
+    "decl": 47.3630586111
+   },
+   {
+    "target": "HIP82092",
+    "mjd": 57670.826261574075,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_71390_HIP82092_0008.gpuspec.0000.h5",
+    "md5sum": "06f8b7e0af720fcc7591b5c35e37f58d",
+    "ra": 251.5290833333,
+    "decl": 50.3437875
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP83020",
+    "mjd": 57670.830555555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_71761_HIP83020_0009.gpuspec.0000.h5",
+    "md5sum": "833378da9dff85001f33ddfb9a602581",
+    "ra": 254.47035,
+    "decl": 47.3677786111
+   },
+   {
+    "target": "DIAG_PSR_J1509+5531",
+    "mjd": 57670.799837962964,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_69106_DIAG_PSR_J1509+5531_0002.gpuspec.0000.h5",
+    "md5sum": "2080f34b6a3d21887780e8b82bca6b1e",
+    "ra": 227.35659,
+    "decl": 55.52553
+   },
+   {
+    "target": "HIP81895",
+    "mjd": 57670.83489583333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_72136_HIP81895_0010.gpuspec.0000.h5",
+    "md5sum": "3449223006d45897fafd0c7cc1cff170",
+    "ra": 250.9174083333,
+    "decl": 50.6686069444
+   },
+   {
+    "target": "HIP83020",
+    "mjd": 57670.83924768519,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_72512_HIP83020_0011.gpuspec.0000.h5",
+    "md5sum": "0eb1e0f2f709badba5f9319b7ab39887",
+    "ra": 254.4703166667,
+    "decl": 47.3677738889
+   },
+   {
+    "target": "HIP83020",
+    "mjd": 57670.859375,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_74250_HIP83020_0002.gpuspec.0000.h5",
+    "md5sum": "a09485b00107dca524c1d55a3bcf98fe",
+    "ra": 254.470325,
+    "decl": 47.3677861111
+   },
+   {
+    "target": "HIP81959",
+    "mjd": 57670.86356481481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_74613_HIP81959_0003.gpuspec.0000.h5",
+    "md5sum": "779fd4b11b50348c937e22b4823c87ef",
+    "ra": 251.1436583333,
+    "decl": 49.8630688889
+   },
+   {
+    "target": "HIP83020",
+    "mjd": 57670.86775462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_74975_HIP83020_0004.gpuspec.0000.h5",
+    "md5sum": "fe9121a3ee4355e232d3f17105014c4a",
+    "ra": 254.4703375,
+    "decl": 47.3677944444
+   },
+   {
+    "target": "HIP82092",
+    "mjd": 57670.871886574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_75331_HIP82092_0005.gpuspec.0000.h5",
+    "md5sum": "71a02c1754d1331b3e991de677923e32",
+    "ra": 251.5290833333,
+    "decl": 50.3437902778
+   },
+   {
+    "target": "HIP83451",
+    "mjd": 57670.87600694445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_75687_HIP83451_0006.gpuspec.0000.h5",
+    "md5sum": "15abe73ef13a1851db627560dc9f01a1",
+    "ra": 255.8244875,
+    "decl": 59.5863602778
+   },
+   {
+    "target": "HIP82421",
+    "mjd": 57670.87991898148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_76025_HIP82421_0007.gpuspec.0000.h5",
+    "md5sum": "f82f67ef175b42689c4de82ba7b52a61",
+    "ra": 252.6544875,
+    "decl": 63.1394644444
+   },
+   {
+    "target": "HIP83451",
+    "mjd": 57670.88381944445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_76363_HIP83451_0008.gpuspec.0000.h5",
+    "md5sum": "ebd72fb5dc763abd8d4d8d3faab0e68a",
+    "ra": 255.8244708333,
+    "decl": 59.5864083333
+   },
+   {
+    "target": "HIP82552",
+    "mjd": 57670.88773148148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_41/holding/spliced_blc0001020304050607_guppi_57670_76701_HIP82552_0009.gpuspec.0000.h5",
+    "md5sum": "62866fe7dd31f1f6e0b2d2520f7ff5d7",
+    "ra": 253.1049208333,
+    "decl": 63.149975
+   }
+  ]
+ },
+ {
+  "win_id": "P2-10",
+  "target": "HIP77060",
+  "chunk": 64,
+  "f_center": 1737.3046875,
+  "scans": [
+   {
+    "target": "HIP77060",
+    "mjd": 57657.91579861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_79126_Hip77060_0021.gpuspec.0000.h5",
+    "md5sum": "7edfe24cf225c384cb556a291269ef7c",
+    "ra": 236.016575,
+    "decl": -15.0047233333
+   },
+   {
+    "target": "HIP75931",
+    "mjd": 57657.919756944444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_79467_Hip75931_0022.gpuspec.0000.h5",
+    "md5sum": "483c71a38f80c68a14b2da8197452012",
+    "ra": 232.6336625,
+    "decl": -12.9936161111
+   },
+   {
+    "target": "HIP77060",
+    "mjd": 57657.9237037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_79808_Hip77060_0023.gpuspec.0000.h5",
+    "md5sum": "2682f5263f578f29178f2450a133c289",
+    "ra": 236.0165833333,
+    "decl": -15.0047208333
+   },
+   {
+    "target": "HIP75935",
+    "mjd": 57657.92765046296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_80150_Hip75935_0024.gpuspec.0000.h5",
+    "md5sum": "7d88efebb5baf7c33cac546e433faf42",
+    "ra": 232.6461583333,
+    "decl": -11.9372788889
+   },
+   {
+    "target": "HIP77060",
+    "mjd": 57657.931608796294,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_80492_Hip77060_0025.gpuspec.0000.h5",
+    "md5sum": "ed832e2ec980ad89801ee2fb77618b30",
+    "ra": 236.0165666667,
+    "decl": -15.0047255556
+   },
+   {
+    "target": "HIP76003",
+    "mjd": 57657.93555555555,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_80833_Hip76003_0026.gpuspec.0000.h5",
+    "md5sum": "4c61e4c708a9853c1968bcede1e6f100",
+    "ra": 232.83115,
+    "decl": -11.6925063889
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP76151",
+    "mjd": 57657.911307870374,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_78738_Hip76151_0020.gpuspec.0000.h5",
+    "md5sum": "fc5a5a288c686d2b2574d45b7237a29f",
+    "ra": 233.3057416667,
+    "decl": 5.5201136111
+   },
+   {
+    "target": "HIP77233",
+    "mjd": 57657.9403125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_81244_Hip77233_0027.gpuspec.0000.h5",
+    "md5sum": "26fa290c91fb59355ef263493d66edf5",
+    "ra": 236.5469958333,
+    "decl": 15.4213919444
+   },
+   {
+    "target": "HIP77052",
+    "mjd": 57657.907314814816,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_78393_Hip77052_0019.gpuspec.0000.h5",
+    "md5sum": "d551d55befd2c2736c3cbbbae2ad5801",
+    "ra": 236.0040708333,
+    "decl": 2.5144522222
+   },
+   {
+    "target": "HIP76131",
+    "mjd": 57657.94435185185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_81593_Hip76131_0028.gpuspec.0000.h5",
+    "md5sum": "0b2216c3349d3894752aa03479a174f6",
+    "ra": 233.2374125,
+    "decl": 18.5971475
+   },
+   {
+    "target": "HIP76058",
+    "mjd": 57657.903344907405,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_78050_Hip76058_0018.gpuspec.0000.h5",
+    "md5sum": "59fcd8cc34c7603fe663295abb277630",
+    "ra": 232.9999041667,
+    "decl": 4.0660763889
+   },
+   {
+    "target": "HIP77233",
+    "mjd": 57657.94840277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_81942_Hip77233_0029.gpuspec.0000.h5",
+    "md5sum": "a52641f0eaa489a8893e249ef2829af7",
+    "ra": 236.5469916667,
+    "decl": 15.4213955556
+   },
+   {
+    "target": "HIP77052",
+    "mjd": 57657.89938657408,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_77707_Hip77052_0017.gpuspec.0000.h5",
+    "md5sum": "44dfb587e8a2d612c99117a311a8e207",
+    "ra": 236.0040666667,
+    "decl": 2.5144469444
+   },
+   {
+    "target": "HIP76198",
+    "mjd": 57657.952372685184,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_82285_Hip76198_0030.gpuspec.0000.h5",
+    "md5sum": "159d2d36e53ed44a3207f5f5f9c111af",
+    "ra": 233.4694958333,
+    "decl": 17.1374802778
+   },
+   {
+    "target": "HIP75969",
+    "mjd": 57657.89539351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_77363_Hip75969_0016.gpuspec.0000.h5",
+    "md5sum": "ec04b67511bd6d49c148c5a304562dae",
+    "ra": 232.7253291667,
+    "decl": 3.7572794444
+   },
+   {
+    "target": "HIP77233",
+    "mjd": 57657.956342592595,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_82628_Hip77233_0031.gpuspec.0000.h5",
+    "md5sum": "377c5fa2245ce4d510e326086033a9ef",
+    "ra": 236.5469916667,
+    "decl": 15.4213975
+   },
+   {
+    "target": "HIP77052",
+    "mjd": 57657.89142361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_77019_Hip77052_0015.gpuspec.0000.h5",
+    "md5sum": "c4c05c6ccf9df210223c58081587b100",
+    "ra": 236.0040875,
+    "decl": 2.5144502778
+   },
+   {
+    "target": "HIP75429",
+    "mjd": 57657.88731481481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_29/holding/spliced_blc0001020304050607_guppi_57657_76664_Hip75429_0014.gpuspec.0000.h5",
+    "md5sum": "b35ae89de645d40ffa6fcc06135d24e9",
+    "ra": 231.1578333333,
+    "decl": -5.38589
+   }
+  ]
+ },
+ {
+  "win_id": "P2-11",
+  "target": "HIP109527",
+  "chunk": 237,
+  "f_center": 1230.46875,
+  "scans": [
+   {
+    "target": "HIP109527",
+    "mjd": 57928.48168981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_41619_HIP109527_0008.gpuspec.0000.h5",
+    "md5sum": "63bebb80da702d0a924d2bf1bd7a601f",
+    "ra": 332.7995041667,
+    "decl": 36.2549936111
+   },
+   {
+    "target": "HIP108750",
+    "mjd": 57928.48571759259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_41967_HIP108750_0009.gpuspec.0000.h5",
+    "md5sum": "31f3b28123922bffb804c568b70be446",
+    "ra": 330.4445166667,
+    "decl": 39.2042380556
+   },
+   {
+    "target": "HIP109527",
+    "mjd": 57928.4897337963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_42314_HIP109527_0010.gpuspec.0000.h5",
+    "md5sum": "96d90590984a55ad3ebd1c74c89ac680",
+    "ra": 332.7994916667,
+    "decl": 36.2550025
+   },
+   {
+    "target": "HIP108830",
+    "mjd": 57928.49364583333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_42652_HIP108830_0011.gpuspec.0000.h5",
+    "md5sum": "db3a459f0de6dd9151397aec78600cc2",
+    "ra": 330.7070125,
+    "decl": 37.6674972222
+   },
+   {
+    "target": "HIP109527",
+    "mjd": 57928.49755787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_42990_HIP109527_0012.gpuspec.0000.h5",
+    "md5sum": "b87f6f0f2789672c59e14d7b96c5c75d",
+    "ra": 332.7995041667,
+    "decl": 36.2549972222
+   },
+   {
+    "target": "HIP108833",
+    "mjd": 57928.5015625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_43336_HIP108833_0013.gpuspec.0000.h5",
+    "md5sum": "685c008c9f9d471b7664f869a6831fba",
+    "ra": 330.7111833333,
+    "decl": 39.4274152778
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP106355",
+    "mjd": 57928.477430555555,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_41250_HIP106355_0007.gpuspec.0000.h5",
+    "md5sum": "cee7c290ed282f2b08e52ed037220b57",
+    "ra": 323.112425,
+    "decl": 23.3945805556
+   },
+   {
+    "target": "HIP116771",
+    "mjd": 57928.506875,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_43794_HIP116771_0014.gpuspec.0000.h5",
+    "md5sum": "38c18002b2529bc4169431067d51e62b",
+    "ra": 354.9890708333,
+    "decl": 5.6241633333
+   },
+   {
+    "target": "HIP106897",
+    "mjd": 57928.4734375,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_40906_HIP106897_0006.gpuspec.0000.h5",
+    "md5sum": "c3ba9057c6ca4f0ff4b89f4792e9734f",
+    "ra": 324.7540833333,
+    "decl": 20.2652752778
+   },
+   {
+    "target": "HIP116058",
+    "mjd": 57928.51082175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_44136_HIP116058_0015.gpuspec.0000.h5",
+    "md5sum": "4c615fce9b5d266c6ec8862456338dcc",
+    "ra": 352.7407458333,
+    "decl": 7.7286902778
+   },
+   {
+    "target": "HIP106296",
+    "mjd": 57928.469513888886,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_40566_HIP106296_0005.gpuspec.0000.h5",
+    "md5sum": "58a8c19bf0fe4fcfc71c56565e873a7d",
+    "ra": 322.9353333333,
+    "decl": 22.2355577778
+   },
+   {
+    "target": "HIP116771",
+    "mjd": 57928.51479166667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_44478_HIP116771_0016.gpuspec.0000.h5",
+    "md5sum": "420bcc4843f02c4d6a54bfdda07546b5",
+    "ra": 354.9890666667,
+    "decl": 5.6241747222
+   },
+   {
+    "target": "HIP106897",
+    "mjd": 57928.46555555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_40225_HIP106897_0004.gpuspec.0000.h5",
+    "md5sum": "347f5468bbbb5a4d795bd3cf23758c16",
+    "ra": 324.754075,
+    "decl": 20.2652783333
+   },
+   {
+    "target": "HIP116164",
+    "mjd": 57928.5187037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_44817_HIP116164_0017.gpuspec.0000.h5",
+    "md5sum": "9b301963a653edb90a42f936f4363c5d",
+    "ra": 353.0528208333,
+    "decl": 7.0850041667
+   },
+   {
+    "target": "HIP106097",
+    "mjd": 57928.461643518516,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_39886_HIP106097_0003.gpuspec.0000.h5",
+    "md5sum": "297ae213fa6b83000b0879dea3e68cd5",
+    "ra": 322.3778333333,
+    "decl": 21.4751422222
+   },
+   {
+    "target": "HIP116771",
+    "mjd": 57928.52263888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_45156_HIP116771_0018.gpuspec.0000.h5",
+    "md5sum": "d7bf7ea5e7044f50f0a1839fbed1d326",
+    "ra": 354.9890833333,
+    "decl": 5.6241686111
+   },
+   {
+    "target": "HIP106897",
+    "mjd": 57928.45769675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_39546_HIP106897_0002.gpuspec.0000.h5",
+    "md5sum": "eaa225cc4fbcde8b11552acede691e5c",
+    "ra": 324.7540791667,
+    "decl": 20.265275
+   },
+   {
+    "target": "HIP116239",
+    "mjd": 57928.52652777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_86/holding/spliced_blc0001020304050607_guppi_57928_45493_HIP116239_0019.gpuspec.0000.h5",
+    "md5sum": "3f68f5d479b7667fab9ac8aa1c77493f",
+    "ra": 353.2928208333,
+    "decl": 6.8547011111
+   }
+  ]
+ },
+ {
+  "win_id": "P2-12",
+  "target": "HIP110951",
+  "chunk": 259,
+  "f_center": 1166.015625,
+  "scans": [
+   {
+    "target": "HIP110951",
+    "mjd": 57659.11888888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_10272_HIP110951_0009.gpuspec.0000.h5",
+    "md5sum": "01243756adf2d6bd333c806679a006a4",
+    "ra": 337.1919875,
+    "decl": 18.9311058333
+   },
+   {
+    "target": "HIP109846",
+    "mjd": 57659.12293981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_10623_HIP109846_0010.gpuspec.0000.h5",
+    "md5sum": "f0941fc1d15513b5d8d6ba80fa743fd5",
+    "ra": 333.7061625,
+    "decl": 21.9497455556
+   },
+   {
+    "target": "HIP110951",
+    "mjd": 57659.12702546296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_10976_HIP110951_0011.gpuspec.0000.h5",
+    "md5sum": "9ab08b65569d39fae0b640ac1b722ad4",
+    "ra": 337.1919916667,
+    "decl": 18.9311111111
+   },
+   {
+    "target": "HIP109858",
+    "mjd": 57659.13112268518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_11330_HIP109858_0012.gpuspec.0000.h5",
+    "md5sum": "8608fc45bfdfac27b51ca78efeb9888f",
+    "ra": 333.7540708333,
+    "decl": 21.2784411111
+   },
+   {
+    "target": "HIP110951",
+    "mjd": 57659.13523148148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_11685_HIP110951_0013.gpuspec.0000.h5",
+    "md5sum": "d6bff8111d70edecb71a5a6cd2496196",
+    "ra": 337.1919875,
+    "decl": 18.9311091667
+   },
+   {
+    "target": "HIP109966",
+    "mjd": 57659.139328703706,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_12038_HIP109966_0014.gpuspec.0000.h5",
+    "md5sum": "b0c1b56972affc7a7fa85b961db66e8e",
+    "ra": 334.0824041667,
+    "decl": 20.5789272222
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP105066",
+    "mjd": 57659.114270833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_09873_HIP105066_0008.gpuspec.0000.h5",
+    "md5sum": "3819a40058885e2fc12a85fa347c21b4",
+    "ra": 319.2582458333,
+    "decl": -1.6004155556
+   },
+   {
+    "target": "HIP116838",
+    "mjd": 57659.144328703704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_12470_HIP116838_0015.gpuspec.0000.h5",
+    "md5sum": "6d6a4eaaeb27cb6186f5c025b95f44cf",
+    "ra": 355.2153291667,
+    "decl": 20.3661063889
+   },
+   {
+    "target": "HIP105932",
+    "mjd": 57659.11027777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_09529_HIP105932_0007.gpuspec.0000.h5",
+    "md5sum": "138d39f8aaddc76107ca1b166496426d",
+    "ra": 321.8199083333,
+    "decl": -5.8319447222
+   },
+   {
+    "target": "HIP115904",
+    "mjd": 57659.14826388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_12811_HIP115904_0016.gpuspec.0000.h5",
+    "md5sum": "6d8bed69cfcc29d48a22a245cd12be8d",
+    "ra": 352.2478291667,
+    "decl": 21.7827752778
+   },
+   {
+    "target": "HIP104893",
+    "mjd": 57659.106307870374,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_09186_HIP104893_0006.gpuspec.0000.h5",
+    "md5sum": "7b8ebe1746b065b6abb8f40935481e0b",
+    "ra": 318.710325,
+    "decl": -2.6433341667
+   },
+   {
+    "target": "HIP116838",
+    "mjd": 57659.152233796296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_13154_HIP116838_0017.gpuspec.0000.h5",
+    "md5sum": "1daa0aaccee1b7f2e11fa751d4c1bd0b",
+    "ra": 355.2153291667,
+    "decl": 20.3661161111
+   },
+   {
+    "target": "HIP105932",
+    "mjd": 57659.10234953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_08843_HIP105932_0005.gpuspec.0000.h5",
+    "md5sum": "0a065f824d066f072a17ef2922c6a0ef",
+    "ra": 321.8199083333,
+    "decl": -5.8319452778
+   },
+   {
+    "target": "HIP116040",
+    "mjd": 57659.156180555554,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_13494_HIP116040_0018.gpuspec.0000.h5",
+    "md5sum": "e37d6b0f55e3b78c7a51d9b8468ed715",
+    "ra": 352.681575,
+    "decl": 22.0473808333
+   },
+   {
+    "target": "HIP104878",
+    "mjd": 57659.098344907405,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_08498_HIP104878_0004.gpuspec.0000.h5",
+    "md5sum": "e0ebd92f50688c1a9f6a1839b497e7d6",
+    "ra": 318.6711541667,
+    "decl": 0.8319433333
+   },
+   {
+    "target": "HIP116838",
+    "mjd": 57659.16013888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_13836_HIP116838_0019.gpuspec.0000.h5",
+    "md5sum": "db5cd488d66f75d40e6f7fcc472e82e7",
+    "ra": 355.215325,
+    "decl": 20.3661119444
+   },
+   {
+    "target": "HIP105932",
+    "mjd": 57659.094351851854,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_08153_HIP105932_0003.gpuspec.0000.h5",
+    "md5sum": "d9057c26a5a646e89348c70b4ca482c3",
+    "ra": 321.8199125,
+    "decl": -5.8319461111
+   },
+   {
+    "target": "HIP116282",
+    "mjd": 57659.16400462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_30/holding/spliced_blc0001020304050607_guppi_57659_14171_HIP116282_0020.gpuspec.0000.h5",
+    "md5sum": "dec7fd78585dab649a7d58176ae6101a",
+    "ra": 353.4028291667,
+    "decl": 22.3289694444
+   }
+  ]
+ },
+ {
+  "win_id": "P2-13",
+  "target": "HIP98677",
+  "chunk": 34,
+  "f_center": 1773.8880350284935,
+  "scans": [
+   {
+    "target": "HIP98677",
+    "mjd": 57464.71329861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_61630_HIP98677_0009.gpuspec.0000.h5",
+    "md5sum": "e8e23ea31cb32772af9c5d36ba86a425",
+    "ra": 300.6412708333,
+    "decl": 15.5894227778
+   },
+   {
+    "target": "HIP98677_OFF",
+    "mjd": 57464.717094907406,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_61958_HIP98677_OFF_0010.gpuspec.0000.h5",
+    "md5sum": "064d408dd376b30dd5789a6658ed3059",
+    "ra": 300.6412583333,
+    "decl": 17.5894622222
+   },
+   {
+    "target": "HIP98677",
+    "mjd": 57464.72090277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_62286_HIP98677_0011.gpuspec.0000.h5",
+    "md5sum": "f93556d66db188bb9863e41fed7802ce",
+    "ra": 300.6412541667,
+    "decl": 15.5894602778
+   },
+   {
+    "target": "HIP98677_OFF",
+    "mjd": 57464.7246875,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_62614_HIP98677_OFF_0012.gpuspec.0000.h5",
+    "md5sum": "b393db0126112f2f676798036c5368c1",
+    "ra": 300.6412625,
+    "decl": 17.5894247222
+   },
+   {
+    "target": "HIP98677",
+    "mjd": 57464.728483796294,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_62942_HIP98677_0013.gpuspec.0000.h5",
+    "md5sum": "3b961fbf16a5a350b28df14821cdc4f4",
+    "ra": 300.6412458333,
+    "decl": 15.5894191667
+   },
+   {
+    "target": "HIP98677_OFF",
+    "mjd": 57464.73226851852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_63269_HIP98677_OFF_0014.gpuspec.0000.h5",
+    "md5sum": "61e6aa42532368bc3be2619d4f39bd18",
+    "ra": 300.6412666667,
+    "decl": 17.5893969444
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP98505_OFF",
+    "mjd": 57464.709085648145,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_61265_HIP98505_OFF_0008.gpuspec.0000.h5",
+    "md5sum": "2a1e52f0f0bcaa57acfb7a375a604131",
+    "ra": 300.1821125,
+    "decl": 24.7097316667
+   },
+   {
+    "target": "GJ820A",
+    "mjd": 57464.73699074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_63677_GJ820A_0015.gpuspec.0000.h5",
+    "md5sum": "c21cb5ed14901458961b1a269a2e68d5",
+    "ra": 316.747925,
+    "decl": 38.7638891667
+   },
+   {
+    "target": "HIP98505",
+    "mjd": 57464.70527777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_60936_HIP98505_0007.gpuspec.0000.h5",
+    "md5sum": "259a7896d5992d9a9c4e4d7a344abb1f",
+    "ra": 300.1820875,
+    "decl": 22.7097063889
+   },
+   {
+    "target": "GJ820A_OFF",
+    "mjd": 57464.74084490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_64010_GJ820A_OFF_0016.gpuspec.0000.h5",
+    "md5sum": "5c991828346433c73bf61e67a3fec918",
+    "ra": 316.7479083333,
+    "decl": 40.7638883333
+   },
+   {
+    "target": "HIP98505_OFF",
+    "mjd": 57464.70144675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_60606_HIP98505_OFF_0006.gpuspec.0000.h5",
+    "md5sum": "3b1c7035095559885393ef64dc2ccb9e",
+    "ra": 300.1820875,
+    "decl": 24.7097202778
+   },
+   {
+    "target": "GJ820A",
+    "mjd": 57464.74471064815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_64343_GJ820A_0017.gpuspec.0000.h5",
+    "md5sum": "c98d0823e84a847acbbe00e999e611bb",
+    "ra": 316.7479208333,
+    "decl": 38.7638941667
+   },
+   {
+    "target": "HIP98505",
+    "mjd": 57464.69763888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_60276_HIP98505_0005.gpuspec.0000.h5",
+    "md5sum": "a04efbe5bd9fd3a888c65b6761318fd5",
+    "ra": 300.1820875,
+    "decl": 22.7097327778
+   },
+   {
+    "target": "GJ820A_OFF",
+    "mjd": 57464.74854166667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_64675_GJ820A_OFF_0018.gpuspec.0000.h5",
+    "md5sum": "7ac51b3824d00586bf8d0275d6595398",
+    "ra": 316.7479208333,
+    "decl": 40.7638825
+   },
+   {
+    "target": "HIP98505_OFF",
+    "mjd": 57464.69380787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_59946_HIP98505_OFF_0004.gpuspec.0000.h5",
+    "md5sum": "957bd71ac9e73ea2e115aa10a9bb0e69",
+    "ra": 300.1820833333,
+    "decl": 24.7097058333
+   },
+   {
+    "target": "GJ820A",
+    "mjd": 57464.75239583333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_65007_GJ820A_0019.gpuspec.0000.h5",
+    "md5sum": "6a085f082d000c325f712bf1f90793f8",
+    "ra": 316.7479083333,
+    "decl": 38.76388
+   },
+   {
+    "target": "HIP98505",
+    "mjd": 57464.69,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_2bit_guppi_57464_59616_HIP98505_0003.gpuspec.0000.h5",
+    "md5sum": "7ab019759c5610150aedba778dec4c13",
+    "ra": 300.1820916667,
+    "decl": 22.7097155556
+   },
+   {
+    "target": "J2022+2854",
+    "mjd": 57464.68582175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_97/holding/spliced_blc02030405_guppi_57464_59256_PSR_J2022+2854_0002.gpuspec.0000.h5",
+    "md5sum": "25fe3eda443cc616badfe793161206e6",
+    "ra": 305.6541666667,
+    "decl": 28.9064230556
+   }
+  ]
+ },
+ {
+  "win_id": "P2-14",
+  "target": "HIP44901",
+  "chunk": 244,
+  "f_center": 1199.3121477019324,
+  "scans": [
+   {
+    "target": "HIP44901",
+    "mjd": 57549.89418981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_77258_HIP44901_0047.gpuspec.0000.h5",
+    "md5sum": "5b40385bdae53e6b83c902bde293003b",
+    "ra": 137.2166791667,
+    "decl": 51.604435
+   },
+   {
+    "target": "HIP43870",
+    "mjd": 57549.89813657408,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_77600_HIP43870_0048.gpuspec.0000.h5",
+    "md5sum": "e5b9815fce0e63377decf41ab62a0a36",
+    "ra": 134.0554291667,
+    "decl": 53.0587133333
+   },
+   {
+    "target": "HIP44901",
+    "mjd": 57549.90207175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_77940_HIP44901_0049.gpuspec.0000.h5",
+    "md5sum": "8567e835b7d3310bcf785ef84bdaebc5",
+    "ra": 137.2166458333,
+    "decl": 51.6044477778
+   },
+   {
+    "target": "HIP43981",
+    "mjd": 57549.9059837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_78278_HIP43981_0050.gpuspec.0000.h5",
+    "md5sum": "a39a85fed8f133a87b539956c7bdfe9b",
+    "ra": 134.3437458333,
+    "decl": 54.8461916667
+   },
+   {
+    "target": "HIP44901",
+    "mjd": 57549.90991898148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_78617_HIP44901_0051.gpuspec.0000.h5",
+    "md5sum": "e9843340189a8dc0ee4ca6517b2a713a",
+    "ra": 137.216675,
+    "decl": 51.6044380556
+   },
+   {
+    "target": "HIP44140",
+    "mjd": 57549.91378472222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_78952_HIP44140_0052.gpuspec.0000.h5",
+    "md5sum": "8d961caba4a75d5c3c9f1c1ce27202e7",
+    "ra": 134.84875,
+    "decl": 53.9718022222
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP45038",
+    "mjd": 57549.91805555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_79321_HIP45038_0053.gpuspec.0000.h5",
+    "md5sum": "4a23d08e16a1bf754614fcb1e598004e",
+    "ra": 137.5979375,
+    "decl": 67.1336147222
+   },
+   {
+    "target": "HIP43216",
+    "mjd": 57549.88995370371,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_76892_HIP43216_0046.gpuspec.0000.h5",
+    "md5sum": "96d65ce91eee79e370eeef3d5e6a9879",
+    "ra": 132.0629125,
+    "decl": 49.5956852778
+   },
+   {
+    "target": "HIP44229",
+    "mjd": 57549.92196759259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_79659_HIP44229_0054.gpuspec.0000.h5",
+    "md5sum": "7d4bd0a7efd0bff4434b88e2484f6307",
+    "ra": 135.1275208333,
+    "decl": 70.6696086111
+   },
+   {
+    "target": "HIP44127",
+    "mjd": 57549.88600694444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_76551_HIP44127_0045.gpuspec.0000.h5",
+    "md5sum": "49c6060472fd020e8c9aff05f6952051",
+    "ra": 134.7987416667,
+    "decl": 48.0408369444
+   },
+   {
+    "target": "HIP45038",
+    "mjd": 57549.92587962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_79997_HIP45038_0055.gpuspec.0000.h5",
+    "md5sum": "0ab40e8400c202928240737e65fba738",
+    "ra": 137.597875,
+    "decl": 67.1336188889
+   },
+   {
+    "target": "HIP43194",
+    "mjd": 57549.882048611114,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_76209_HIP43194_0044.gpuspec.0000.h5",
+    "md5sum": "cabc859f08e41951ec3602bba7b485b6",
+    "ra": 131.9991666667,
+    "decl": 50.2774091667
+   },
+   {
+    "target": "HIP44544",
+    "mjd": 57549.929710648146,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_80328_HIP44544_0056.gpuspec.0000.h5",
+    "md5sum": "055b1e340869f174b3094d145d607e0c",
+    "ra": 136.1362666667,
+    "decl": 69.0255222222
+   },
+   {
+    "target": "HIP44127",
+    "mjd": 57549.87804398148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_75863_HIP44127_0043.gpuspec.0000.h5",
+    "md5sum": "1c184bb141a6a8c8828955ff1bbb5556",
+    "ra": 134.7987541667,
+    "decl": 48.0408266667
+   },
+   {
+    "target": "HIP45038",
+    "mjd": 57549.933541666665,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_80659_HIP45038_0057.gpuspec.0000.h5",
+    "md5sum": "cb1c212c196200f3e705ae46688a554d",
+    "ra": 137.5979291667,
+    "decl": 67.1336063889
+   },
+   {
+    "target": "HIP43062",
+    "mjd": 57549.87394675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_75510_HIP43062_0042.gpuspec.0000.h5",
+    "md5sum": "6622c4aca0a059afe99ac4510cdf36b9",
+    "ra": 131.5862375,
+    "decl": 50.0230002778
+   },
+   {
+    "target": "HIP44683",
+    "mjd": 57549.93734953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_80987_HIP44683_0058.gpuspec.0000.h5",
+    "md5sum": "930a64863f6bcf1e0ff0ca00b7830916",
+    "ra": 136.5933875,
+    "decl": 68.4451108333
+   },
+   {
+    "target": "HIP44127",
+    "mjd": 57549.86984953703,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_218/holding/spliced_blc0001020304050607_guppi_57549_75155_HIP44127_0041.gpuspec.0000.h5",
+    "md5sum": "8fb67c5d348e2ea3090c8a56fc4f8695",
+    "ra": 134.7987375,
+    "decl": 48.04083
+   }
+  ]
+ },
+ {
+  "win_id": "P2-15",
+  "target": "HIP89348",
+  "chunk": 75,
+  "f_center": 1651.9851608956888,
+  "scans": [
+   {
+    "target": "HIP89348",
+    "mjd": 57445.59438657408,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_51355_HIP89348_0005.gpuspec.0000.h5",
+    "md5sum": "07a65a9ed478ba2c124751eb1e8f9b17",
+    "ra": 273.4779166667,
+    "decl": 64.3972030556
+   },
+   {
+    "target": "HIP89348_OFF",
+    "mjd": 57445.59818287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_51684_HIP89348_OFF_0007.gpuspec.0000.h5",
+    "md5sum": "ac2e19cbb97a35e40243b7ea3fdd090d",
+    "ra": 273.4779416667,
+    "decl": 62.3972180556
+   },
+   {
+    "target": "HIP89348",
+    "mjd": 57445.602013888885,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_52014_HIP89348_0009.gpuspec.0000.h5",
+    "md5sum": "b186b3ca77e847ab5d76f5f37f6b55aa",
+    "ra": 273.4778916667,
+    "decl": 64.3972336111
+   },
+   {
+    "target": "HIP89348_OFF",
+    "mjd": 57445.60582175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_52344_HIP89348_OFF_0011.gpuspec.0000.h5",
+    "md5sum": "d241ac862c2e4100b183a11172f2c9ab",
+    "ra": 273.4779375,
+    "decl": 62.3972225
+   },
+   {
+    "target": "HIP89348",
+    "mjd": 57445.60965277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_52675_HIP89348_0013.gpuspec.0000.h5",
+    "md5sum": "bcfaab9cffa98a9ff429916f6e9a2114",
+    "ra": 273.4779375,
+    "decl": 64.3972055556
+   },
+   {
+    "target": "HIP89348_OFF",
+    "mjd": 57445.613483796296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_53006_HIP89348_OFF_0015.gpuspec.0000.h5",
+    "md5sum": "9b955ae3dd6ee48d9d808524e0276bdd",
+    "ra": 273.4779833333,
+    "decl": 62.3971991667
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP89474",
+    "mjd": 57445.618125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_53406_HIP89474_0017.gpuspec.0000.h5",
+    "md5sum": "bac5eeff44c103c47752bc258c9f643a",
+    "ra": 273.8846,
+    "decl": 45.2086119444
+   },
+   {
+    "target": "HIP89474_OFF",
+    "mjd": 57445.62204861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_53745_HIP89474_OFF_0019.gpuspec.0000.h5",
+    "md5sum": "fdda9bdedf9f2f779a0aada3fc07bcac",
+    "ra": 273.8845916667,
+    "decl": 47.2086002778
+   },
+   {
+    "target": "HIP89474",
+    "mjd": 57445.62596064815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_54084_HIP89474_0021.gpuspec.0000.h5",
+    "md5sum": "4ede1b4a201a67426df7563ec1c50f67",
+    "ra": 273.8845916667,
+    "decl": 45.2086144444
+   },
+   {
+    "target": "HIP89474_OFF",
+    "mjd": 57445.62987268518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_54422_HIP89474_OFF_0023.gpuspec.0000.h5",
+    "md5sum": "ad9661f73d0a14bc3cea1b21f83f5fef",
+    "ra": 273.8845791667,
+    "decl": 47.2086155556
+   },
+   {
+    "target": "HIP89474",
+    "mjd": 57445.633784722224,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_54760_HIP89474_0025.gpuspec.0000.h5",
+    "md5sum": "e46a4554301ca6b043a0e194a820478f",
+    "ra": 273.8845416667,
+    "decl": 45.20862
+   },
+   {
+    "target": "HIP89474_OFF",
+    "mjd": 57445.63769675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_55097_HIP89474_OFF_0027.gpuspec.0000.h5",
+    "md5sum": "6ed4ac22a7ac7a03d9c8d7797cf84d7d",
+    "ra": 273.8845958333,
+    "decl": 47.2086186111
+   },
+   {
+    "target": "HIP89560",
+    "mjd": 57445.64160879629,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_55436_HIP89560_0029.gpuspec.0000.h5",
+    "md5sum": "517033777c3c267fe05db4f46c3c5bb8",
+    "ra": 274.1292,
+    "decl": 45.5591622222
+   },
+   {
+    "target": "HIP89560_OFF",
+    "mjd": 57445.645520833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_55773_HIP89560_OFF_0031.gpuspec.0000.h5",
+    "md5sum": "bf93b8b880fd8ae8d3da5db06e9dfa32",
+    "ra": 274.1292166667,
+    "decl": 47.5591613889
+   },
+   {
+    "target": "HIP89560",
+    "mjd": 57445.649409722224,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_56109_HIP89560_0033.gpuspec.0000.h5",
+    "md5sum": "dce65a432e265be0139183fedea297ea",
+    "ra": 274.1291958333,
+    "decl": 45.5591677778
+   },
+   {
+    "target": "HIP89560_OFF",
+    "mjd": 57445.65329861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_56445_HIP89560_OFF_0035.gpuspec.0000.h5",
+    "md5sum": "6398257dffdee21a8a865c60690d098f",
+    "ra": 274.1291875,
+    "decl": 47.5591613889
+   },
+   {
+    "target": "HIP89560",
+    "mjd": 57445.657175925924,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_56780_HIP89560_0037.gpuspec.0000.h5",
+    "md5sum": "f75c5147ae04e0d7e06c60b477717b4c",
+    "ra": 274.1292,
+    "decl": 45.5591680556
+   },
+   {
+    "target": "HIP89560_OFF",
+    "mjd": 57445.661041666666,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_62/holding/spliced_blc02030405_2bit_guppi_57445_57115_HIP89560_OFF_0039.gpuspec.0000.h5",
+    "md5sum": "4fb8c5c7ebdbb515666bf5cc2c9ee95d",
+    "ra": 274.1291833333,
+    "decl": 47.559175
+   }
+  ]
+ },
+ {
+  "win_id": "P2-16",
+  "target": "HIP108092",
+  "chunk": 102,
+  "f_center": 1625.9765625,
+  "scans": [
+   {
+    "target": "HIP108092",
+    "mjd": 57622.30949074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_26741_Hip108092_0021.gpuspec.0000.h5",
+    "md5sum": "a6838418fc24386eb0357b71ef7380a9",
+    "ra": 328.4978333333,
+    "decl": 41.7772216667
+   },
+   {
+    "target": "HIP106970",
+    "mjd": 57622.31350694445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_27087_Hip106970_0022.gpuspec.0000.h5",
+    "md5sum": "ca34938990539023d6eb219829c436a0",
+    "ra": 324.974925,
+    "decl": 44.4321333333
+   },
+   {
+    "target": "HIP108092",
+    "mjd": 57622.31748842593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_27432_Hip108092_0023.gpuspec.0000.h5",
+    "md5sum": "f3d8f061ecb42c3823fcdee005fec9c4",
+    "ra": 328.4978291667,
+    "decl": 41.7772261111
+   },
+   {
+    "target": "HIP107156",
+    "mjd": 57622.32142361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_27772_Hip107156_0024.gpuspec.0000.h5",
+    "md5sum": "3a7c3f20a7cae13f22bdd7d336c0cff9",
+    "ra": 325.5845,
+    "decl": 43.5674994444
+   },
+   {
+    "target": "HIP108092",
+    "mjd": 57622.3253587963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_28112_Hip108092_0025.gpuspec.0000.h5",
+    "md5sum": "871798870fdbc60a900175dde149b52c",
+    "ra": 328.4978291667,
+    "decl": 41.7772202778
+   },
+   {
+    "target": "HIP107468",
+    "mjd": 57622.32938657407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_28459_Hip107468_0026.gpuspec.0000.h5",
+    "md5sum": "3a491a8bb5fb48333f7e5cbdcef5918a",
+    "ra": 326.50825,
+    "decl": 45.1058383333
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP106435",
+    "mjd": 57622.3055787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_26402_Hip106435_0020.gpuspec.0000.h5",
+    "md5sum": "02a86a4daf9f1b896f363a8496311380",
+    "ra": 323.3694833333,
+    "decl": 42.9718694444
+   },
+   {
+    "target": "HIP114622",
+    "mjd": 57622.33394675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_28853_Hip114622_0027.gpuspec.0000.h5",
+    "md5sum": "4ce0e9a0fc002846bd72c5fc39f0bbd8",
+    "ra": 348.3374208333,
+    "decl": 57.1691572222
+   },
+   {
+    "target": "HIP107346",
+    "mjd": 57622.301666666666,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_26064_Hip107346_0019.gpuspec.0000.h5",
+    "md5sum": "da7867a6bee89f67e14d14497bb346b8",
+    "ra": 326.1240791667,
+    "decl": 41.5975011111
+   },
+   {
+    "target": "HIP113498",
+    "mjd": 57622.33783564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_29190_Hip113498_0028.gpuspec.0000.h5",
+    "md5sum": "23c81b6bec9ead41de5feded92b501ae",
+    "ra": 344.7832416667,
+    "decl": 59.8146480556
+   },
+   {
+    "target": "HIP106396",
+    "mjd": 57622.29761574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_25714_Hip106396_0018.gpuspec.0000.h5",
+    "md5sum": "0433660da8d6c825a54ef712e482e01f",
+    "ra": 323.2445041667,
+    "decl": 44.97819
+   },
+   {
+    "target": "HIP114622",
+    "mjd": 57622.34174768518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_29527_Hip114622_0029.gpuspec.0000.h5",
+    "md5sum": "f9baf01589642696dbed6d886f3d845f",
+    "ra": 348.3374083333,
+    "decl": 57.1691594444
+   },
+   {
+    "target": "HIP107346",
+    "mjd": 57622.293541666666,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_25363_Hip107346_0017.gpuspec.0000.h5",
+    "md5sum": "dad851e8f6c1d9669dd647b9c6a1094c",
+    "ra": 326.1240791667,
+    "decl": 41.5975025
+   },
+   {
+    "target": "HIP113772",
+    "mjd": 57622.34563657407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_29864_Hip113772_0030.gpuspec.0000.h5",
+    "md5sum": "be45ebc14f651181e9ab878653452e48",
+    "ra": 345.6049125,
+    "decl": 59.8524802778
+   },
+   {
+    "target": "HIP106184",
+    "mjd": 57622.28949074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_25013_Hip106184_0016.gpuspec.0000.h5",
+    "md5sum": "8ae8a5e55ed01e634708854a36d39d70",
+    "ra": 322.6074125,
+    "decl": 44.8749708333
+   },
+   {
+    "target": "HIP114622",
+    "mjd": 57622.34954861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_30201_Hip114622_0031.gpuspec.0000.h5",
+    "md5sum": "6fddf5f134f4cf050c1b42e745b2be9e",
+    "ra": 348.3374,
+    "decl": 57.1691744444
+   },
+   {
+    "target": "HIP113789",
+    "mjd": 57622.35340277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_30534_Hip113789_0032.gpuspec.0000.h5",
+    "md5sum": "5fbfa69e5fe6ce7ecbc26e8cd008bf21",
+    "ra": 345.6528291667,
+    "decl": 58.8761975
+   },
+   {
+    "target": "HIP107346",
+    "mjd": 57622.28543981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_13/holding/spliced_blc0001020304050607_guppi_57622_24662_Hip107346_0015.gpuspec.0000.h5",
+    "md5sum": "46fe62e9c44e06d17156b664c163648a",
+    "ra": 326.1240833333,
+    "decl": 41.5974997222
+   }
+  ]
+ },
+ {
+  "win_id": "P2-17",
+  "target": "HIP44984",
+  "chunk": 183,
+  "f_center": 1380.679838484886,
+  "scans": [
+   {
+    "target": "HIP44984",
+    "mjd": 57515.99894675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_86309_HIP44984_0015.gpuspec.0000.h5",
+    "md5sum": "85c9716ff5920653a317ceece7ca9939",
+    "ra": 137.4429125,
+    "decl": 11.5638936111
+   },
+   {
+    "target": "HIP44071",
+    "mjd": 57516.002858796295,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_00248_HIP44071_0016.gpuspec.0000.h5",
+    "md5sum": "b6648dd1362cf33d7de3064b57aebdbc",
+    "ra": 134.6499916667,
+    "decl": 9.4569633333
+   },
+   {
+    "target": "HIP44984",
+    "mjd": 57516.00679398148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_00587_HIP44984_0017.gpuspec.0000.h5",
+    "md5sum": "7e843409304050c2f3563218cace39ae",
+    "ra": 137.4429041667,
+    "decl": 11.5638741667
+   },
+   {
+    "target": "HIP44133",
+    "mjd": 57516.01068287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_00924_HIP44133_0018.gpuspec.0000.h5",
+    "md5sum": "b2e8445a6b026b987843beaf6bec3bb1",
+    "ra": 134.8291583333,
+    "decl": 8.9822252778
+   },
+   {
+    "target": "HIP44984",
+    "mjd": 57516.01459490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_01261_HIP44984_0019.gpuspec.0000.h5",
+    "md5sum": "3c060da8b61544ed782e75d5527ce916",
+    "ra": 137.4429041667,
+    "decl": 11.5638908333
+   },
+   {
+    "target": "HIP44200",
+    "mjd": 57516.018599537034,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_01607_HIP44200_0020.gpuspec.0000.h5",
+    "md5sum": "b01a8342af391a6e5a5a03f9685c04fc",
+    "ra": 135.0499958333,
+    "decl": 13.8438902778
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP45170",
+    "mjd": 57516.02253472222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_01947_HIP45170_0021.gpuspec.0000.h5",
+    "md5sum": "a2d542056fe1252186df2faf6e85ebb2",
+    "ra": 138.0704208333,
+    "decl": 14.9969572222
+   },
+   {
+    "target": "HIP43994",
+    "mjd": 57515.99443287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_85919_HIP43994_0014.gpuspec.0000.h5",
+    "md5sum": "33a8f501fadf4fb218b64ae82bfd9123",
+    "ra": 134.3791583333,
+    "decl": -7.2672275
+   },
+   {
+    "target": "HIP44264",
+    "mjd": 57516.02644675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_02285_HIP44264_0022.gpuspec.0000.h5",
+    "md5sum": "ef853ea1fc6d67fe8644c5a76dce57f8",
+    "ra": 135.208325,
+    "decl": 12.5733341667
+   },
+   {
+    "target": "HIP44722",
+    "mjd": 57515.99052083334,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_85582_HIP44722_0013.gpuspec.0000.h5",
+    "md5sum": "4c47a473667184e1125ab8fe9354ac11",
+    "ra": 136.6874875,
+    "decl": -7.8719444444
+   },
+   {
+    "target": "HIP45170",
+    "mjd": 57516.0303587963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_02623_HIP45170_0023.gpuspec.0000.h5",
+    "md5sum": "3433a5f1e58a89edb3de3dc68851d641",
+    "ra": 138.0704041667,
+    "decl": 14.9969455556
+   },
+   {
+    "target": "HIP43859",
+    "mjd": 57515.98601851852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_85192_HIP43859_0012.gpuspec.0000.h5",
+    "md5sum": "88929069c5d2fd822a6ef67fb709daec",
+    "ra": 134.01665,
+    "decl": 11.1536155556
+   },
+   {
+    "target": "HIP44336",
+    "mjd": 57516.034375,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_02970_HIP44336_0024.gpuspec.0000.h5",
+    "md5sum": "3e1d8e059dd43af715e40d104d9435c8",
+    "ra": 135.4291708333,
+    "decl": 17.0808452778
+   },
+   {
+    "target": "HIP44722",
+    "mjd": 57515.98148148148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_84801_HIP44722_0011.gpuspec.0000.h5",
+    "md5sum": "7f21fcf8f173889a2d5f1fb699116bbe",
+    "ra": 136.6874833333,
+    "decl": -7.8719458333
+   },
+   {
+    "target": "HIP45170",
+    "mjd": 57516.03837962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_03317_HIP45170_0025.gpuspec.0000.h5",
+    "md5sum": "48909308f217b6211b0a8a8d4275c0c4",
+    "ra": 138.0704041667,
+    "decl": 14.9969386111
+   },
+   {
+    "target": "HIP43805",
+    "mjd": 57515.97694444445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_84409_HIP43805_0010.gpuspec.0000.h5",
+    "md5sum": "27ae4f23a568d52937a780888db6a43e",
+    "ra": 133.8208125,
+    "decl": 11.3713911111
+   },
+   {
+    "target": "HIP44358",
+    "mjd": 57516.042395833334,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57516_03663_HIP44358_0026.gpuspec.0000.h5",
+    "md5sum": "883fa346a840630d440da17334aca770",
+    "ra": 135.4916666667,
+    "decl": 17.3266705556
+   },
+   {
+    "target": "HIP44722",
+    "mjd": 57515.97241898148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_180/holding/spliced_blc0001020304050607_guppi_57515_84017_HIP44722_0009.gpuspec.0000.h5",
+    "md5sum": "fab9774b45e4fda249059496fecfbc72",
+    "ra": 136.6874958333,
+    "decl": -7.8719461111
+   }
+  ]
+ },
+ {
+  "win_id": "P2-18",
+  "target": "HIP91430",
+  "chunk": 269,
+  "f_center": 1136.71875,
+  "scans": [
+   {
+    "target": "HIP91430",
+    "mjd": 57598.14761574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_12754_Hip91430_0045.gpuspec.0000.h5",
+    "md5sum": "06e45fcb7ee8d61350843b30e76f8ee6",
+    "ra": 279.6866666667,
+    "decl": -14.1847244444
+   },
+   {
+    "target": "HIP90234",
+    "mjd": 57598.151666666665,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_13105_Hip90234_0046.gpuspec.0000.h5",
+    "md5sum": "9c828e1231828ba7d718bdc8295b15a6",
+    "ra": 276.1666541667,
+    "decl": -12.002695
+   },
+   {
+    "target": "HIP91430",
+    "mjd": 57598.15574074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_13456_Hip91430_0047.gpuspec.0000.h5",
+    "md5sum": "f93c6cc376283775977115dbd2aab418",
+    "ra": 279.68665,
+    "decl": -14.1847225
+   },
+   {
+    "target": "HIP90244",
+    "mjd": 57598.159791666665,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_13807_Hip90244_0048.gpuspec.0000.h5",
+    "md5sum": "9bcfc907503cf9c6a9a539588d64e8a6",
+    "ra": 276.2008208333,
+    "decl": -11.3136669444
+   },
+   {
+    "target": "HIP91430",
+    "mjd": 57598.16388888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_14160_Hip91430_0049.gpuspec.0000.h5",
+    "md5sum": "1c829ff2304ebad66b9811e2dc9b35b3",
+    "ra": 279.68665,
+    "decl": -14.1847230556
+   },
+   {
+    "target": "HIP90661",
+    "mjd": 57598.16789351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_14506_Hip90661_0050.gpuspec.0000.h5",
+    "md5sum": "52de92e35c57772fb91fb8ef92e26f11",
+    "ra": 277.4799833333,
+    "decl": -12.2883355556
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP83400",
+    "mjd": 57598.14302083333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_12358_Hip83400_0044.gpuspec.0000.h5",
+    "md5sum": "6f116c9a6e413ac40ff398b7ac20d634",
+    "ra": 255.6795833333,
+    "decl": -12.1261086111
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57598.173483796294,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_14990_Hip97222_0051.gpuspec.0000.h5",
+    "md5sum": "66c7ef84c434d92192099dd55199aa85",
+    "ra": 296.3895791667,
+    "decl": 33.5999927778
+   },
+   {
+    "target": "HIP84012",
+    "mjd": 57598.13900462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_12011_Hip84012_0043.gpuspec.0000.h5",
+    "md5sum": "97f9c466c400c1c1a0165749a59f80d4",
+    "ra": 257.5945791667,
+    "decl": -14.9533352778
+   },
+   {
+    "target": "HIP96340",
+    "mjd": 57598.17748842593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_15336_Hip96340_0052.gpuspec.0000.h5",
+    "md5sum": "00fb24f5351b0ed4d7f76e0398d2cd65",
+    "ra": 293.7954125,
+    "decl": 35.7054947222
+   },
+   {
+    "target": "HIP83335",
+    "mjd": 57598.135,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_11664_Hip83335_0042.gpuspec.0000.h5",
+    "md5sum": "bc4705baac61875d9309b337477156de",
+    "ra": 255.4679041667,
+    "decl": -13.3055275
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57598.18177083333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_15705_Hip97222_0053.gpuspec.0000.h5",
+    "md5sum": "7026aabd4f8d8a29f621750676b07b6c",
+    "ra": 296.389575,
+    "decl": 33.5999930556
+   },
+   {
+    "target": "HIP84012",
+    "mjd": 57598.1309837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_11317_Hip84012_0041.gpuspec.0000.h5",
+    "md5sum": "b775d1af3d9a29f070c208fb41af2f21",
+    "ra": 257.5945666667,
+    "decl": -14.9533375
+   },
+   {
+    "target": "HIP96387",
+    "mjd": 57598.18634259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_16100_Hip96387_0054.gpuspec.0000.h5",
+    "md5sum": "87fdaf0a32754c4527c95fd62eb1916b",
+    "ra": 293.9512458333,
+    "decl": 36.9445627778
+   },
+   {
+    "target": "HIP83276",
+    "mjd": 57598.126967592594,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_10970_Hip83276_0040.gpuspec.0000.h5",
+    "md5sum": "954b12af4564875eedc23350c359d1ee",
+    "ra": 255.2950041667,
+    "decl": -13.1114419444
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57598.19130787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_16529_Hip97222_0055.gpuspec.0000.h5",
+    "md5sum": "42e3afadad371e8a19db27b90272f95d",
+    "ra": 296.3895666667,
+    "decl": 33.5999963889
+   },
+   {
+    "target": "HIP84012",
+    "mjd": 57598.12293981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_10623_Hip84012_0039.gpuspec.0000.h5",
+    "md5sum": "35a3362bf26bc77c8a1868b36df3b2bf",
+    "ra": 257.5945708333,
+    "decl": -14.9533338889
+   },
+   {
+    "target": "HIP96446",
+    "mjd": 57598.19626157408,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_247/holding/spliced_blc0001020304050607_guppi_57598_16958_Hip96446_0056.gpuspec.0000.h5",
+    "md5sum": "f05e703e64d4232b7485e8888e750e56",
+    "ra": 294.1274958333,
+    "decl": 36.6324444444
+   }
+  ]
+ },
+ {
+  "win_id": "P2-19",
+  "target": "HIP73695",
+  "chunk": 158,
+  "f_center": 1455.0108592975719,
+  "scans": [
+   {
+    "target": "HIP73695",
+    "mjd": 57549.16753472222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_14476_HIP73695_0039.gpuspec.0000.h5",
+    "md5sum": "a77bc6f3b2ee4050631e138afdfa9dad",
+    "ra": 225.9441666667,
+    "decl": 47.6538816667
+   },
+   {
+    "target": "HIP72824",
+    "mjd": 57549.1716087963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_14828_HIP72824_0040.gpuspec.0000.h5",
+    "md5sum": "3a028c670de736ed1a4a965bed860a7b",
+    "ra": 223.2824958333,
+    "decl": 50.6429480556
+   },
+   {
+    "target": "HIP73695",
+    "mjd": 57549.17569444444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_15181_HIP73695_0041.gpuspec.0000.h5",
+    "md5sum": "c5acbb5d79f2566655bb229a462efdaf",
+    "ra": 225.9441625,
+    "decl": 47.6538905556
+   },
+   {
+    "target": "HIP73100",
+    "mjd": 57549.1797337963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_15529_HIP73100_0042.gpuspec.0000.h5",
+    "md5sum": "b82f044341a70855d2e0919add431b75",
+    "ra": 224.0954166667,
+    "decl": 49.6290022222
+   },
+   {
+    "target": "HIP73695",
+    "mjd": 57549.18376157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_15878_HIP73695_0043.gpuspec.0000.h5",
+    "md5sum": "d65bae5204fdb5771fd82d32bb70dfca",
+    "ra": 225.9441708333,
+    "decl": 47.6538805556
+   },
+   {
+    "target": "HIP73382",
+    "mjd": 57549.18785879629,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_16231_HIP73382_0044.gpuspec.0000.h5",
+    "md5sum": "d65263d12dd6941fed77d2f100af6e1a",
+    "ra": 224.9329041667,
+    "decl": 49.8430833333
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP72526",
+    "mjd": 57549.16354166667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_14131_HIP72526_0038.gpuspec.0000.h5",
+    "md5sum": "bb9a5e4f42afac6d9c1dc6684c625710",
+    "ra": 222.425,
+    "decl": 48.531385
+   },
+   {
+    "target": "HIP75829",
+    "mjd": 57549.19273148148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_16652_HIP75829_0045.gpuspec.0000.h5",
+    "md5sum": "a4c7646d7bb7d05217c0adafe62deec2",
+    "ra": 232.342,
+    "decl": 80.45055
+   },
+   {
+    "target": "HIP73470",
+    "mjd": 57549.15943287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_13775_HIP73470_0037.gpuspec.0000.h5",
+    "md5sum": "e2c0652bc543d2b26aa9c8bd239072de",
+    "ra": 225.2329166667,
+    "decl": 45.4277713889
+   },
+   {
+    "target": "HIP74866",
+    "mjd": 57549.196747685186,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_16999_HIP74866_0046.gpuspec.0000.h5",
+    "md5sum": "ea12e2fbdb0e0a6ea3c6f51baf68b249",
+    "ra": 229.48947,
+    "decl": 83.85946
+   },
+   {
+    "target": "HIP72524",
+    "mjd": 57549.15530092592,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_13419_HIP72524_0036.gpuspec.0000.h5",
+    "md5sum": "9ce867746f28e023210417dd5ee6a889",
+    "ra": 222.4225,
+    "decl": 48.7205602778
+   },
+   {
+    "target": "HIP75829",
+    "mjd": 57549.20076388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_17346_HIP75829_0047.gpuspec.0000.h5",
+    "md5sum": "a853f5dc392669fcedd069f90335107a",
+    "ra": 232.34204,
+    "decl": 80.45055
+   },
+   {
+    "target": "HIP73470",
+    "mjd": 57549.15122685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_13066_HIP73470_0035.gpuspec.0000.h5",
+    "md5sum": "50ee9adfc69d1f806192434adc263813",
+    "ra": 225.2329166667,
+    "decl": 45.4277736111
+   },
+   {
+    "target": "HIP75407",
+    "mjd": 57549.2046875,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_17685_HIP75407_0048.gpuspec.0000.h5",
+    "md5sum": "092f7afe11b0841dc7cc26bd3e131554",
+    "ra": 231.11836,
+    "decl": 81.89495
+   },
+   {
+    "target": "HIP72325",
+    "mjd": 57549.147210648145,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_12719_HIP72325_0034.gpuspec.0000.h5",
+    "md5sum": "1f20e7f000aeb3105cca4807c1a23739",
+    "ra": 221.8479166667,
+    "decl": 47.9093352778
+   },
+   {
+    "target": "HIP73470",
+    "mjd": 57549.14318287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_12372_HIP73470_0033.gpuspec.0000.h5",
+    "md5sum": "8367739e99637410e8340960a2ea7ccc",
+    "ra": 225.2329166667,
+    "decl": 45.4277736111
+   },
+   {
+    "target": "HIP72193",
+    "mjd": 57549.13905092593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_12014_HIP72193_0032.gpuspec.0000.h5",
+    "md5sum": "07e15c2f160ed786cab9b2d6a31193f0",
+    "ra": 221.4908208333,
+    "decl": 51.6265280556
+   },
+   {
+    "target": "HIP73100",
+    "mjd": 57549.13501157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_217/holding/spliced_blc0001020304050607_guppi_57549_11666_HIP73100_0031.gpuspec.0000.h5",
+    "md5sum": "2590763d04b5658a1ee7524b9275e90b",
+    "ra": 224.0954,
+    "decl": 49.6290066667
+   }
+  ]
+ },
+ {
+  "win_id": "P2-20",
+  "target": "HIP112870",
+  "chunk": 156,
+  "f_center": 1411.1526534625866,
+  "scans": [
+   {
+    "target": "HIP112870",
+    "mjd": 57486.62400462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_53915_HIP112870_0009.gpuspec.0000.h5",
+    "md5sum": "8211827659328ba0cec4fb4e63f1fe55",
+    "ra": 342.8612375,
+    "decl": 13.9708352778
+   },
+   {
+    "target": "HIP112870_OFF",
+    "mjd": 57486.6278125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_54243_HIP112870_OFF_0010.gpuspec.0000.h5",
+    "md5sum": "22be961e2164de5f34d0bf4168958bfa",
+    "ra": 342.8612458333,
+    "decl": 15.9708577778
+   },
+   {
+    "target": "HIP112870",
+    "mjd": 57486.6316087963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_54571_HIP112870_0011.gpuspec.0000.h5",
+    "md5sum": "05db52454a903ca1fc7081edc486af89",
+    "ra": 342.8612291667,
+    "decl": 13.9708
+   },
+   {
+    "target": "HIP112870_OFF",
+    "mjd": 57486.63539351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_54899_HIP112870_OFF_0012.gpuspec.0000.h5",
+    "md5sum": "cb37bedf844cc0c82d75b1412b679841",
+    "ra": 342.8612583333,
+    "decl": 15.9708527778
+   },
+   {
+    "target": "HIP112870",
+    "mjd": 57486.639189814814,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_55226_HIP112870_0013.gpuspec.0000.h5",
+    "md5sum": "6ff54bdc100dceaea43e303df1fc78d1",
+    "ra": 342.8612375,
+    "decl": 13.9708472222
+   },
+   {
+    "target": "HIP112870_OFF",
+    "mjd": 57486.64297453704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_55553_HIP112870_OFF_0014.gpuspec.0000.h5",
+    "md5sum": "c716b9074344477e5cf6fd6b5bccc28e",
+    "ra": 342.8612458333,
+    "decl": 15.9708558333
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP112918",
+    "mjd": 57486.64701388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_55903_HIP112918_0015.gpuspec.0000.h5",
+    "md5sum": "ed30f65ce8c600dda018fed6ac311dfb",
+    "ra": 343.01125,
+    "decl": 23.4125066667
+   },
+   {
+    "target": "HIP112774_OFF",
+    "mjd": 57486.61951388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_53526_HIP112774_OFF_0008.gpuspec.0000.h5",
+    "md5sum": "5dd532c024258086c10a4bb67c996caa",
+    "ra": 342.5804125,
+    "decl": -5.5883402778
+   },
+   {
+    "target": "HIP112918_OFF",
+    "mjd": 57486.65085648148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_56235_HIP112918_OFF_0016.gpuspec.0000.h5",
+    "md5sum": "944596a2c361aef08dfa6acd9b4f7814",
+    "ra": 343.0112458333,
+    "decl": 25.4125011111
+   },
+   {
+    "target": "HIP112774",
+    "mjd": 57486.61571759259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_53198_HIP112774_0007.gpuspec.0000.h5",
+    "md5sum": "b76e321e61ae30674ac12da3c3b8fa6e",
+    "ra": 342.5804125,
+    "decl": -7.5883294444
+   },
+   {
+    "target": "HIP112918",
+    "mjd": 57486.654710648145,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_56568_HIP112918_0017.gpuspec.0000.h5",
+    "md5sum": "a1e4c642d4e36018ea7d820ac45af0ce",
+    "ra": 343.0112416667,
+    "decl": 23.4125102778
+   },
+   {
+    "target": "HIP112774_OFF",
+    "mjd": 57486.611909722225,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_52870_HIP112774_OFF_0006.gpuspec.0000.h5",
+    "md5sum": "29b21ec0e8003de07f3db9434bd59d50",
+    "ra": 342.5804041667,
+    "decl": -5.5883263889
+   },
+   {
+    "target": "HIP112918_OFF",
+    "mjd": 57486.658587962964,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_56902_HIP112918_OFF_0018.gpuspec.0000.h5",
+    "md5sum": "77aec9caf9e9d7180369528e4439aa1c",
+    "ra": 343.0112541667,
+    "decl": 25.4125138889
+   },
+   {
+    "target": "HIP112774",
+    "mjd": 57486.608125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_52542_HIP112774_0005.gpuspec.0000.h5",
+    "md5sum": "81dc322ea79155036dc62373e7f416c3",
+    "ra": 342.5803958333,
+    "decl": -7.58833
+   },
+   {
+    "target": "HIP112918",
+    "mjd": 57486.662453703706,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_57236_HIP112918_0019.gpuspec.0000.h5",
+    "md5sum": "5ea25b0fd48df2fc253e89b5081e79bf",
+    "ra": 343.0112458333,
+    "decl": 23.41251
+   },
+   {
+    "target": "HIP112774_OFF",
+    "mjd": 57486.6043287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_52214_HIP112774_OFF_0004.gpuspec.0000.h5",
+    "md5sum": "4285fe08bcf05f72a928ebe38b65f311",
+    "ra": 342.5804041667,
+    "decl": -5.5883305556
+   },
+   {
+    "target": "HIP112918_OFF",
+    "mjd": 57486.66630787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_57570_HIP112918_OFF_0020.gpuspec.0000.h5",
+    "md5sum": "75af7603cca69571aa4ac28d10e6ec9d",
+    "ra": 343.0112458333,
+    "decl": 25.412495
+   },
+   {
+    "target": "HIP112774",
+    "mjd": 57486.60054398148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_134/holding/spliced_blc02030405_2bit_guppi_57486_51887_HIP112774_0003.gpuspec.0000.h5",
+    "md5sum": "d076611b923405c5f51fa96d20238988",
+    "ra": 342.5804125,
+    "decl": -7.588315
+   }
+  ]
+ },
+ {
+  "win_id": "P2-21",
+  "target": "HIP15457",
+  "chunk": 130,
+  "f_center": 1543.9453125,
+  "scans": [
+   {
+    "target": "HIP15457",
+    "mjd": 57557.6512037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_56264_HIP15457_0029.gpuspec.0000.h5",
+    "md5sum": "3e642797ba7f9d7f4ae181d148df4c47",
+    "ra": 49.8412541667,
+    "decl": 3.3705661111
+   },
+   {
+    "target": "HIP14384",
+    "mjd": 57557.65521990741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_56612_HIP14384_0030.gpuspec.0000.h5",
+    "md5sum": "bb7604393f3ed300fb74d926a79c36e4",
+    "ra": 46.3887458333,
+    "decl": 6.1955633333
+   },
+   {
+    "target": "HIP15457",
+    "mjd": 57557.65924768519,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_56959_HIP15457_0031.gpuspec.0000.h5",
+    "md5sum": "d122fceb99a988bf6c504e966a1440e8",
+    "ra": 49.8412416667,
+    "decl": 3.3705619444
+   },
+   {
+    "target": "HIP14437",
+    "mjd": 57557.66324074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_57304_HIP14437_0032.gpuspec.0000.h5",
+    "md5sum": "e8fd576d10f8f3924bc95ce6cd8bd957",
+    "ra": 46.5929125,
+    "decl": 5.2785272222
+   },
+   {
+    "target": "HIP15457",
+    "mjd": 57557.667233796295,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_57649_HIP15457_0033.gpuspec.0000.h5",
+    "md5sum": "7cb43e080020e81d8be0a8785034fd5e",
+    "ra": 49.8412458333,
+    "decl": 3.3705522222
+   },
+   {
+    "target": "HIP14477",
+    "mjd": 57557.67122685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_57994_HIP14477_0034.gpuspec.0000.h5",
+    "md5sum": "4d15ccc5b5b231f6141823ba7cfbd972",
+    "ra": 46.7091625,
+    "decl": 5.6501663889
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP14298",
+    "mjd": 57557.64707175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_55908_HIP14298_0028.gpuspec.0000.h5",
+    "md5sum": "a4276efaf426f842d7667f94dd9d0eb8",
+    "ra": 46.0841541667,
+    "decl": 11.1362544444
+   },
+   {
+    "target": "HIP16852",
+    "mjd": 57557.67539351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_58355_HIP16852_0035.gpuspec.0000.h5",
+    "md5sum": "aafb4d29348c476cd5c635c0c530302d",
+    "ra": 54.2170958333,
+    "decl": 0.3994497222
+   },
+   {
+    "target": "HIP15099",
+    "mjd": 57557.6430787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_55563_HIP15099_0027.gpuspec.0000.h5",
+    "md5sum": "c8f7ea6addaaba9b09384b2e102bf992",
+    "ra": 48.6983208333,
+    "decl": 8.9788991667
+   },
+   {
+    "target": "HIP15732",
+    "mjd": 57557.67938657408,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_58700_HIP15732_0036.gpuspec.0000.h5",
+    "md5sum": "e7bc9d362c43d38e825957175a6bdc67",
+    "ra": 50.6758208333,
+    "decl": 2.4686975
+   },
+   {
+    "target": "HIP16852",
+    "mjd": 57557.68337962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_59045_HIP16852_0037.gpuspec.0000.h5",
+    "md5sum": "cc720e91ce6cb2432a6c1d76738ada6f",
+    "ra": 54.2170833333,
+    "decl": 0.3994455556
+   },
+   {
+    "target": "HIP14175",
+    "mjd": 57557.63905092593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_55214_HIP14175_0026.gpuspec.0000.h5",
+    "md5sum": "5f0a19754693bee74ec12307e5a85ec6",
+    "ra": 45.6933208333,
+    "decl": 12.3539911111
+   },
+   {
+    "target": "HIP15779",
+    "mjd": 57557.687372685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_59390_HIP15779_0038.gpuspec.0000.h5",
+    "md5sum": "d95006b9b16e57e555a4158204e71f94",
+    "ra": 50.834575,
+    "decl": 2.8490855556
+   },
+   {
+    "target": "HIP15099",
+    "mjd": 57557.635,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_54864_HIP15099_0025.gpuspec.0000.h5",
+    "md5sum": "ef65945894ebaefa3f9d32cb7620b760",
+    "ra": 48.6983166667,
+    "decl": 8.9788941667
+   },
+   {
+    "target": "HIP16852",
+    "mjd": 57557.69136574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_59735_HIP16852_0039.gpuspec.0000.h5",
+    "md5sum": "4620668e77d65fe917fed537dad840f2",
+    "ra": 54.217075,
+    "decl": 0.3994447222
+   },
+   {
+    "target": "HIP14172",
+    "mjd": 57557.6309837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_54517_HIP14172_0024.gpuspec.0000.h5",
+    "md5sum": "fc9b3b4257d6f132e618afb9ef1d750a",
+    "ra": 45.6858166667,
+    "decl": 11.0127477778
+   },
+   {
+    "target": "HIP15830",
+    "mjd": 57557.6953587963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_60080_HIP15830_0040.gpuspec.0000.h5",
+    "md5sum": "a1bf8074720eb5acf77001106a4efac8",
+    "ra": 50.978325,
+    "decl": 3.0435633333
+   },
+   {
+    "target": "HIP15099",
+    "mjd": 57557.626967592594,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_224/holding/spliced_blc0001020304050607_guppi_57557_54170_HIP15099_0023.gpuspec.0000.h5",
+    "md5sum": "066b5a6b7e1b252fb76360e3c75835e7",
+    "ra": 48.6983208333,
+    "decl": 8.9788736111
+   }
+  ]
+ },
+ {
+  "win_id": "P2-22",
+  "target": "HIP102843",
+  "chunk": 124,
+  "f_center": 1561.5234375,
+  "scans": [
+   {
+    "target": "HIP102843",
+    "mjd": 57683.04777777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_04129_HIP102843_0009.gpuspec.0000.h5",
+    "md5sum": "a229a7d70d95c0750bc18f06a501a08a",
+    "ra": 312.52075,
+    "decl": 44.0597247222
+   },
+   {
+    "target": "HIP101825",
+    "mjd": 57683.05180555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_04477_HIP101825_0010.gpuspec.0000.h5",
+    "md5sum": "cf6318cb45c3e576d39533c65b6b98cc",
+    "ra": 309.5207458333,
+    "decl": 46.8855513889
+   },
+   {
+    "target": "HIP102843",
+    "mjd": 57683.05584490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_04825_HIP102843_0011.gpuspec.0000.h5",
+    "md5sum": "b0cb095c068201c1731df563a909180c",
+    "ra": 312.5207583333,
+    "decl": 44.0597161111
+   },
+   {
+    "target": "HIP101934",
+    "mjd": 57683.05975694444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_05163_HIP101934_0012.gpuspec.0000.h5",
+    "md5sum": "45dd84a44b409291d859940bf123d722",
+    "ra": 309.8461708333,
+    "decl": 45.6666675
+   },
+   {
+    "target": "HIP102843",
+    "mjd": 57683.06366898148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_05501_HIP102843_0013.gpuspec.0000.h5",
+    "md5sum": "8b8249469a17f291d954576e52c318ef",
+    "ra": 312.5207541667,
+    "decl": 44.0597208333
+   },
+   {
+    "target": "HIP101963",
+    "mjd": 57683.067719907405,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_05852_HIP101963_0014.gpuspec.0000.h5",
+    "md5sum": "9ec05365bd9c1ea1a99425b55105b4df",
+    "ra": 309.9374208333,
+    "decl": 47.3452741667
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP102870",
+    "mjd": 57683.07193287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_06216_HIP102870_0015.gpuspec.0000.h5",
+    "md5sum": "32068c6c26af3d58ca27ef43b4fbf96e",
+    "ra": 312.6395,
+    "decl": 52.9013841667
+   },
+   {
+    "target": "HIP102466",
+    "mjd": 57683.042962962965,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_03712_HIP102466_0008.gpuspec.0000.h5",
+    "md5sum": "18e2ae44a60c26f7165f9b64c8d84376",
+    "ra": 311.456125,
+    "decl": 68.5516638889
+   },
+   {
+    "target": "HIP101900",
+    "mjd": 57683.07587962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_06556_HIP101900_0016.gpuspec.0000.h5",
+    "md5sum": "c6afe598775c3898262d085dea4b013f",
+    "ra": 309.7499125,
+    "decl": 56.0049444444
+   },
+   {
+    "target": "HIP102253",
+    "mjd": 57683.0391087963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_03380_HIP102253_0007.gpuspec.0000.h5",
+    "md5sum": "9fb2fe9a9a519408152c555576dcde51",
+    "ra": 310.7957375,
+    "decl": 66.6574966667
+   },
+   {
+    "target": "HIP102870",
+    "mjd": 57683.07981481482,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_06897_HIP102870_0017.gpuspec.0000.h5",
+    "md5sum": "7d600cc5939803dd108f1e20235d7740",
+    "ra": 312.6394958333,
+    "decl": 52.9013875
+   },
+   {
+    "target": "HIP102429",
+    "mjd": 57683.03527777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_03048_HIP102429_0006.gpuspec.0000.h5",
+    "md5sum": "6f29951490a6de3b91636aa5459d4532",
+    "ra": 311.3365791667,
+    "decl": 68.8724166667
+   },
+   {
+    "target": "HIP101903",
+    "mjd": 57683.08378472222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_07239_HIP101903_0018.gpuspec.0000.h5",
+    "md5sum": "4562ec4ed825e5628bf8a0a87172a251",
+    "ra": 309.7540875,
+    "decl": 56.1887777778
+   },
+   {
+    "target": "HIP102253",
+    "mjd": 57683.03142361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_02716_HIP102253_0005.gpuspec.0000.h5",
+    "md5sum": "e5aabf2f751b4d419041659513da7005",
+    "ra": 310.7957416667,
+    "decl": 66.6575
+   },
+   {
+    "target": "HIP102870",
+    "mjd": 57683.08773148148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_07581_HIP102870_0019.gpuspec.0000.h5",
+    "md5sum": "604e8a02c13af548f553d0d07263e634",
+    "ra": 312.6394916667,
+    "decl": 52.9013883333
+   },
+   {
+    "target": "HIP101701",
+    "mjd": 57683.027592592596,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_02384_HIP101701_0004.gpuspec.0000.h5",
+    "md5sum": "b324181805ec2e36e8dc4ec6aa496300",
+    "ra": 309.2069916667,
+    "decl": 68.5580880556
+   },
+   {
+    "target": "HIP102001",
+    "mjd": 57683.0915625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_07912_HIP102001_0020.gpuspec.0000.h5",
+    "md5sum": "cc58aec2ded3f49d705425419d4166d2",
+    "ra": 310.0549291667,
+    "decl": 54.2675013889
+   },
+   {
+    "target": "HIP102253",
+    "mjd": 57683.02375,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_50/holding/spliced_blc0001020304050607_guppi_57683_02052_HIP102253_0003.gpuspec.0000.h5",
+    "md5sum": "49d53acb3d035487ad119d17c4de6fff",
+    "ra": 310.79575,
+    "decl": 66.6574991667
+   }
+  ]
+ },
+ {
+  "win_id": "P2-23",
+  "target": "HIP65515",
+  "chunk": 140,
+  "f_center": 1508.5291942827055,
+  "scans": [
+   {
+    "target": "HIP65515",
+    "mjd": 57537.16747685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_14470_HIP65515_0021.gpuspec.0000.h5",
+    "md5sum": "0430c0341b5d8b8cccf1478cc0420304",
+    "ra": 201.4379,
+    "decl": 56.9702747222
+   },
+   {
+    "target": "HIP64604",
+    "mjd": 57537.17152777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_14820_HIP64604_0022.gpuspec.0000.h5",
+    "md5sum": "b18c10d1d42620dc601c804c8d57e697",
+    "ra": 198.6195833333,
+    "decl": 53.8155566667
+   },
+   {
+    "target": "HIP65515",
+    "mjd": 57537.175578703704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_15170_HIP65515_0023.gpuspec.0000.h5",
+    "md5sum": "ab86fe9a5d460c224a5bba1695aa1a37",
+    "ra": 201.4378916667,
+    "decl": 56.9702961111
+   },
+   {
+    "target": "HIP64606",
+    "mjd": 57537.1797337963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_15529_HIP64606_0024.gpuspec.0000.h5",
+    "md5sum": "3adcd22ca6b1994de3acecd45f76a323",
+    "ra": 198.6254166667,
+    "decl": 51.6043116667
+   },
+   {
+    "target": "HIP65515",
+    "mjd": 57537.18386574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_15887_HIP65515_0025.gpuspec.0000.h5",
+    "md5sum": "3585a995702268fd9a218360bcdb40ee",
+    "ra": 201.437925,
+    "decl": 56.9702727778
+   },
+   {
+    "target": "HIP64668",
+    "mjd": 57537.18797453704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_16242_HIP64668_0026.gpuspec.0000.h5",
+    "md5sum": "0f709940df513a223eee1cb031940098",
+    "ra": 198.8295833333,
+    "decl": 52.2781136111
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP64782",
+    "mjd": 57537.16324074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_14105_HIP64782_0020.gpuspec.0000.h5",
+    "md5sum": "0a772ad849d49353710b9c780f7d73b8",
+    "ra": 199.1549875,
+    "decl": 50.5712713889
+   },
+   {
+    "target": "HIP65530",
+    "mjd": 57537.19230324074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_16615_HIP65530_0027.gpuspec.0000.h5",
+    "md5sum": "b78f9cb5fb587966ae0d0bce68570794",
+    "ra": 201.49543,
+    "decl": 63.26222
+   },
+   {
+    "target": "HIP65477",
+    "mjd": 57537.159108796295,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_13748_HIP65477_0019.gpuspec.0000.h5",
+    "md5sum": "2ddb6d5e8164bd8d9838ba1a4af248fc",
+    "ra": 201.3070875,
+    "decl": 54.9877669444
+   },
+   {
+    "target": "HIP64600",
+    "mjd": 57537.19635416667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_16965_HIP64600_0028.gpuspec.0000.h5",
+    "md5sum": "5781f722a74da69d0345509f15ebf56f",
+    "ra": 198.60794,
+    "decl": 59.07181
+   },
+   {
+    "target": "HIP65530",
+    "mjd": 57537.20040509259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_17315_HIP65530_0029.gpuspec.0000.h5",
+    "md5sum": "bbd92952fe7f726ea3e0dbf416d17b90",
+    "ra": 201.49541,
+    "decl": 63.26223
+   },
+   {
+    "target": "HIP64689",
+    "mjd": 57537.15497685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_13391_HIP64689_0018.gpuspec.0000.h5",
+    "md5sum": "70a9ed6f21c1dd58c56152b41eb9d092",
+    "ra": 198.8787625,
+    "decl": 50.8326888889
+   },
+   {
+    "target": "HIP64605",
+    "mjd": 57537.204421296294,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_17662_HIP64605_0030.gpuspec.0000.h5",
+    "md5sum": "2d8c9287d136ffc7bf96218321633416",
+    "ra": 198.62167,
+    "decl": 59.61961
+   },
+   {
+    "target": "HIP65477",
+    "mjd": 57537.15084490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_13034_HIP65477_0017.gpuspec.0000.h5",
+    "md5sum": "050eba78ee6dcc84c21666917ae42a2b",
+    "ra": 201.3071125,
+    "decl": 54.9877719444
+   },
+   {
+    "target": "HIP64606",
+    "mjd": 57537.14674768518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_12679_HIP64606_0016.gpuspec.0000.h5",
+    "md5sum": "0f33f7ac94604738bb20e3bee8f1bf58",
+    "ra": 198.6254166667,
+    "decl": 51.6043066667
+   },
+   {
+    "target": "HIP65477",
+    "mjd": 57537.14263888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_12324_HIP65477_0015.gpuspec.0000.h5",
+    "md5sum": "d9d0bbfc8520854e7024b661b1a5ce9d",
+    "ra": 201.3070833333,
+    "decl": 54.9877691667
+   },
+   {
+    "target": "HIP64782",
+    "mjd": 57537.1384837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_11965_HIP64782_0014.gpuspec.0000.h5",
+    "md5sum": "872871bf83016efdf718a09d2d885ae2",
+    "ra": 199.1549791667,
+    "decl": 50.57129
+   },
+   {
+    "target": "HIP65378",
+    "mjd": 57537.1343287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_208/holding/spliced_blc0001020304050607_guppi_57537_11606_HIP65378_0013.gpuspec.0000.h5",
+    "md5sum": "f98cbcc5ecff0b8ce73117bb31485f9e",
+    "ra": 200.982075,
+    "decl": 54.9249927778
+   }
+  ]
+ },
+ {
+  "win_id": "P2-24",
+  "target": "HIP28614",
+  "chunk": 13,
+  "f_center": 1886.71875,
+  "scans": [
+   {
+    "target": "HIP28614",
+    "mjd": 57641.5315625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_45928_HIP28614_0009.gpuspec.0000.h5",
+    "md5sum": "a4209d7413beabfc332d7fc41daba75f",
+    "ra": 90.5957375,
+    "decl": 9.6469361111
+   },
+   {
+    "target": "HIP27390",
+    "mjd": 57641.53563657407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_46279_HIP27390_0010.gpuspec.0000.h5",
+    "md5sum": "5a26b723a49354a36b12f20162689dbf",
+    "ra": 87.00825,
+    "decl": 12.41833
+   },
+   {
+    "target": "HIP28614",
+    "mjd": 57641.5396875,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_46630_HIP28614_0011.gpuspec.0000.h5",
+    "md5sum": "58f6365bd0c37a9b2308c9b02992497e",
+    "ra": 90.5957416667,
+    "decl": 9.6469463889
+   },
+   {
+    "target": "HIP27453",
+    "mjd": 57641.54372685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_46979_HIP27453_0012.gpuspec.0000.h5",
+    "md5sum": "b28bdfe71d89761244ce3a695181f5da",
+    "ra": 87.1969916667,
+    "decl": 11.9972252778
+   },
+   {
+    "target": "HIP28614",
+    "mjd": 57641.54777777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_47328_HIP28614_0013.gpuspec.0000.h5",
+    "md5sum": "fcb028b10bb70bc252f5b986f8189d1c",
+    "ra": 90.5957375,
+    "decl": 9.6469422222
+   },
+   {
+    "target": "HIP27511",
+    "mjd": 57641.55180555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_47677_HIP27511_0014.gpuspec.0000.h5",
+    "md5sum": "9567f8afa57593767031fe00643bb2b9",
+    "ra": 87.3869916667,
+    "decl": 12.6511113889
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP27089",
+    "mjd": 57641.52690972222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_45526_HIP27089_0008.gpuspec.0000.h5",
+    "md5sum": "f32d3d6c3ce484258c8f1b0e49103ad0",
+    "ra": 86.163225,
+    "decl": -11.9010866667
+   },
+   {
+    "target": "HIP27390",
+    "mjd": 57641.559895833336,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_48375_HIP27390_0016.gpuspec.0000.h5",
+    "md5sum": "d445e396baab07b35dd06c7ca8eb84f4",
+    "ra": 87.0082375,
+    "decl": 12.4183397222
+   },
+   {
+    "target": "HIP28103",
+    "mjd": 57641.522997685184,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_45187_HIP28103_0007.gpuspec.0000.h5",
+    "md5sum": "b28583ffc54641bc074b00b4c916ae86",
+    "ra": 89.1007583333,
+    "decl": -14.5111119444
+   },
+   {
+    "target": "HIP26962",
+    "mjd": 57641.51902777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_44845_HIP26962_0006.gpuspec.0000.h5",
+    "md5sum": "c5b4994f1b8f3e3840ccdce2cc6418e7",
+    "ra": 85.8257416667,
+    "decl": -9.9655311111
+   },
+   {
+    "target": "HIP27453",
+    "mjd": 57641.56793981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_49071_HIP27453_0018.gpuspec.0000.h5",
+    "md5sum": "6f6bc8214eafba5aa5a21795dfd4b637",
+    "ra": 87.1969916667,
+    "decl": 11.9972252778
+   },
+   {
+    "target": "HIP28103",
+    "mjd": 57641.51509259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_44504_HIP28103_0005.gpuspec.0000.h5",
+    "md5sum": "f865d256b252fc93916dc6058a37a860",
+    "ra": 89.1007333333,
+    "decl": -14.5111080556
+   },
+   {
+    "target": "HIP26941",
+    "mjd": 57641.511145833334,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_44163_HIP26941_0004.gpuspec.0000.h5",
+    "md5sum": "582800a1d1f7a712a438e7a9472b1607",
+    "ra": 85.7540791667,
+    "decl": -10.8533886111
+   },
+   {
+    "target": "HIP27511",
+    "mjd": 57641.5759837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_49766_HIP27511_0020.gpuspec.0000.h5",
+    "md5sum": "b722a40457dc051998983c162c3ffc5e",
+    "ra": 87.3869916667,
+    "decl": 12.6511161111
+   },
+   {
+    "target": "HIP28103",
+    "mjd": 57641.507210648146,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_43823_HIP28103_0003.gpuspec.0000.h5",
+    "md5sum": "1e7a819192f6e7e68d3d0cf315504ec4",
+    "ra": 89.1007458333,
+    "decl": -14.5111144444
+   },
+   {
+    "target": "HIP29800",
+    "mjd": 57641.58005787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_50118_HIP29800_0021.gpuspec.0000.h5",
+    "md5sum": "dd9277cc2ff6b2555f78cfd21c950c9a",
+    "ra": 94.1111541667,
+    "decl": 12.2727905556
+   },
+   {
+    "target": "HIP28103",
+    "mjd": 57641.49988425926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_43190_HIP28103_0002.gpuspec.0000.h5",
+    "md5sum": "9fd56477073bab02e658600686dbc44b",
+    "ra": 89.10075,
+    "decl": -14.51111
+   },
+   {
+    "target": "HIP28663",
+    "mjd": 57641.5840625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_22/holding/spliced_blc0001020304050607_guppi_57641_50464_HIP28663_0022.gpuspec.0000.h5",
+    "md5sum": "952358a1f34693b81c88417c3de4119e",
+    "ra": 90.7832416667,
+    "decl": 14.3652852778
+   }
+  ]
+ },
+ {
+  "win_id": "P2-25",
+  "target": "HIP98036",
+  "chunk": 215,
+  "f_center": 1294.921875,
+  "scans": [
+   {
+    "target": "HIP98036",
+    "mjd": 57665.031064814815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_02685_HIP98036_0051.gpuspec.0000.h5",
+    "md5sum": "2ac9d022be1ba65549b0efb7b75dee6b",
+    "ra": 298.8282458333,
+    "decl": 6.4044533333
+   },
+   {
+    "target": "HIP96943",
+    "mjd": 57665.03519675926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_03042_HIP96943_0052.gpuspec.0000.h5",
+    "md5sum": "c6c2f65690621606e31313852d81ab76",
+    "ra": 295.6132375,
+    "decl": 8.1546930556
+   },
+   {
+    "target": "HIP98036",
+    "mjd": 57665.0393287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_03399_HIP98036_0053.gpuspec.0000.h5",
+    "md5sum": "f49a5488674bebe9172a8e247a34f293",
+    "ra": 298.8282416667,
+    "decl": 6.4044475
+   },
+   {
+    "target": "HIP96969",
+    "mjd": 57665.0434837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_03757_HIP96969_0054.gpuspec.0000.h5",
+    "md5sum": "b5f2e938034c82c247a47eeaf98daef0",
+    "ra": 295.657825,
+    "decl": 9.2275336111
+   },
+   {
+    "target": "HIP98036",
+    "mjd": 57665.04761574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_04115_HIP98036_0055.gpuspec.0000.h5",
+    "md5sum": "4825bcdad0ad65c7d258e80387e99783",
+    "ra": 298.8282416667,
+    "decl": 6.4044441667
+   },
+   {
+    "target": "HIP96976",
+    "mjd": 57665.05174768518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_04471_HIP96976_0056.gpuspec.0000.h5",
+    "md5sum": "75f2787564ab76e4475825cc8ab429d7",
+    "ra": 295.6836625,
+    "decl": 8.3802566667
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP98792",
+    "mjd": 57665.056238425925,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_04859_HIP98792_0057.gpuspec.0000.h5",
+    "md5sum": "7eebcc68dc1f18417a905ca488bd1539",
+    "ra": 300.96199,
+    "decl": 23.33639
+   },
+   {
+    "target": "HIP96759",
+    "mjd": 57665.025925925926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_02240_HIP96759_0050.gpuspec.0000.h5",
+    "md5sum": "9c52f41d3ce6f96a0410070955d9d9af",
+    "ra": 295.0249125,
+    "decl": 35.1478097222
+   },
+   {
+    "target": "HIP97663",
+    "mjd": 57665.06043981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_05222_HIP97663_0058.gpuspec.0000.h5",
+    "md5sum": "1a675f333d2791a382c408709fb9b553",
+    "ra": 297.72866,
+    "decl": 24.62699
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57665.0215625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_01864_HIP97222_0049.gpuspec.0000.h5",
+    "md5sum": "3b2cefb9e038349b6f2b1c2a98b7f063",
+    "ra": 296.3894916667,
+    "decl": 33.6000083333
+   },
+   {
+    "target": "HIP96660",
+    "mjd": 57665.01702546296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_01472_HIP96660_0048.gpuspec.0000.h5",
+    "md5sum": "a1989cff9ec342099384559b8994d392",
+    "ra": 294.7919958333,
+    "decl": 35.9285322222
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57665.012395833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_01072_HIP97222_0047.gpuspec.0000.h5",
+    "md5sum": "f3ba57b5702e63b30efe06a045ff5b68",
+    "ra": 296.3894833333,
+    "decl": 33.6000011111
+   },
+   {
+    "target": "HIP96477",
+    "mjd": 57665.00759259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_00657_HIP96477_0046.gpuspec.0000.h5",
+    "md5sum": "4840fcf90d70f2c6c75e859d396f53f6",
+    "ra": 294.210325,
+    "decl": 36.2985052778
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57665.00283564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57665_00245_HIP97222_0045.gpuspec.0000.h5",
+    "md5sum": "d9d57a5f3e4d1503272adb180cb5fd52",
+    "ra": 296.3894875,
+    "decl": 33.5999988889
+   },
+   {
+    "target": "HIP92963",
+    "mjd": 57664.99755787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57664_86189_HIP92963_0044.gpuspec.0000.h5",
+    "md5sum": "11fa280b87b350277d8196df3b9dd000",
+    "ra": 284.094475,
+    "decl": -0.8779830556
+   },
+   {
+    "target": "HIP93805",
+    "mjd": 57664.99350694445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57664_85839_HIP93805_0043.gpuspec.0000.h5",
+    "md5sum": "ea15ea6ac5ee02e7e9a77c6508e1f63b",
+    "ra": 286.5619875,
+    "decl": -3.7950080556
+   },
+   {
+    "target": "HIP92884",
+    "mjd": 57664.989432870374,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57664_85488_HIP92884_0042.gpuspec.0000.h5",
+    "md5sum": "aa9bc55d81bff4c779b27a4902c08343",
+    "ra": 283.88865,
+    "decl": -2.3712530556
+   },
+   {
+    "target": "HIP93805",
+    "mjd": 57664.98539351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_35/holding/spliced_blc0001020304050607_guppi_57664_85138_HIP93805_0041.gpuspec.0000.h5",
+    "md5sum": "a88af5d61b2ada00a3fabb44311314b6",
+    "ra": 286.5619833333,
+    "decl": -3.7950011111
+   }
+  ]
+ },
+ {
+  "win_id": "P2-26",
+  "target": "HIP46580",
+  "chunk": 63,
+  "f_center": 1740.234375,
+  "scans": [
+   {
+    "target": "HIP46580",
+    "mjd": 57571.892858796295,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_77144_HIP46580_0039.gpuspec.0000.h5",
+    "md5sum": "70c7951f8181dda89eab6fa11ae155cb",
+    "ra": 142.4758333333,
+    "decl": 5.6555336111
+   },
+   {
+    "target": "HIP45608",
+    "mjd": 57571.896886574075,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_77491_HIP45608_0040.gpuspec.0000.h5",
+    "md5sum": "a169a15e39cc84e25c8ba4ca19a6ceeb",
+    "ra": 139.44875,
+    "decl": 8.8566755556
+   },
+   {
+    "target": "HIP46580",
+    "mjd": 57571.90090277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_77838_HIP46580_0041.gpuspec.0000.h5",
+    "md5sum": "9e1e0197f7f3e7f60cdf5b464057f5d2",
+    "ra": 142.4758208333,
+    "decl": 5.6555655556
+   },
+   {
+    "target": "HIP45653",
+    "mjd": 57571.90484953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_78180_HIP45653_0042.gpuspec.0000.h5",
+    "md5sum": "1abf9955a5516054525ca75b72e4232c",
+    "ra": 139.5875,
+    "decl": 7.0730283333
+   },
+   {
+    "target": "HIP46580",
+    "mjd": 57571.90880787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_78522_HIP46580_0043.gpuspec.0000.h5",
+    "md5sum": "66335c53961f01487a04a3c4f28cc773",
+    "ra": 142.4758166667,
+    "decl": 5.6555683333
+   },
+   {
+    "target": "HIP45772",
+    "mjd": 57571.912777777776,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_78865_HIP45772_0044.gpuspec.0000.h5",
+    "md5sum": "dae895cd3d5f2de68c5dda4cb55710ea",
+    "ra": 139.9954125,
+    "decl": 8.1817175
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP46769",
+    "mjd": 57571.91751157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_79274_HIP46769_0045.gpuspec.0000.h5",
+    "md5sum": "3ce2e3dbd0a3469ca002a8f1417f807d",
+    "ra": 142.9833333333,
+    "decl": 36.3177777778
+   },
+   {
+    "target": "HIP37431",
+    "mjd": 57571.88699074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_76636_HIP37431_0038.gpuspec.0000.h5",
+    "md5sum": "5a41aa84f74e97cc64fa0c21f7c4da4e",
+    "ra": 115.25,
+    "decl": 56.4736875
+   },
+   {
+    "target": "HIP45602",
+    "mjd": 57571.9215625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_79624_HIP45602_0046.gpuspec.0000.h5",
+    "md5sum": "163c8014ac78fb451c7f090807fa6142",
+    "ra": 139.4224916667,
+    "decl": 39.1974672222
+   },
+   {
+    "target": "HIP38325",
+    "mjd": 57571.8830787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_76298_HIP38325_0037.gpuspec.0000.h5",
+    "md5sum": "a78336fa5f10f64a89ce12930c255e99",
+    "ra": 117.7708208333,
+    "decl": 54.1294466667
+   },
+   {
+    "target": "HIP46769",
+    "mjd": 57571.92560185185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_79973_HIP46769_0047.gpuspec.0000.h5",
+    "md5sum": "a6e6ccbf26a2d45c49603361e2304827",
+    "ra": 142.9833333333,
+    "decl": 36.3177788889
+   },
+   {
+    "target": "HIP37362",
+    "mjd": 57571.879108796296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_75956_HIP37362_0036.gpuspec.0000.h5",
+    "md5sum": "f35903af4641137d8031ecf6319100e2",
+    "ra": 115.0375208333,
+    "decl": 57.2621580556
+   },
+   {
+    "target": "HIP45669",
+    "mjd": 57571.92957175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_80316_HIP45669_0048.gpuspec.0000.h5",
+    "md5sum": "8089698d925d9c90271c6c4502da08d7",
+    "ra": 139.6379166667,
+    "decl": 38.0903608333
+   },
+   {
+    "target": "HIP38325",
+    "mjd": 57571.87515046296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_75614_HIP38325_0035.gpuspec.0000.h5",
+    "md5sum": "285981ee00b8546ded2ce4d08799ae2f",
+    "ra": 117.7708333333,
+    "decl": 54.1294508333
+   },
+   {
+    "target": "HIP46769",
+    "mjd": 57571.933541666665,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_80658_HIP46769_0049.gpuspec.0000.h5",
+    "md5sum": "5915405c37fd4d17bd2a9f17c0a6beac",
+    "ra": 142.9833458333,
+    "decl": 36.3177919444
+   },
+   {
+    "target": "HIP37061",
+    "mjd": 57571.87118055556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_75271_HIP37061_0034.gpuspec.0000.h5",
+    "md5sum": "83ec97e20aba26c208c310ebed55de02",
+    "ra": 114.2420708333,
+    "decl": 57.5499908333
+   },
+   {
+    "target": "HIP45674",
+    "mjd": 57571.937569444446,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_81007_HIP45674_0050.gpuspec.0000.h5",
+    "md5sum": "b90944a850f5b48c4bcc1822aa83a3c6",
+    "ra": 139.66625,
+    "decl": 39.5814441667
+   },
+   {
+    "target": "HIP38325",
+    "mjd": 57571.867210648146,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_231/holding/spliced_blc0001020304050607_guppi_57571_74928_HIP38325_0033.gpuspec.0000.h5",
+    "md5sum": "e5d4ef5383fff295968da621fc6048ee",
+    "ra": 117.7708458333,
+    "decl": 54.1294555556
+   }
+  ]
+ },
+ {
+  "win_id": "P2-27",
+  "target": "HIP98416",
+  "chunk": 132,
+  "f_center": 1538.0859375,
+  "scans": [
+   {
+    "target": "HIP98416",
+    "mjd": 57619.179375,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_15498_Hip98416_0052.gpuspec.0000.h5",
+    "md5sum": "b80e93f8785d9340c37d50286b8c26fc",
+    "ra": 299.9457208333,
+    "decl": -8.7180583333
+   },
+   {
+    "target": "HIP97216",
+    "mjd": 57619.18346064815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_15852_Hip97216_0053.gpuspec.0000.h5",
+    "md5sum": "3deb2876c7727b5afe5a6ff79313ec93",
+    "ra": 296.3678083333,
+    "decl": -7.6586147222
+   },
+   {
+    "target": "HIP98416",
+    "mjd": 57619.18755787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_16206_Hip98416_0054.gpuspec.0000.h5",
+    "md5sum": "c8b0bd8dd7adee957cee0ee39cf00563",
+    "ra": 299.9457291667,
+    "decl": -8.7180616667
+   },
+   {
+    "target": "HIP97488",
+    "mjd": 57619.191608796296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_16556_Hip97488_0055.gpuspec.0000.h5",
+    "md5sum": "5050aeb988427fc31d8bcddc97780955",
+    "ra": 297.2174041667,
+    "decl": -8.6385338889
+   },
+   {
+    "target": "HIP98416",
+    "mjd": 57619.19565972222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_16906_Hip98416_0056.gpuspec.0000.h5",
+    "md5sum": "10ce5ae3af03931555307029302ef179",
+    "ra": 299.9457291667,
+    "decl": -8.7180616667
+   },
+   {
+    "target": "HIP97549",
+    "mjd": 57619.1997337963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_17257_Hip97549_0057.gpuspec.0000.h5",
+    "md5sum": "9f10b32227893107d0060cc40c0a8f9e",
+    "ra": 297.4074125,
+    "decl": -5.8815005556
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP97380",
+    "mjd": 57619.17533564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_15149_Hip97380_0051.gpuspec.0000.h5",
+    "md5sum": "ec809e881c49dc90fb80d307b6be4d61",
+    "ra": 296.8690666667,
+    "decl": -8.9975344444
+   },
+   {
+    "target": "HIP98698",
+    "mjd": 57619.20402777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_17628_Hip98698_0058.gpuspec.0000.h5",
+    "md5sum": "586c071d65e148a2d58143f7dc8ad057",
+    "ra": 300.69533,
+    "decl": 3.32667
+   },
+   {
+    "target": "HIP98204",
+    "mjd": 57619.17128472222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_14800_Hip98204_0050.gpuspec.0000.h5",
+    "md5sum": "4cf34f4d514f9c6a7bc507a78dbc9adf",
+    "ra": 299.3311541667,
+    "decl": -12.1077802778
+   },
+   {
+    "target": "HIP97065",
+    "mjd": 57619.16721064815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_14447_Hip97065_0049.gpuspec.0000.h5",
+    "md5sum": "d16ce6b9b39dcf4f21444d3e82481088",
+    "ra": 295.8919875,
+    "decl": -9.61055
+   },
+   {
+    "target": "HIP98204",
+    "mjd": 57619.163125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_14094_Hip98204_0048.gpuspec.0000.h5",
+    "md5sum": "954a7e797276dba0a2ad34b92d2b048b",
+    "ra": 299.3311416667,
+    "decl": -12.1077783333
+   },
+   {
+    "target": "HIP97030",
+    "mjd": 57619.159050925926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_13742_Hip97030_0047.gpuspec.0000.h5",
+    "md5sum": "e4b93947630b9ab83e23bb3ce336a3c6",
+    "ra": 295.7978166667,
+    "decl": -9.9983661111
+   },
+   {
+    "target": "HIP98204",
+    "mjd": 57619.15497685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_13390_Hip98204_0046.gpuspec.0000.h5",
+    "md5sum": "aefd5e7e3ec913aa20d92b2d2b4170ec",
+    "ra": 299.33115,
+    "decl": -12.1077797222
+   },
+   {
+    "target": "HIP97011",
+    "mjd": 57619.149351851855,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_12905_Hip97011_0045.gpuspec.0000.h5",
+    "md5sum": "14d11f40563fe2df97586fc4e642bb38",
+    "ra": 295.7582458333,
+    "decl": 35.4604225
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57619.14501157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_12529_Hip97222_0044.gpuspec.0000.h5",
+    "md5sum": "1a00ac262450eb33f90a4ec2e9f269e0",
+    "ra": 296.3894916667,
+    "decl": 33.6000036111
+   },
+   {
+    "target": "HIP96924",
+    "mjd": 57619.14041666667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_12132_Hip96924_0043.gpuspec.0000.h5",
+    "md5sum": "95ea0daeee182c574a27b19366720dce",
+    "ra": 295.5332416667,
+    "decl": 36.3511158333
+   },
+   {
+    "target": "HIP97222",
+    "mjd": 57619.13579861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_11733_Hip97222_0042.gpuspec.0000.h5",
+    "md5sum": "9635c06e4ac0141b167babcdb9ad1837",
+    "ra": 296.3894833333,
+    "decl": 33.6000047222
+   },
+   {
+    "target": "HIP96906",
+    "mjd": 57619.13138888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_10/holding/spliced_blc0001020304050607_guppi_57619_11352_Hip96906_0041.gpuspec.0000.h5",
+    "md5sum": "f1ad4b5932f1523d5ed6b70a4411878e",
+    "ra": 295.4882375,
+    "decl": 36.2257194444
+   }
+  ]
+ },
+ {
+  "win_id": "P2-28",
+  "target": "HIP64924",
+  "chunk": 45,
+  "f_center": 1741.1823858709117,
+  "scans": [
+   {
+    "target": "HIP64924",
+    "mjd": 57459.32436342593,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_28026_HIP64924_0009.gpuspec.0000.h5",
+    "md5sum": "12a84be7fecc1f64ff2472d33c2e62e8",
+    "ra": 199.5962458333,
+    "decl": -18.3619444444
+   },
+   {
+    "target": "HIP64924_OFF",
+    "mjd": 57459.32815972222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_28353_HIP64924_OFF_0010.gpuspec.0000.h5",
+    "md5sum": "9bf9cc358d2ec57cbb5fab40d1eec48c",
+    "ra": 199.5962416667,
+    "decl": -16.3619427778
+   },
+   {
+    "target": "HIP64924",
+    "mjd": 57459.33194444444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_28681_HIP64924_0011.gpuspec.0000.h5",
+    "md5sum": "d9ec54b0d1f9d3b363ed6c33282f1651",
+    "ra": 199.5962541667,
+    "decl": -18.3619458333
+   },
+   {
+    "target": "HIP64924_OFF",
+    "mjd": 57459.33574074074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_29008_HIP64924_OFF_0012.gpuspec.0000.h5",
+    "md5sum": "bdc436b5a4da37254c92a06e11047539",
+    "ra": 199.5962416667,
+    "decl": -16.3619447222
+   },
+   {
+    "target": "HIP64924",
+    "mjd": 57459.33951388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_29335_HIP64924_0013.gpuspec.0000.h5",
+    "md5sum": "36364d5c8a67a3ae04cea9d6af6653d5",
+    "ra": 199.5962333333,
+    "decl": -18.3619475
+   },
+   {
+    "target": "HIP64924_OFF",
+    "mjd": 57459.343298611115,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_29662_HIP64924_OFF_0014.gpuspec.0000.h5",
+    "md5sum": "31e9ff759e8c397716350fdd0a3755ab",
+    "ra": 199.59625,
+    "decl": -16.3619427778
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP64577_OFF",
+    "mjd": 57459.3205787037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_27698_HIP64577_OFF_0008.gpuspec.0000.h5",
+    "md5sum": "cc76f91abb8496951d5837795cb7b0e3",
+    "ra": 198.5445791667,
+    "decl": -16.7477741667
+   },
+   {
+    "target": "HIP65143",
+    "mjd": 57459.348761574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_30133_HIP65143_0015.gpuspec.0000.h5",
+    "md5sum": "969c557558a4ae273b606da82c1f293f",
+    "ra": 200.2441708333,
+    "decl": 34.2775019444
+   },
+   {
+    "target": "HIP64577",
+    "mjd": 57459.316770833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_27370_HIP64577_0007.gpuspec.0000.h5",
+    "md5sum": "8b313200343983e6dccfb0033e99227b",
+    "ra": 198.544575,
+    "decl": -18.7477791667
+   },
+   {
+    "target": "HIP65143_OFF",
+    "mjd": 57459.35275462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_30478_HIP65143_OFF_0016.gpuspec.0000.h5",
+    "md5sum": "6cb2998221b7ec90ae273464c67f9327",
+    "ra": 200.2441708333,
+    "decl": 36.2775016667
+   },
+   {
+    "target": "HIP64577_OFF",
+    "mjd": 57459.31297453704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_27042_HIP64577_OFF_0006.gpuspec.0000.h5",
+    "md5sum": "6bec5b1922dd10cbe5c7add6f82bef6b",
+    "ra": 198.5445666667,
+    "decl": -16.7477769444
+   },
+   {
+    "target": "HIP65143",
+    "mjd": 57459.356724537036,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_30822_HIP65143_0017.gpuspec.0000.h5",
+    "md5sum": "f2f1470bb9cfdd5c41fb003f5bedd8e9",
+    "ra": 200.2441708333,
+    "decl": 34.2775002778
+   },
+   {
+    "target": "HIP64577",
+    "mjd": 57459.30918981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_26714_HIP64577_0005.gpuspec.0000.h5",
+    "md5sum": "44f2a5f665f8392d87de195d39ab26eb",
+    "ra": 198.5445791667,
+    "decl": -18.7477777778
+   },
+   {
+    "target": "HIP65143_OFF",
+    "mjd": 57459.36069444445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_31165_HIP65143_OFF_0018.gpuspec.0000.h5",
+    "md5sum": "3ee7b63708a5373667fcee4533bf9c01",
+    "ra": 200.2441708333,
+    "decl": 36.2774980556
+   },
+   {
+    "target": "HIP64577_OFF",
+    "mjd": 57459.305393518516,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_26386_HIP64577_OFF_0004.gpuspec.0000.h5",
+    "md5sum": "bf9013b71615db5a57dff19b284b0852",
+    "ra": 198.544575,
+    "decl": -16.7477791667
+   },
+   {
+    "target": "HIP65143",
+    "mjd": 57459.364652777775,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_31507_HIP65143_0019.gpuspec.0000.h5",
+    "md5sum": "a8853fe272fa273ab6a2611d6e22d55a",
+    "ra": 200.2441708333,
+    "decl": 34.2774988889
+   },
+   {
+    "target": "HIP64577",
+    "mjd": 57459.30158564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_26058_HIP64577_0003.gpuspec.0000.h5",
+    "md5sum": "b22a57e7456293ce729a77694ff0830c",
+    "ra": 198.5445625,
+    "decl": -18.7477808333
+   },
+   {
+    "target": "HIP65143_OFF",
+    "mjd": 57459.36859953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_84/holding/spliced_blc02030405_2bit_guppi_57459_31848_HIP65143_OFF_0020.gpuspec.0000.h5",
+    "md5sum": "10259f2f5460ddee7157876e7c5c0e96",
+    "ra": 200.2441708333,
+    "decl": 36.2775
+   }
+  ]
+ },
+ {
+  "win_id": "P2-29",
+  "target": "HIP33428",
+  "chunk": 82,
+  "f_center": 1684.5703125,
+  "scans": [
+   {
+    "target": "HIP33428",
+    "mjd": 57956.61315972222,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_52978_HIP33428_0031.gpuspec.0000.h5",
+    "md5sum": "2cfd0409b4d39f22e3afc7080d08973c",
+    "ra": 104.2665764415,
+    "decl": 30.7552692526
+   },
+   {
+    "target": "HIP32551",
+    "mjd": 57956.61715277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_53323_HIP32551_0032.gpuspec.0000.h5",
+    "md5sum": "675c1e4b582bb0c9bc851ba3aa499846",
+    "ra": 101.8724247903,
+    "decl": 33.7763590735
+   },
+   {
+    "target": "HIP33428",
+    "mjd": 57956.62116898148,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_53669_HIP33428_0033.gpuspec.0000.h5",
+    "md5sum": "6634c10401313cf986082a7f9b9b14c0",
+    "ra": 104.266568281,
+    "decl": 30.7552714132
+   },
+   {
+    "target": "HIP32638",
+    "mjd": 57956.62521990741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_54019_HIP32638_0034.gpuspec.0000.h5",
+    "md5sum": "677cc8ee28251ce72a84e9af90f20c49",
+    "ra": 102.1261720317,
+    "decl": 34.1147217227
+   },
+   {
+    "target": "HIP33428",
+    "mjd": 57956.629270833335,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_54369_HIP33428_0035.gpuspec.0000.h5",
+    "md5sum": "416e4f0593228c11d3495efb3e2f1839",
+    "ra": 104.2665855999,
+    "decl": 30.75527201
+   },
+   {
+    "target": "HIP32752",
+    "mjd": 57956.633101851854,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_54701_HIP32752_0036.gpuspec.0000.h5",
+    "md5sum": "60ca1ba3bfeb6a6a4a17f12e8bb104d8",
+    "ra": 102.452417491,
+    "decl": 32.1130528135
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP33226",
+    "mjd": 57956.63712962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_55049_HIP33226_0037.gpuspec.0000.h5",
+    "md5sum": "6258476ef5d659fb39e0350c65148a47",
+    "ra": 103.6999171659,
+    "decl": 33.2663851736
+   },
+   {
+    "target": "HIP5161",
+    "mjd": 57956.606400462966,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_52394_HIP5161_0030.gpuspec.0000.h5",
+    "md5sum": "e5be6ddf0c854c12367c1d34751ff741",
+    "ra": 16.5124068757,
+    "decl": 57.7564654187
+   },
+   {
+    "target": "HIP32364",
+    "mjd": 57956.64114583333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_55396_HIP32364_0038.gpuspec.0000.h5",
+    "md5sum": "2b695bce10683d70e3fd3f2a35187479",
+    "ra": 101.3411681941,
+    "decl": 35.5349961295
+   },
+   {
+    "target": "HIP5336",
+    "mjd": 57956.602476851855,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_52054_HIP5336_0029.gpuspec.0000.h5",
+    "md5sum": "edc0fc8651ff49dfd01c4e852f4321c2",
+    "ra": 17.0944968673,
+    "decl": 54.9130568333
+   },
+   {
+    "target": "HIP33226",
+    "mjd": 57956.64517361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_55743_HIP33226_0039.gpuspec.0000.h5",
+    "md5sum": "f1ceae26fbc9eea5cf0c1cd6507a6d25",
+    "ra": 103.6999110495,
+    "decl": 33.2663853341
+   },
+   {
+    "target": "HIP5029",
+    "mjd": 57956.59851851852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_51713_HIP5029_0028.gpuspec.0000.h5",
+    "md5sum": "9759c88647047fcb52465da3b0be7341",
+    "ra": 16.1024204463,
+    "decl": 57.9811502847
+   },
+   {
+    "target": "HIP32446",
+    "mjd": 57956.64908564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_56081_HIP32446_0040.gpuspec.0000.h5",
+    "md5sum": "2c8715f435e829ce81c7d28238c2f499",
+    "ra": 101.5828377832,
+    "decl": 35.0428839786
+   },
+   {
+    "target": "HIP5336",
+    "mjd": 57956.59457175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_51372_HIP5336_0027.gpuspec.0000.h5",
+    "md5sum": "ea13e36dfd410b6e4f4be025c452deb3",
+    "ra": 17.0944975278,
+    "decl": 54.9130530698
+   },
+   {
+    "target": "HIP33226",
+    "mjd": 57956.65293981481,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_56415_HIP33226_0041.gpuspec.0000.h5",
+    "md5sum": "bbf86507f25f2e87338c166aeafe5350",
+    "ra": 103.6999131964,
+    "decl": 33.2663827812
+   },
+   {
+    "target": "HIP4713",
+    "mjd": 57956.59060185185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_51029_HIP4713_0026.gpuspec.0000.h5",
+    "md5sum": "230e9a27af1e029d05bd54094ce5a6c5",
+    "ra": 15.1361659963,
+    "decl": 58.3641518265
+   },
+   {
+    "target": "HIP32723",
+    "mjd": 57956.65693287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_56760_HIP32723_0042.gpuspec.0000.h5",
+    "md5sum": "318300a0194853fa328c89edcf80f257",
+    "ra": 102.3986609549,
+    "decl": 35.1412992964
+   },
+   {
+    "target": "HIP5336",
+    "mjd": 57956.586643518516,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_97/holding/spliced_blc0001020304050607_guppi_57956_50686_HIP5336_0025.gpuspec.0000.h5",
+    "md5sum": "368e2c61218d698ca866c0ee43e00c35",
+    "ra": 17.094496111,
+    "decl": 54.9130626956
+   }
+  ]
+ },
+ {
+  "win_id": "P2-30",
+  "target": "HIP73996",
+  "chunk": 8,
+  "f_center": 1851.1922966736868,
+  "scans": [
+   {
+    "target": "HIP73996",
+    "mjd": 57455.42959490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_37117_HIP73996_0003.gpuspec.0000.h5",
+    "md5sum": "edaed0b4e8446e682e9e8ec3fc66865e",
+    "ra": 226.8258333333,
+    "decl": 24.8683288889
+   },
+   {
+    "target": "HIP73996_OFF",
+    "mjd": 57455.433483796296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_37453_HIP73996_OFF_0004.gpuspec.0000.h5",
+    "md5sum": "d0873b7a7cece95b5d835e1a9b0a4661",
+    "ra": 226.8258416667,
+    "decl": 26.8683402778
+   },
+   {
+    "target": "HIP73996",
+    "mjd": 57455.437372685185,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_37789_HIP73996_0005.gpuspec.0000.h5",
+    "md5sum": "319df08481a3ed31e9ae881a28c23fac",
+    "ra": 226.8258208333,
+    "decl": 24.8683336111
+   },
+   {
+    "target": "HIP73996_OFF",
+    "mjd": 57455.44126157407,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_38125_HIP73996_OFF_0006.gpuspec.0000.h5",
+    "md5sum": "2a1323191c297a4cc14b2d339912528a",
+    "ra": 226.8258208333,
+    "decl": 26.8683230556
+   },
+   {
+    "target": "HIP73996",
+    "mjd": 57455.44513888889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_38461_HIP73996_0007.gpuspec.0000.h5",
+    "md5sum": "a631ff4da18c0464e1708995a1c90f36",
+    "ra": 226.8258333333,
+    "decl": 24.8683402778
+   },
+   {
+    "target": "HIP73996_OFF",
+    "mjd": 57455.44902777778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_38796_HIP73996_OFF_0008.gpuspec.0000.h5",
+    "md5sum": "fab3fe4b7c12f0cbd8d0390a568f9e1c",
+    "ra": 226.8258583333,
+    "decl": 26.8683513889
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP78072",
+    "mjd": 57455.501064814816,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_43292_HIP78072_0021.gpuspec.0000.h5",
+    "md5sum": "23a6ba73742fc93ca3273f9704da34fa",
+    "ra": 239.1145791667,
+    "decl": 15.6558497222
+   },
+   {
+    "target": "HIP78072_OFF",
+    "mjd": 57455.50487268518,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_43622_HIP78072_OFF_0022.gpuspec.0000.h5",
+    "md5sum": "72d46341a68b5b4bdcabf8de9e104b9e",
+    "ra": 239.1145916667,
+    "decl": 17.6558408333
+   },
+   {
+    "target": "HIP78072",
+    "mjd": 57455.5087037037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_43952_HIP78072_0023.gpuspec.0000.h5",
+    "md5sum": "6c8744020c679a73119dd12dc6fb0b51",
+    "ra": 239.114575,
+    "decl": 15.6558311111
+   },
+   {
+    "target": "HIP78072_OFF",
+    "mjd": 57455.512511574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_44282_HIP78072_OFF_0024.gpuspec.0000.h5",
+    "md5sum": "f6bba97cf6d6b5d6f7234cdc9e575df5",
+    "ra": 239.1145791667,
+    "decl": 17.6558297222
+   },
+   {
+    "target": "HIP78072",
+    "mjd": 57455.51634259259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_44612_HIP78072_0025.gpuspec.0000.h5",
+    "md5sum": "e077bbd6146cd67f8bfc24beb5cebc1b",
+    "ra": 239.1145875,
+    "decl": 15.6558452778
+   },
+   {
+    "target": "HIP78072_OFF",
+    "mjd": 57455.520150462966,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_78/holding/spliced_blc02030405_2bit_guppi_57455_44942_HIP78072_OFF_0026.gpuspec.0000.h5",
+    "md5sum": "8fb66fb174e0d78d3450f0a4f1e7e238",
+    "ra": 239.1145833333,
+    "decl": 17.6558361111
+   }
+  ]
+ },
+ {
+  "win_id": "P2-31",
+  "target": "HIP19255",
+  "chunk": 263,
+  "f_center": 1154.296875,
+  "scans": [
+   {
+    "target": "HIP19255",
+    "mjd": 57592.64802083333,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_55990_Hip19255_0032.gpuspec.0000.h5",
+    "md5sum": "c4ef3b1a5b862ab313be9841c19a2969",
+    "ra": 61.89375,
+    "decl": 38.0733288889
+   },
+   {
+    "target": "HIP18421",
+    "mjd": 57592.65215277778,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_56346_Hip18421_0033.gpuspec.0000.h5",
+    "md5sum": "fa8b6bc8abf2527f57cae1a614cad213",
+    "ra": 59.0770833333,
+    "decl": 40.8622494444
+   },
+   {
+    "target": "HIP19255",
+    "mjd": 57592.656319444446,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_56707_Hip19255_0034.gpuspec.0000.h5",
+    "md5sum": "9a7fead808e563fcf3bc78747426e8c0",
+    "ra": 61.89375,
+    "decl": 38.0733333333
+   },
+   {
+    "target": "HIP18532",
+    "mjd": 57592.66038194444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_57057_Hip18532_0035.gpuspec.0000.h5",
+    "md5sum": "cee64f40e5e2b579dba188c47ff1ba88",
+    "ra": 59.4633375,
+    "decl": 40.0102747222
+   },
+   {
+    "target": "HIP19255",
+    "mjd": 57592.66446759259,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_57411_Hip19255_0036.gpuspec.0000.h5",
+    "md5sum": "76485ae747fbe9e1acb473ef3996ff57",
+    "ra": 61.8937583333,
+    "decl": 38.0733316667
+   },
+   {
+    "target": "HIP18552",
+    "mjd": 57592.6684837963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_57757_Hip18552_0037.gpuspec.0000.h5",
+    "md5sum": "9811d5105782c83522b1cf884a6f6901",
+    "ra": 59.5571,
+    "decl": 39.4556
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP17282",
+    "mjd": 57592.64346064815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_55595_Hip17282_0031.gpuspec.0000.h5",
+    "md5sum": "2d9c3f7ece4f0bde8540bc8b479588d6",
+    "ra": 55.5041583333,
+    "decl": 18.2057255556
+   },
+   {
+    "target": "HIP33373",
+    "mjd": 57592.673946759256,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_58230_Hip33373_0038.gpuspec.0000.h5",
+    "md5sum": "f29198ff31fd567372ed4c884e223c8a",
+    "ra": 104.1178,
+    "decl": 40.0728
+   },
+   {
+    "target": "HIP18267",
+    "mjd": 57592.639386574076,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_55243_Hip18267_0030.gpuspec.0000.h5",
+    "md5sum": "174ebe81803fa9e091ba1d9eb9e97824",
+    "ra": 58.6175041667,
+    "decl": 16.6152766667
+   },
+   {
+    "target": "HIP32092",
+    "mjd": 57592.67802083334,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_58581_Hip32092_0039.gpuspec.0000.h5",
+    "md5sum": "3c81a65d64e0f7e8d083e35efc1dbe75",
+    "ra": 100.5691,
+    "decl": 42.8488
+   },
+   {
+    "target": "HIP17234",
+    "mjd": 57592.63525462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_54887_Hip17234_0029.gpuspec.0000.h5",
+    "md5sum": "f3439e84faf2bfbb4782c567b71119a2",
+    "ra": 55.36,
+    "decl": 19.3885877778
+   },
+   {
+    "target": "HIP33373",
+    "mjd": 57592.682233796295,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_58945_Hip33373_0040.gpuspec.0000.h5",
+    "md5sum": "0dcba5368e9fc3abba1a24bf5b125c71",
+    "ra": 104.1174,
+    "decl": 40.0723
+   },
+   {
+    "target": "HIP18267",
+    "mjd": 57592.631064814814,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_54524_Hip18267_0028.gpuspec.0000.h5",
+    "md5sum": "2569831e247729a10dc2e4de8bd06a5a",
+    "ra": 58.6174958333,
+    "decl": 16.6152808333
+   },
+   {
+    "target": "HIP32152",
+    "mjd": 57592.686261574076,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_59293_Hip32152_0041.gpuspec.0000.h5",
+    "md5sum": "a238d6b87e177f513102f2542e642bc0",
+    "ra": 100.718,
+    "decl": 41.6116
+   },
+   {
+    "target": "HIP17174",
+    "mjd": 57592.626909722225,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_54166_Hip17174_0027.gpuspec.0000.h5",
+    "md5sum": "9bb56c8d779bc5775fbc69270b0fd983",
+    "ra": 55.1708291667,
+    "decl": 18.1005580556
+   },
+   {
+    "target": "HIP33373",
+    "mjd": 57592.69038194444,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_59649_Hip33373_0042.gpuspec.0000.h5",
+    "md5sum": "2fdafcc8a93db8c76861ebaebb10fd8a",
+    "ra": 104.1176,
+    "decl": 40.0721
+   },
+   {
+    "target": "HIP18267",
+    "mjd": 57592.62275462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_53807_Hip18267_0026.gpuspec.0000.h5",
+    "md5sum": "bb0aa479f0c398cfd16d609e4858c968",
+    "ra": 58.6174958333,
+    "decl": 16.6152805556
+   },
+   {
+    "target": "HIP32217",
+    "mjd": 57592.69443287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_244/holding/spliced_blc0001020304050607_guppi_57592_59999_Hip32217_0043.gpuspec.0000.h5",
+    "md5sum": "19bb25fa723e8a69b1cb32e3f9fc887d",
+    "ra": 100.8883,
+    "decl": 41.3011
+   }
+  ]
+ },
+ {
+  "win_id": "P2-32",
+  "target": "HIP43790",
+  "chunk": 25,
+  "f_center": 1851.5625,
+  "scans": [
+   {
+    "target": "HIP43790",
+    "mjd": 57927.72930555556,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_63012_HIP43790_0008.gpuspec.0000.h5",
+    "md5sum": "42e5e30168f3a50aff16a40912c7e842",
+    "ra": 133.7790833453,
+    "decl": 1.5416664469
+   },
+   {
+    "target": "HIP43070",
+    "mjd": 57927.73334490741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_63361_HIP43070_0009.gpuspec.0000.h5",
+    "md5sum": "c8915c52bb05612fcfe3442f22f23db6",
+    "ra": 131.5957404006,
+    "decl": 4.5016628172
+   },
+   {
+    "target": "HIP43790",
+    "mjd": 57927.73737268519,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_63710_HIP43790_0010.gpuspec.0000.h5",
+    "md5sum": "bb598a9df639b928c9842b72bbaeeee9",
+    "ra": 133.7790769757,
+    "decl": 1.5416625677
+   },
+   {
+    "target": "HIP43136",
+    "mjd": 57927.74140046296,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_64058_HIP43136_0011.gpuspec.0000.h5",
+    "md5sum": "f752a3c873a35aa6c8356376d12433a3",
+    "ra": 131.793672898,
+    "decl": 4.3579958495
+   },
+   {
+    "target": "HIP43790",
+    "mjd": 57927.74543981482,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_64406_HIP43790_0012.gpuspec.0000.h5",
+    "md5sum": "297423009deaeabfbdd25b1c89edcd74",
+    "ra": 133.7790771662,
+    "decl": 1.5416638092
+   },
+   {
+    "target": "HIP43211",
+    "mjd": 57927.749444444446,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_64753_HIP43211_0013.gpuspec.0000.h5",
+    "md5sum": "d81acbe142b7a52317cae58d1247fc39",
+    "ra": 132.0374021565,
+    "decl": 4.3403277031
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP43852",
+    "mjd": 57927.75443287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_65184_HIP43852_0014.gpuspec.0000.h5",
+    "md5sum": "3a6dca4d8e643c5fdf918236c79b634c",
+    "ra": 133.9816002217,
+    "decl": 36.1961167939
+   },
+   {
+    "target": "HIP22191",
+    "mjd": 57927.72112268519,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_62305_HIP22191_0007.gpuspec.0000.h5",
+    "md5sum": "9bd4c309da1426981b2a6477005ef252",
+    "ra": 71.603236517,
+    "decl": 64.6081075159
+   },
+   {
+    "target": "HIP43091",
+    "mjd": 57927.758518518516,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_65537_HIP43091_0015.gpuspec.0000.h5",
+    "md5sum": "ae83d91fdad80b0a2e3e36225e246203",
+    "ra": 131.6482600689,
+    "decl": 38.4855521516
+   },
+   {
+    "target": "HIP22498",
+    "mjd": 57927.7171875,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_61966_HIP22498_0006.gpuspec.0000.h5",
+    "md5sum": "634f8b6343e8576cac2aa7ed44b0cf5b",
+    "ra": 72.606588702,
+    "decl": 63.3319451556
+   },
+   {
+    "target": "HIP43852",
+    "mjd": 57927.76261574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_65891_HIP43852_0016.gpuspec.0000.h5",
+    "md5sum": "8f0efe7261c6d4fc286867b28319f753",
+    "ra": 133.9815899831,
+    "decl": 36.1961119063
+   },
+   {
+    "target": "HIP21921",
+    "mjd": 57927.71318287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_61619_HIP21921_0005.gpuspec.0000.h5",
+    "md5sum": "b83156be00f2d755ea8955aaf8534906",
+    "ra": 70.7069902531,
+    "decl": 66.7355528139
+   },
+   {
+    "target": "HIP43213",
+    "mjd": 57927.766747685186,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_66247_HIP43213_0017.gpuspec.0000.h5",
+    "md5sum": "0f729bffbd703dff99d4384b908f058c",
+    "ra": 132.0465788718,
+    "decl": 38.6060756949
+   },
+   {
+    "target": "HIP22498",
+    "mjd": 57927.70914351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_61271_HIP22498_0004.gpuspec.0000.h5",
+    "md5sum": "293af774aca7ea1ce51f292785aeea39",
+    "ra": 72.6065394756,
+    "decl": 63.3319398481
+   },
+   {
+    "target": "HIP43852",
+    "mjd": 57927.77087962963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_66604_HIP43852_0018.gpuspec.0000.h5",
+    "md5sum": "c92962b64d57598b309b122e6fe43fad",
+    "ra": 133.981585022,
+    "decl": 36.1961128177
+   },
+   {
+    "target": "HIP21854",
+    "mjd": 57927.705196759256,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_60929_HIP21854_0003.gpuspec.0000.h5",
+    "md5sum": "5e4b5ce239a24e03668c9e96605313b1",
+    "ra": 70.4940885906,
+    "decl": 65.0957513655
+   },
+   {
+    "target": "HIP43279",
+    "mjd": 57927.775,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_66960_HIP43279_0019.gpuspec.0000.h5",
+    "md5sum": "c82db8b5f2f15f70422c301818e729e5",
+    "ra": 132.2499183294,
+    "decl": 38.3452547105
+   },
+   {
+    "target": "HIP22498",
+    "mjd": 57927.701203703706,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_85/holding/spliced_blc1011121314151617_guppi_57927_60585_HIP22498_0002.gpuspec.0000.h5",
+    "md5sum": "17f0908ab3652494948dc73b8d27d12e",
+    "ra": 72.6066100756,
+    "decl": 63.3319432791
+   }
+  ]
+ },
+ {
+  "win_id": "P2-33",
+  "target": "HIP65420",
+  "chunk": 145,
+  "f_center": 1443.8583026201684,
+  "scans": [
+   {
+    "target": "HIP65420",
+    "mjd": 57465.30021990741,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_25939_HIP65420_0003.gpuspec.0000.h5",
+    "md5sum": "d302b9193a56624b9911c34b5ac192c2",
+    "ra": 201.1391416667,
+    "decl": -5.5138969444
+   },
+   {
+    "target": "HIP65420_OFF",
+    "mjd": 57465.30400462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_26267_HIP65420_OFF_0004.gpuspec.0000.h5",
+    "md5sum": "30ba8fce5dbbbc5a4ce5b14cb6a884b5",
+    "ra": 201.1391583333,
+    "decl": -3.5138905556
+   },
+   {
+    "target": "HIP65420",
+    "mjd": 57465.3078125,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_26595_HIP65420_0005.gpuspec.0000.h5",
+    "md5sum": "693ec4af435ce6c416ee84a4219fe3ef",
+    "ra": 201.1391541667,
+    "decl": -5.5138933333
+   },
+   {
+    "target": "HIP65420_OFF",
+    "mjd": 57465.3116087963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_26923_HIP65420_OFF_0006.gpuspec.0000.h5",
+    "md5sum": "0eefa5991f6c5dfc6d3e3a884c902fec",
+    "ra": 201.1391625,
+    "decl": -3.5138936111
+   },
+   {
+    "target": "HIP65420",
+    "mjd": 57465.31539351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_27251_HIP65420_0007.gpuspec.0000.h5",
+    "md5sum": "f476406a3aef7990458b24859b0a3bfb",
+    "ra": 201.1391583333,
+    "decl": -5.51389
+   },
+   {
+    "target": "HIP65420_OFF",
+    "mjd": 57465.319189814814,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_27579_HIP65420_OFF_0008.gpuspec.0000.h5",
+    "md5sum": "487fd9452a5a57bf8de31261759b7653",
+    "ra": 201.1391458333,
+    "decl": -3.5138877778
+   }
+  ],
+  "t4_pool": [
+   {
+    "target": "HIP65714",
+    "mjd": 57465.32297453703,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_27906_HIP65714_0009.gpuspec.0000.h5",
+    "md5sum": "e6e9c7888f6e427c7a05f2233ad302f7",
+    "ra": 202.0883041667,
+    "decl": -2.3155611111
+   },
+   {
+    "target": "HIP65714_OFF",
+    "mjd": 57465.32680555555,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_28236_HIP65714_OFF_0010.gpuspec.0000.h5",
+    "md5sum": "b53f5aec515d279ccb13d4bf705b5155",
+    "ra": 202.0883291667,
+    "decl": 0.3622255556
+   },
+   {
+    "target": "HIP65714",
+    "mjd": 57465.330625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_28566_HIP65714_0011.gpuspec.0000.h5",
+    "md5sum": "d73f545798a2b373d79720dad4a46f03",
+    "ra": 202.088325,
+    "decl": -2.3155522222
+   },
+   {
+    "target": "HIP65714_OFF",
+    "mjd": 57465.33443287037,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_28896_HIP65714_OFF_0012.gpuspec.0000.h5",
+    "md5sum": "af7a2892ed36f0e65a4072557b213515",
+    "ra": 202.088325,
+    "decl": 0.3622313889
+   },
+   {
+    "target": "HIP65714",
+    "mjd": 57465.33826388889,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_29226_HIP65714_0013.gpuspec.0000.h5",
+    "md5sum": "821843d2885614eb1bbf1d0425ad5329",
+    "ra": 202.0883166667,
+    "decl": -2.3155736111
+   },
+   {
+    "target": "HIP65714_OFF",
+    "mjd": 57465.34207175926,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_29556_HIP65714_OFF_0014.gpuspec.0000.h5",
+    "md5sum": "97d7a20f3f54c7bf52b64d19f391f3ed",
+    "ra": 202.0883333333,
+    "decl": 0.3622275
+   },
+   {
+    "target": "HIP66077",
+    "mjd": 57465.34642361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_29932_HIP66077_0015.gpuspec.0000.h5",
+    "md5sum": "f84d2cfdf9bd8bc4e38f21125c9d8799",
+    "ra": 203.1866625,
+    "decl": 16.8097166667
+   },
+   {
+    "target": "HIP66077_OFF",
+    "mjd": 57465.35025462963,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_30262_HIP66077_OFF_0016.gpuspec.0000.h5",
+    "md5sum": "47cfc260f9e5bee3801e6ffb99a70509",
+    "ra": 203.1866625,
+    "decl": 18.8097183333
+   },
+   {
+    "target": "HIP66077",
+    "mjd": 57465.3540625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_30592_HIP66077_0017.gpuspec.0000.h5",
+    "md5sum": "89d33ae9526d9739ae81b43fd1182c51",
+    "ra": 203.18665,
+    "decl": 16.80972
+   },
+   {
+    "target": "HIP66077_OFF",
+    "mjd": 57465.35789351852,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_30922_HIP66077_OFF_0018.gpuspec.0000.h5",
+    "md5sum": "51476469ac09ba1d2e0c42094ee96587",
+    "ra": 203.1866458333,
+    "decl": 18.8097102778
+   },
+   {
+    "target": "HIP66077",
+    "mjd": 57465.361712962964,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_31252_HIP66077_0019.gpuspec.0000.h5",
+    "md5sum": "dae97de98a9d87986f15862d844bb693",
+    "ra": 203.1866541667,
+    "decl": 16.8097216667
+   },
+   {
+    "target": "HIP66077_OFF",
+    "mjd": 57465.36552083334,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_98/holding/spliced_blc02030405_2bit_guppi_57465_31582_HIP66077_OFF_0020.gpuspec.0000.h5",
+    "md5sum": "f02f571d046dabe6c42dc319f4cb66f6",
+    "ra": 203.1866583333,
+    "decl": 18.8097152778
+   }
+  ]
+ }
+]

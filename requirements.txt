@@ -1,0 +1,14 @@
+aiohttp==3.14.5
+astropy==6.1.7
+blimpy==2.0.31
+fsspec==2026.9.0
+h5py==3.16.0
+hdf5plugin==7.1.0
+matplotlib==3.9.4
+numpy==1.26.4
+pandas==2.2.3
+requests==2.34.2
+scipy==1.13.1
+setigen==2.4.0
+setuptools==80.10.2
+turbo-seti==2.1.22

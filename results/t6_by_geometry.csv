@@ -1,0 +1,21 @@
+kind,geometry,snr,n,f3_events,any_turbo_hit
+T6_A,2^20 ch/coarse (GBT newer or Parkes),8,166,0,0
+T6_A,2^20 ch/coarse (GBT newer or Parkes),10,161,0,0
+T6_A,2^20 ch/coarse (GBT newer or Parkes),15,210,0,0
+T6_A,2^20 ch/coarse (GBT newer or Parkes),25,170,0,0
+T6_A,2^20 ch/coarse (GBT newer or Parkes),50,176,86,124
+T6_A,"GBT rev1A (1,033,216 ch/coarse)",8,122,0,0
+T6_A,"GBT rev1A (1,033,216 ch/coarse)",10,137,0,0
+T6_A,"GBT rev1A (1,033,216 ch/coarse)",15,132,0,0
+T6_A,"GBT rev1A (1,033,216 ch/coarse)",25,137,0,0
+T6_A,"GBT rev1A (1,033,216 ch/coarse)",50,125,38,76
+T6_B,2^20 ch/coarse (GBT newer or Parkes),8,188,0,0
+T6_B,2^20 ch/coarse (GBT newer or Parkes),10,159,0,1
+T6_B,2^20 ch/coarse (GBT newer or Parkes),15,188,0,2
+T6_B,2^20 ch/coarse (GBT newer or Parkes),25,180,0,2
+T6_B,2^20 ch/coarse (GBT newer or Parkes),50,168,20,112
+T6_B,"GBT rev1A (1,033,216 ch/coarse)",8,138,0,0
+T6_B,"GBT rev1A (1,033,216 ch/coarse)",10,129,0,0
+T6_B,"GBT rev1A (1,033,216 ch/coarse)",15,126,0,0
+T6_B,"GBT rev1A (1,033,216 ch/coarse)",25,120,0,0
+T6_B,"GBT rev1A (1,033,216 ch/coarse)",50,140,4,81

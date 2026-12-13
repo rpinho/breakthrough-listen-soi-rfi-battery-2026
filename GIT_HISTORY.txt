@@ -1,0 +1,1070 @@
+commit 0d76f59968852a2c5dcb00b5581996f087a6ad55
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:24:02-05:00
+
+    A7: disclose P24-06 public data missed by the catalog; referee round 3 files and wording
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ CITATION.cff                              |   2 +-
+ FREEZE_AMENDMENTS.md                      |  10 +++
+ LAUNCH_FACTS.md                           |   8 +-
+ PRIOR_ART.md                              |   5 +-
+ README.md                                 |   5 +-
+ REPORT.md                                 |  21 ++++--
+ referee/round3_prompt.txt                 |  21 ++++++
+ referee/round3_report.md                  |  96 ++++++++++++++++++++++++
+ referee/round3_response.md                |   8 ++
+ results/scorecard.csv                     | 120 +++++++++++++++---------------
+ results/scorecard_table.md                |   2 +-
+ results/sens_T1b_6.0_and_T4_10.csv        | 120 +++++++++++++++---------------
+ results/sens_T1b_narrow_6.0.csv           | 120 +++++++++++++++---------------
+ results/sens_T4_drift_consistent_only.csv | 120 +++++++++++++++---------------
+ results/sens_T4_per_candidate_1pct.csv    | 120 +++++++++++++++---------------
+ src/verdict.py                            |   5 ++
+ 16 files changed, 466 insertions(+), 317 deletions(-)
+
+commit b7ed2ba991ffd2d73aa71fccedfaa3024dbd5ac8
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:16:12-05:00
+
+    referee round 2 files; A6 note on cadences.json
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ FREEZE_AMENDMENTS.md      |   4 +-
+ referee/round2_prompt.txt |  21 ++++++++++
+ referee/round2_report.md  | 102 ++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 126 insertions(+), 1 deletion(-)
+
+commit 611eaeafd73f5fca72264053e286dd180294bf6b
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:15:55-05:00
+
+    A6: Parkes T4 pools exclude the cadence under test; wording per referee round 2
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ FREEZE_AMENDMENTS.md                      |  10 +
+ LAUNCH_FACTS.md                           |  26 +-
+ README.md                                 |  23 +-
+ REPORT.md                                 |  57 ++--
+ referee/round2_response.md                |   8 +
+ results/scorecard.csv                     |  22 +-
+ results/sens_T1b_6.0_and_T4_10.csv        |  16 +-
+ results/sens_T1b_narrow_6.0.csv           |  26 +-
+ results/sens_T4_drift_consistent_only.csv |  28 +-
+ results/sens_T4_per_candidate_1pct.csv    |  22 +-
+ results/t4_fixed.json                     | 540 +++---------------------------
+ src/catalog.py                            |   3 +-
+ src/posthoc_p20_02.py                     |   6 +-
+ src/t4_fix.py                             |   7 +
+ src/verdict.py                            |   4 +-
+ 15 files changed, 205 insertions(+), 593 deletions(-)
+
+commit 975b9976001d82f722c3442b01b316c27db23b0d
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:05:00-05:00
+
+    A5: referee round 1 corrections (drift precision, run C flags, signal-free windows, T4 origin, geometry, P20-02 frame test), docs
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ CITATION.cff                              |    9 +
+ FREEZE_AMENDMENTS.md                      |   28 +
+ LAUNCH_FACTS.md                           |   56 +
+ LICENSE                                   |  156 +
+ PRIOR_ART.md                              |   22 +-
+ README.md                                 |   52 +
+ README.md.cuts                            |    5 +
+ REPORT.md                                 |  319 +-
+ referee/round1_prompt.txt                 |   30 +
+ referee/round1_report.md                  |  190 +
+ referee/round1_response.md                |   13 +
+ results/calib_T1b_narrow.csv              |   14 +-
+ results/calib_T1b_wide.csv                |  294 +-
+ results/calib_T4.csv                      |  572 +--
+ results/cand/E17-01.json                  |    8 +-
+ results/cand/E17-02.json                  |    8 +-
+ results/cand/E17-03.json                  |    8 +-
+ results/cand/E17-04.json                  |    8 +-
+ results/cand/E17-05.json                  |    8 +-
+ results/cand/E17-06.json                  |    8 +-
+ results/cand/E17-07.json                  |    8 +-
+ results/cand/E17-08.json                  |    8 +-
+ results/cand/E17-10.json                  |    8 +-
+ results/cand/E17-11.json                  |    8 +-
+ results/cand/MLc1.json                    |    4 +-
+ results/cand/MLc2.json                    |    4 +-
+ results/cand/MLc6.json                    |    4 +-
+ results/cand/P20-01.json                  |   12 +-
+ results/cand/P20-02.json                  |   12 +-
+ results/cand/P20-03.json                  |   12 +-
+ results/cand/P20-04.json                  |   12 +-
+ results/cand/P20-05.json                  |   12 +-
+ results/cand/P20-06.json                  |   12 +-
+ results/cand/P20-07.json                  |   12 +-
+ results/cand/P20-08.json                  |   12 +-
+ results/cand/P20-09.json                  |   12 +-
+ results/cand/P20-10.json                  |   12 +-
+ results/cand/P20-12.json                  |   12 +-
+ results/cand/P24-01.json                  |   12 +-
+ results/cand/P24-02.json                  |   12 +-
+ results/cand/P24-03.json                  |   12 +-
+ results/cand/P24-04.json                  |   12 +-
+ results/cand/P24-05.json                  |   12 +-
+ results/cand/T21-03.json                  |   12 +-
+ results/cand/T21-04.json                  |   12 +-
+ results/phase2/phase2_events.csv          |    2 +-
+ results/posthoc_P20-02.json               |   29 +-
+ results/scorecard.csv                     |  120 +-
+ results/scorecard_table.md                |   60 +-
+ results/sens_T1b_6.0_and_T4_10.csv        |  120 +-
+ results/sens_T1b_narrow_6.0.csv           |  120 +-
+ results/sens_T4_drift_consistent_only.csv |   60 +
+ results/sens_T4_per_candidate_1pct.csv    |  120 +-
+ results/sensitivity.csv                   |    7 +
+ results/signal_free.json                  | 1092 ++---
+ results/t4_fixed.json                     | 7026 +++++++++++++++++++++++++++++
+ results/t6_by_geometry.csv                |   21 +
+ results/thresholds.json                   |    8 +-
+ run_batch2.sh                             |    2 +-
+ src/cache.py                              |   25 +
+ src/catalog.py                            |   41 +-
+ src/posthoc_p20_02.py                     |   26 +-
+ src/signal_free.py                        |   18 +-
+ src/t4_fix.py                             |   64 +
+ src/t6_geometry.py                        |   23 +
+ src/verdict.py                            |   47 +-
+ 66 files changed, 9485 insertions(+), 1614 deletions(-)
+
+commit 195834e63cb836954bad482580cbf000245ff26b
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T01:35:27-05:00
+
+    verdicts, sensitivity, Phase 2 unseal, post-hoc P20-02 check, REPORT
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ REPORT.md                                          |  188 +
+ STATUS.md                                          |   20 +-
+ ..._limit=500_target=HIP103388_telescopes=gbt.json |    1 +
+ ...ime-end=57554.39955_time-start=57550.39955.json |    1 +
+ ...ime-end=57554.40748_time-start=57550.40748.json |    1 +
+ ...ime-end=57554.41544_time-start=57550.41544.json |    1 +
+ data/fetch_log.csv                                 |   68 +
+ requirements.txt                                   |   14 +
+ results/cand/BLC1.json                             | 3012 ++++++++++
+ results/cand/P20-05.json                           | 4042 +++++++++++++
+ results/cand/P20-06.json                           | 2047 +++++++
+ results/cand/P20-07.json                           | 2042 +++++++
+ results/cand/P20-08.json                           | 4037 +++++++++++++
+ results/cand/P20-09.json                           | 6009 +++++++++++++++++++
+ results/cand/P20-10.json                           | 6026 +++++++++++++++++++
+ results/cand/P20-12.json                           | 6032 ++++++++++++++++++++
+ results/cand/T21-03.json                           | 2033 +++++++
+ results/fig_P20-02.png                             |  Bin 0 -> 859708 bytes
+ results/phase2/SEALED_injections.json              |  179 +
+ results/phase2/phase2_events.csv                   |    1 +
+ results/phase2/phase2_injections.csv               |   16 +
+ results/phase2/phase2_summary.json                 |   11 +
+ results/phase2/search.json                         |  497 ++
+ results/posthoc_P20-02.json                        |  144 +
+ results/scorecard.csv                              |   60 +
+ results/scorecard_table.md                         |   61 +
+ results/sens_T1b_6.0_and_T4_10.csv                 |   60 +
+ results/sens_T1b_narrow_6.0.csv                    |   60 +
+ results/sens_T4_per_candidate_1pct.csv             |   60 +
+ results/sensitivity.csv                            |   10 +
+ src/posthoc_p20_02.py                              |  114 +
+ src/report_tables.py                               |   12 +
+ src/verdict.py                                     |   39 +-
+ 33 files changed, 36879 insertions(+), 19 deletions(-)
+
+commit ca17f9d40ec61b97a501e1582789ca37defa1677
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T01:25:17-05:00
+
+    A4 pre-verdict: signal-free windows redrawn, thresholds by the frozen rule
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ FREEZE_AMENDMENTS.md             |   35 +
+ results/calib_T1b_narrow.csv     | 2242 +++++++++++++
+ results/calib_T1b_wide.csv       | 2242 +++++++++++++
+ results/calib_T4.csv             | 2242 +++++++++++++
+ results/signal_free.json         | 6762 ++++++++++++++++++++++++++++++++++++++
+ results/t6_completeness_grid.csv |    6 +
+ results/t6_injections.csv        | 3073 +++++++++++++++++
+ results/thresholds.json          |   49 +
+ src/blio.py                      |   36 +-
+ src/phase2.py                    |    1 -
+ src/signal_free.py               |   89 +
+ src/verdict.py                   |   16 +-
+ watchdog.sh                      |   12 +
+ 13 files changed, 16785 insertions(+), 20 deletions(-)
+
+commit 0b32b212ac0b1d418a41deb1efd8216e2ab69e8d
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T23:36:44-05:00
+
+    fixes: fsspec timeouts, BLC1 position picking caps; batch runner with locks
+
+ REPORT_methods_draft.md  |    35 +
+ data/fetch_log.csv       |   771 ++++
+ logs/E17-01.log          |   183 +
+ logs/E17-02.log          |   140 +
+ logs/E17-03.log          |    97 +
+ logs/E17-04.log          |    97 +
+ logs/E17-05.log          |    97 +
+ logs/E17-06.log          |    66 +
+ logs/E17-07.log          |    97 +
+ logs/E17-08.log          |    97 +
+ logs/E17-10.log          |    97 +
+ logs/E17-11.log          |    97 +
+ logs/MLc3.log            |    26 +
+ logs/MLc4.log            |    97 +
+ logs/MLc5.log            |    97 +
+ logs/MLc6.log            |    97 +
+ logs/MLc7.log            |    97 +
+ logs/MLc8.log            |    85 +
+ logs/P20-01.log          |    85 +
+ logs/P20-02.log          |    85 +
+ logs/P20-03.log          |    85 +
+ logs/P20-04.log          |    85 +
+ logs/P20-05.log          |    21 +
+ logs/P24-01.log          |  1699 +++++++
+ logs/P24-02.log          |  1674 +++++++
+ logs/P24-03.log          |  1676 +++++++
+ logs/P24-04.log          |  1657 +++++++
+ logs/P24-05.log          |  1663 +++++++
+ logs/T21-03.log          |  7594 +++++++++++++++++++++++++++++++
+ logs/T21-04.log          |  6207 +++++++++++++++++++++++++
+ logs/batch.log           |     3 +
+ logs/batchA.log          |    16 +
+ logs/batchB.log          |     6 +
+ logs/blc1.log            |    16 +
+ logs/p2_prepare.log      | 10972 +++++++++++++++++++++++++++++++++++++++++++++
+ logs/prefetch.log        |   283 ++
+ logs/prefetch_0.log      |     1 +
+ logs/prefetch_1.log      |     1 +
+ logs/prefetch_2.log      |     1 +
+ logs/prefetch_3.log      |     1 +
+ logs/prefetch_4.log      |     1 +
+ logs/prefetch_5.log      |     1 +
+ results/cand/E17-01.json |  2522 +++++++++++
+ results/cand/E17-02.json |  1011 +++++
+ results/cand/E17-03.json |  1687 +++++++
+ results/cand/E17-04.json |  1203 +++++
+ results/cand/E17-05.json |  1863 ++++++++
+ results/cand/E17-06.json |  1203 +++++
+ results/cand/E17-07.json |  1923 ++++++++
+ results/cand/E17-08.json |  1742 +++++++
+ results/cand/E17-10.json |  2154 +++++++++
+ results/cand/E17-11.json |  2256 ++++++++++
+ results/cand/MLc3.json   |  2485 ++++++++++
+ results/cand/MLc4.json   |  2473 ++++++++++
+ results/cand/MLc5.json   |  1549 +++++++
+ results/cand/MLc6.json   |  2476 ++++++++++
+ results/cand/MLc7.json   |  2485 ++++++++++
+ results/cand/MLc8.json   |  2019 +++++++++
+ results/cand/P20-01.json |  2042 +++++++++
+ results/cand/P20-02.json |  2047 +++++++++
+ results/cand/P20-03.json |  2033 +++++++++
+ results/cand/P20-04.json |  2033 +++++++++
+ results/cand/P24-01.json |  2019 +++++++++
+ results/cand/P24-02.json |  2033 +++++++++
+ results/cand/P24-03.json |  2019 +++++++++
+ results/cand/P24-04.json |  2019 +++++++++
+ results/cand/P24-05.json |  2019 +++++++++
+ results/cand/T21-04.json |   317 ++
+ run_batch2.sh            |    15 +
+ src/blio.py              |     9 +-
+ src/prefetch.py          |    17 +-
+ src/score_blc1.py        |    10 +-
+ 72 files changed, 85875 insertions(+), 14 deletions(-)
+
+commit 076be4a3bee2fd8317b2d1fda788c787934ca4a3
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T21:27:16-05:00
+
+    fast raw-chunk fetch (byte-identical), prefetch
+
+ data/fetch_log.csv                                 |  125 +
+ ...3 T21-04 P24-01 P24-02 P24-03 P24-04 P24-05.log |    0
+ logs/MLc1.log                                      |  845 +++++++
+ logs/MLc2.log                                      |   97 +
+ logs/MLc3.log                                      |   71 +
+ logs/batch.log                                     |    2 +
+ logs/blc1.log                                      |   32 +
+ logs/p2_prepare.log                                |  229 ++
+ logs/prefetch.log                                  |    0
+ results/cand/MLc1.json                             | 2462 ++++++++++++++++++++
+ results/cand/MLc2.json                             | 2462 ++++++++++++++++++++
+ src/blio.py                                        |   76 +-
+ src/prefetch.py                                    |   54 +
+ 13 files changed, 6453 insertions(+), 2 deletions(-)
+
+commit 6d5aa7a61fc5e5adcaec311c1bcaaefdc37d82a1
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T20:51:27-05:00
+
+    memory-guard-safe injection loop, BLC1 0.5 MHz slice, batch runner with retries, Parkes 10cm cadences
+
+ ...mit=500_target=HIP113368_telescopes=parkes.json |    1 +
+ ...imit=500_target=HIP15330_telescopes=parkes.json |    1 +
+ ...imit=500_target=HIP56452_telescopes=parkes.json |    1 +
+ ...imit=500_target=HIP69454_telescopes=parkes.json |    1 +
+ ...ime-end=57845.26318_time-start=57845.06318.json |    1 +
+ ...ime-end=57906.05347_time-start=57905.85347.json |    1 +
+ ...ime-end=57926.05462_time-start=57925.85462.json |    1 +
+ ...ime-end=57959.07696_time-start=57958.87696.json |    1 +
+ ...ime-end=57960.42176_time-start=57960.22176.json |    1 +
+ ...ime-end=57962.15218_time-start=57961.95218.json |    1 +
+ ...ime-end=57982.93183_time-start=57982.73183.json |    1 +
+ ...ime-end=58006.26841_time-start=58006.06841.json |    1 +
+ ...ime-end=58007.35868_time-start=58007.15868.json |    1 +
+ data/cadences.json                                 | 1437 +++++++++++++++++++-
+ data/fetch_log.csv                                 |   13 +
+ logs/E17-06.log                                    |   62 +
+ logs/blc1.log                                      |   20 +
+ logs/p2_prepare.log                                |  937 +++++++++++++
+ run_batch.sh                                       |   12 +
+ src/catalog.py                                     |   48 +
+ src/score.py                                       |   29 +-
+ src/score_blc1.py                                  |    6 +-
+ 22 files changed, 2557 insertions(+), 20 deletions(-)
+
+commit e95be641e46bd6b5549b66c11e2092638c3a04c9
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T20:38:52-05:00
+
+    phase2 sampler (sample.json: metadata only), memory fixes, verdict.py
+
+ ..._limit=500_target=HIP100020_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100159_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP10019_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100241_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100363_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100448_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100475_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100777_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP10077_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP101501_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP10222_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP102836_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP102843_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP10285_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP10416_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP106488_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP106684_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP107727_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP108092_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP108806_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP108830_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109197_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109527_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109685_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109822_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109858_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109926_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP10998_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP110710_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP110951_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP111328_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP111850_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP112526_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP112762_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP112870_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP11331_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP11425_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP115401_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP115685_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP115779_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP115944_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP116186_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP116233_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP116433_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP116662_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP11699_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP11700_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP11707_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP117175_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP117212_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP117463_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP117473_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP117962_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP11974_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP12292_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP12618_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP12749_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13043_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13421_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13431_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP1343_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13487_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13494_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13584_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13597_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP1372_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP14404_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP14614_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP14632_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP14878_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP14954_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP15457_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP15648_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP15732_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP16045_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP16377_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP17178_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP18146_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP18955_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19135_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19249_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19255_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19451_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19591_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19616_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP19855_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP20237_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP20589_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP20692_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP20728_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP20904_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP21090_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP21932_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP22236_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP22676_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP22790_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP23049_telescopes=gbt.json |    1 +
+ ...ine_limit=500_target=HIP230_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP23411_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP23809_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP24094_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP2521_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP25368_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP25516_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP25650_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP2596_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP26037_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP26124_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP26213_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP28348_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP28614_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP28832_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP29492_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP29883_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP30393_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP31370_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP3183_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP3223_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP3273_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP3275_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP32838_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP32919_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP32987_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP33167_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP33226_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP33239_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP33428_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP34512_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP34705_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP34733_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP35008_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP35346_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP37035_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP3867_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP38712_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP38961_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP39792_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP4097_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP41613_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP41648_telescopes=gbt.json |    1 +
+ ...ine_limit=500_target=HIP418_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP42086_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP42346_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP43024_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP43419_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP43790_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP44229_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP44260_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP44901_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP44984_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP44998_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP45710_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP45813_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP45925_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP46339_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP46580_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP46702_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP47356_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP4788_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP48401_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP48614_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP48754_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP48988_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP49058_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP49532_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP49596_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP50351_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP50663_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP50743_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP50957_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP52187_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP52193_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP52525_telescopes=gbt.json |    1 +
+ ...ine_limit=500_target=HIP526_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5276_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP53175_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP53483_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP53641_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP53813_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP53824_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP54443_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP54444_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP55241_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5542_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5595_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP56376_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5645_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP56677_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP56682_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP56955_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP57780_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5787_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5820_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP58239_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP58458_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP59103_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP59490_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP59611_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP5965_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP59910_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP59942_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP60050_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP60060_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP60643_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP60661_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP60945_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP60946_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP61074_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP61637_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP6163_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP61641_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP61779_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP61802_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP63266_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP63341_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP63346_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP63406_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP63581_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP64527_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP64943_telescopes=gbt.json |    1 +
+ ...ine_limit=500_target=HIP649_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP65420_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP65515_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP65677_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP65803_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP65960_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP66080_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP66348_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP66509_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP66694_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP67315_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP67344_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP67501_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP67966_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP6829_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP68553_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP68593_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP69039_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP6915_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP69391_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP69684_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP69862_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP69876_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP70216_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP70652_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP71072_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP7109_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP71461_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP71827_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP71989_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP72817_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP73509_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP73695_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP73996_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP74020_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP74055_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP74150_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP74327_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP7513_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP75311_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP75651_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP76269_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP76375_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP77060_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP77233_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP78015_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP78072_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP78344_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP78383_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP78594_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP78902_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP79223_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP79304_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP81677_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP81718_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP82142_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP82655_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP83006_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP83027_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP83145_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP83401_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP83480_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP83988_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP84179_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP84203_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP84432_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP84500_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP84920_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP85086_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP85417_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP85585_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP85973_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87237_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87278_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87357_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87521_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87594_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87938_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP87958_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP88052_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP88124_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP88133_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP88681_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP89348_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP89792_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP90060_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP90998_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91044_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91136_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91203_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91234_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91315_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91430_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91605_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91768_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP92122_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP92573_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP9268_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP9283_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP93037_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP94634_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP94779_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP95300_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP95323_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP9598 _telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP96771_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP97232_telescopes=gbt.json |    1 +
+ ...ine_limit=500_target=HIP974_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP9764_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP97711_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP97882_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98036_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98416_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP9842_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98436_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98564_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98677_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98718_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP98885_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP99084_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP99702_telescopes=gbt.json |    1 +
+ ...ime-end=57437.18104_time-start=57436.78104.json |    1 +
+ ...ime-end=57445.79439_time-start=57445.39439.json |    1 +
+ ...ime-end=57445.88931_time-start=57445.48931.json |    1 +
+ ...ime-end=57455.20046_time-start=57454.80046.json |    1 +
+ ...ime-end=57455.62959_time-start=57455.22959.json |    1 +
+ ...ime-end=57455.70106_time-start=57455.30106.json |    1 +
+ ...ime-end=57457.80288_time-start=57457.40288.json |    1 +
+ ...ime-end=57459.52436_time-start=57459.12436.json |    1 +
+ ..._time-end=57464.9133_time-start=57464.5133.json |    1 +
+ ...ime-end=57465.50022_time-start=57465.10022.json |    1 +
+ ...bt_time-end=57486.824_time-start=57486.424.json |    1 +
+ ...ime-end=57507.94257_time-start=57507.54257.json |    1 +
+ ...ime-end=57507.99001_time-start=57507.59001.json |    1 +
+ ...ime-end=57508.44981_time-start=57508.04981.json |    1 +
+ ...ime-end=57509.02441_time-start=57508.62441.json |    1 +
+ ...ime-end=57509.09669_time-start=57508.69669.json |    1 +
+ ...ime-end=57512.00755_time-start=57511.60755.json |    1 +
+ ...ime-end=57512.59096_time-start=57512.19096.json |    1 +
+ ...ime-end=57514.08674_time-start=57513.68674.json |    1 +
+ ...ime-end=57514.67498_time-start=57514.27498.json |    1 +
+ ...ime-end=57514.74147_time-start=57514.34147.json |    1 +
+ ...ime-end=57514.74601_time-start=57514.34601.json |    1 +
+ ...ime-end=57516.19895_time-start=57515.79895.json |    1 +
+ ..._time-end=57516.8499_time-start=57516.4499.json |    1 +
+ ...ime-end=57520.10056_time-start=57519.70056.json |    1 +
+ ..._time-end=57521.7286_time-start=57521.3286.json |    1 +
+ ...ime-end=57522.42556_time-start=57522.02556.json |    1 +
+ ...ime-end=57523.95856_time-start=57523.55856.json |    1 +
+ ...ime-end=57525.84727_time-start=57525.44727.json |    1 +
+ ...ime-end=57525.93262_time-start=57525.53262.json |    1 +
+ ...ime-end=57526.98503_time-start=57526.58503.json |    1 +
+ ...ime-end=57529.68596_time-start=57529.28596.json |    1 +
+ ...bt_time-end=57530.128_time-start=57529.728.json |    1 +
+ ...ime-end=57530.18788_time-start=57529.78788.json |    1 +
+ ...ime-end=57530.76302_time-start=57530.36302.json |    1 +
+ ...ime-end=57532.24181_time-start=57531.84181.json |    1 +
+ ...ime-end=57532.24971_time-start=57531.84971.json |    1 +
+ ...ime-end=57532.27435_time-start=57531.87435.json |    1 +
+ ...ime-end=57532.96104_time-start=57532.56104.json |    1 +
+ ...bt_time-end=57534.144_time-start=57533.744.json |    1 +
+ ...ime-end=57536.21164_time-start=57535.81164.json |    1 +
+ ...ime-end=57536.82281_time-start=57536.42281.json |    1 +
+ ...ime-end=57537.36748_time-start=57536.96748.json |    1 +
+ ...ime-end=57543.31322_time-start=57542.91322.json |    1 +
+ ...ime-end=57543.38088_time-start=57542.98088.json |    1 +
+ ...ime-end=57543.38906_time-start=57542.98906.json |    1 +
+ ...ime-end=57544.14008_time-start=57543.74008.json |    1 +
+ ...ime-end=57549.17515_time-start=57548.77515.json |    1 +
+ ...ime-end=57549.33093_time-start=57548.93093.json |    1 +
+ ...ime-end=57549.36753_time-start=57548.96753.json |    1 +
+ ...ime-end=57550.03235_time-start=57549.63235.json |    1 +
+ ...ime-end=57550.09419_time-start=57549.69419.json |    1 +
+ ...ime-end=57550.12197_time-start=57549.72197.json |    1 +
+ ..._time-end=57557.8512_time-start=57557.4512.json |    1 +
+ ...ime-end=57557.87939_time-start=57557.47939.json |    1 +
+ ...ime-end=57572.09286_time-start=57571.69286.json |    1 +
+ ...ime-end=57572.17796_time-start=57571.77796.json |    1 +
+ ...ime-end=57578.22588_time-start=57577.82588.json |    1 +
+ ...ime-end=57578.31731_time-start=57577.91731.json |    1 +
+ ...ime-end=57584.26854_time-start=57583.86854.json |    1 +
+ ...ime-end=57584.34683_time-start=57583.94683.json |    1 +
+ ...ime-end=57584.99167_time-start=57584.59167.json |    1 +
+ ...ime-end=57585.07927_time-start=57584.67927.json |    1 +
+ ...ime-end=57585.10576_time-start=57584.70576.json |    1 +
+ ...ime-end=57585.67598_time-start=57585.27598.json |    1 +
+ ..._time-end=57585.7478_time-start=57585.3478.json |    1 +
+ ...ime-end=57587.40177_time-start=57587.00177.json |    1 +
+ ...ime-end=57587.45058_time-start=57587.05058.json |    1 +
+ ...ime-end=57587.45838_time-start=57587.05838.json |    1 +
+ ...ime-end=57587.53213_time-start=57587.13213.json |    1 +
+ ...ime-end=57591.36145_time-start=57590.96145.json |    1 +
+ ...ime-end=57592.84802_time-start=57592.44802.json |    1 +
+ ...ime-end=57598.30213_time-start=57597.90213.json |    1 +
+ ...ime-end=57598.34762_time-start=57597.94762.json |    1 +
+ ...ime-end=57601.49118_time-start=57601.09118.json |    1 +
+ ...ime-end=57601.51618_time-start=57601.11618.json |    1 +
+ ...ime-end=57601.52093_time-start=57601.12093.json |    1 +
+ ...ime-end=57606.13473_time-start=57605.73473.json |    1 +
+ ...ime-end=57613.81631_time-start=57613.41631.json |    1 +
+ ...ime-end=57613.82455_time-start=57613.42455.json |    1 +
+ ...ime-end=57613.90949_time-start=57613.50949.json |    1 +
+ ...ime-end=57613.93062_time-start=57613.53062.json |    1 +
+ ...ime-end=57614.47248_time-start=57614.07248.json |    1 +
+ ...ime-end=57614.50762_time-start=57614.10762.json |    1 +
+ ..._time-end=57619.3109_time-start=57618.9109.json |    1 +
+ ...ime-end=57619.37937_time-start=57618.97938.json |    1 +
+ ...ime-end=57619.99264_time-start=57619.59264.json |    1 +
+ ...ime-end=57620.67308_time-start=57620.27308.json |    1 +
+ ...ime-end=57620.73582_time-start=57620.33582.json |    1 +
+ ...ime-end=57622.44477_time-start=57622.04477.json |    1 +
+ ...ime-end=57622.46292_time-start=57622.06292.json |    1 +
+ ...ime-end=57622.50949_time-start=57622.10949.json |    1 +
+ ...ime-end=57627.01153_time-start=57626.61153.json |    1 +
+ ...ime-end=57640.48463_time-start=57640.08463.json |    1 +
+ ...ime-end=57640.53209_time-start=57640.13209.json |    1 +
+ ...ime-end=57641.67101_time-start=57641.27101.json |    1 +
+ ...ime-end=57641.73156_time-start=57641.33156.json |    1 +
+ ...ime-end=57643.02937_time-start=57642.62938.json |    1 +
+ ...ime-end=57643.06903_time-start=57642.66903.json |    1 +
+ ...ime-end=57645.74606_time-start=57645.34606.json |    1 +
+ ...ime-end=57645.84639_time-start=57645.44639.json |    1 +
+ ...ime-end=57645.89664_time-start=57645.49664.json |    1 +
+ ...ime-end=57650.89939_time-start=57650.49939.json |    1 +
+ ...ime-end=57654.42731_time-start=57654.02731.json |    1 +
+ ..._time-end=57658.1158_time-start=57657.7158.json |    1 +
+ ...ime-end=57658.14031_time-start=57657.74031.json |    1 +
+ ...ime-end=57659.31889_time-start=57658.91889.json |    1 +
+ ...ime-end=57659.33112_time-start=57658.93112.json |    1 +
+ ...ime-end=57659.38093_time-start=57658.98093.json |    1 +
+ ...ime-end=57660.28411_time-start=57659.88411.json |    1 +
+ ...ime-end=57662.46826_time-start=57662.06826.json |    1 +
+ ...ime-end=57662.47653_time-start=57662.07653.json |    1 +
+ ...ime-end=57665.23106_time-start=57664.83106.json |    1 +
+ ...ime-end=57668.15689_time-start=57667.75689.json |    1 +
+ ...ime-end=57671.00498_time-start=57670.60498.json |    1 +
+ ...ime-end=57671.09556_time-start=57670.69556.json |    1 +
+ ...ime-end=57671.12299_time-start=57670.72299.json |    1 +
+ ...ime-end=57677.10523_time-start=57676.70523.json |    1 +
+ ...ime-end=57677.14933_time-start=57676.74933.json |    1 +
+ ..._time-end=57677.2011_time-start=57676.8011.json |    1 +
+ ...ime-end=57677.65082_time-start=57677.25082.json |    1 +
+ ...ime-end=57677.84558_time-start=57677.44558.json |    1 +
+ ...ime-end=57680.40834_time-start=57680.00834.json |    1 +
+ ...ime-end=57683.24778_time-start=57682.84778.json |    1 +
+ ...ime-end=57684.10865_time-start=57683.70865.json |    1 +
+ ...ime-end=57684.11671_time-start=57683.71671.json |    1 +
+ ...ime-end=57684.12547_time-start=57683.72547.json |    1 +
+ ...ime-end=57710.95109_time-start=57710.55109.json |    1 +
+ ...ime-end=57741.58689_time-start=57741.18689.json |    1 +
+ ...ime-end=57746.19955_time-start=57745.79955.json |    1 +
+ ...ime-end=57749.71015_time-start=57749.31015.json |    1 +
+ ...ime-end=57750.39354_time-start=57749.99354.json |    1 +
+ ...ime-end=57755.09987_time-start=57754.69987.json |    1 +
+ ...ime-end=57755.24944_time-start=57754.84944.json |    1 +
+ ...ime-end=57804.13012_time-start=57803.73012.json |    1 +
+ ...ime-end=57804.80987_time-start=57804.40987.json |    1 +
+ ...ime-end=57809.51409_time-start=57809.11409.json |    1 +
+ ...ime-end=57873.18814_time-start=57872.78814.json |    1 +
+ ...ime-end=57873.19612_time-start=57872.79612.json |    1 +
+ ...ime-end=57901.72911_time-start=57901.32911.json |    1 +
+ ...ime-end=57903.95123_time-start=57903.55123.json |    1 +
+ ...ime-end=57927.92931_time-start=57927.52931.json |    1 +
+ ...ime-end=57927.98459_time-start=57927.58459.json |    1 +
+ ...ime-end=57928.68169_time-start=57928.28169.json |    1 +
+ ...ime-end=57928.69365_time-start=57928.29365.json |    1 +
+ ...ime-end=57928.75031_time-start=57928.35031.json |    1 +
+ ...ime-end=57955.34485_time-start=57954.94485.json |    1 +
+ ...ime-end=57955.37756_time-start=57954.97756.json |    1 +
+ ...ime-end=57956.81316_time-start=57956.41316.json |    1 +
+ ...ime-end=57957.43544_time-start=57957.03544.json |    1 +
+ ...ime-end=57957.45332_time-start=57957.05332.json |    1 +
+ ...ime-end=57957.57564_time-start=57957.17564.json |    1 +
+ ..._time-end=57972.3181_time-start=57971.9181.json |    1 +
+ ...ime-end=57972.39094_time-start=57971.99094.json |    1 +
+ ...ime-end=57993.25272_time-start=57992.85272.json |    1 +
+ ...ime-end=58010.79221_time-start=58010.39221.json |    1 +
+ ...ime-end=58065.11905_time-start=58064.71905.json |    1 +
+ ...ime-end=58453.03237_time-start=58452.63237.json |    1 +
+ ...ime-end=58457.82885_time-start=58457.42885.json |    1 +
+ ...ime-end=58809.78881_time-start=58809.38881.json |    1 +
+ ..._time-end=58809.8188_time-start=58809.4188.json |    1 +
+ ...ime-end=58809.89373_time-start=58809.49373.json |    1 +
+ ...ime-end=58832.33876_time-start=58831.93876.json |    1 +
+ ...ime-end=58832.40603_time-start=58832.00603.json |    1 +
+ ...ime-end=58832.45883_time-start=58832.05883.json |    1 +
+ ...ime-end=58832.49613_time-start=58832.09613.json |    1 +
+ ...ime-end=58833.74328_time-start=58833.34328.json |    1 +
+ ...ime-end=58833.89176_time-start=58833.49176.json |    1 +
+ ...ime-end=58844.32845_time-start=58843.92845.json |    1 +
+ ...ime-end=58844.48571_time-start=58844.08571.json |    1 +
+ ...ime-end=58847.86291_time-start=58847.46291.json |    1 +
+ ...arkes_time-end=58602.62_time-start=58602.4.json |    1 +
+ ...arkes_time-end=58602.8_time-start=58602.62.json |    1 +
+ ...arkes_time-end=58603.05_time-start=58602.8.json |    1 +
+ data/fetch_log.csv                                 |    3 +
+ logs/E17-06.log                                    |    0
+ results/phase2/sample.json                         | 4988 ++++++++++++++++++++
+ src/blio.py                                        |    2 +-
+ src/inject.py                                      |    6 +-
+ src/phase2.py                                      |  191 +
+ src/score.py                                       |    5 +-
+ src/score_blc1.py                                  |   12 +-
+ src/verdict.py                                     |  219 +
+ 524 files changed, 5929 insertions(+), 12 deletions(-)
+
+commit f942d3d94528b93d81d3af036a8372283ff58fd4
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T20:33:03-05:00
+
+    STATUS, BLC1 scorer, fil reader
+
+ STATUS.md          |  13 ++++
+ data/fetch_log.csv |   4 ++
+ logs/blc1.log      |   0
+ src/blio.py        |  83 ++++++++++++++++++++++
+ src/score_blc1.py  | 200 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 300 insertions(+)
+
+commit b7ac1a2130dd0f9e1a74fca019b4baf37d5645cb
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T20:30:45-05:00
+
+    A3 pre-outcome: BLC1 and Parkes test definitions; speed changes noted
+
+ FREEZE_AMENDMENTS.md |  21 ++++
+ data/fetch_log.csv   |  13 +++
+ src/inject.py        |  18 +++-
+ src/score.py         | 273 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ src/track.py         |   9 +-
+ src/turbo.py         |   2 +-
+ 6 files changed, 329 insertions(+), 7 deletions(-)
+
+commit c97be67dd60bb25fb40b2272a1d48266baf15378
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T20:00:00-05:00
+
+    A2 pre-outcome: S/N scale mapping, T1a/T1b/T4 bands, T6 layout; cadence matching (metadata only)
+
+ FREEZE_AMENDMENTS.md                               |   37 +
+ ...s=fine_limit=500_target=A00_telescopes=gbt.json |    1 +
+ ...s=fine_limit=500_target=C03_telescopes=gbt.json |    1 +
+ ...s=fine_limit=500_target=C05_telescopes=gbt.json |    1 +
+ ...s=fine_limit=500_target=C09_telescopes=gbt.json |    1 +
+ ...s=fine_limit=500_target=C11_telescopes=gbt.json |    1 +
+ ...ine_limit=500_target=GJ412B_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP100064_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP109176_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP116215_telescopes=gbt.json |    1 +
+ ..._limit=500_target=HIP118212_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP13402_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP1444_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP17147_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP20901_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP21556_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP22845_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP39826_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP44072_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP4436_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP45493_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP54677_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP56802_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP62207_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP65352_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP66704_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP74981_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=HIP7981_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP82860_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP91699_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP99427_telescopes=gbt.json |    1 +
+ ...e_limit=500_target=HIP99572_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=KOI1192_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=KOI1199_telescopes=gbt.json |    1 +
+ ...ne_limit=500_target=KOI1372_telescopes=gbt.json |    1 +
+ ..._limit=500_target=Kepler-30_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC154089169_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC241076290_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC281731203_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC284450803_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC409183335_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC459942762_telescopes=gbt.json |    1 +
+ ...mit=500_target=TIC470315428_telescopes=gbt.json |    1 +
+ ...imit=500_target=TIC78154865_telescopes=gbt.json |    1 +
+ ...ime-end=57438.93477_time-start=57434.93477.json |    1 +
+ ...ime-end=57438.93854_time-start=57434.93854.json |    1 +
+ ...ime-end=57438.94234_time-start=57434.94234.json |    1 +
+ ...ime-end=57438.94612_time-start=57434.94612.json |    1 +
+ ...ime-end=57438.94992_time-start=57434.94992.json |    1 +
+ ..._time-end=57438.9537_time-start=57434.9537.json |    1 +
+ ...ime-end=57458.03088_time-start=57454.03088.json |    1 +
+ ...ime-end=57461.39694_time-start=57457.39694.json |    1 +
+ ...ime-end=57516.47036_time-start=57512.47036.json |    1 +
+ ...ime-end=57516.47957_time-start=57512.47957.json |    1 +
+ ..._time-end=57516.4887_time-start=57512.4887.json |    1 +
+ ...ime-end=57519.10172_time-start=57515.10172.json |    1 +
+ ...ime-end=57519.11142_time-start=57515.11142.json |    1 +
+ ...ime-end=57519.12078_time-start=57515.12078.json |    1 +
+ ...ime-end=57524.15273_time-start=57520.15273.json |    1 +
+ ..._time-end=57524.6408_time-start=57520.6408.json |    1 +
+ ...ime-end=57524.65015_time-start=57520.65015.json |    1 +
+ ...ime-end=57524.65955_time-start=57520.65955.json |    1 +
+ ...ime-end=57525.25933_time-start=57521.25933.json |    1 +
+ ...bt_time-end=57525.803_time-start=57521.803.json |    1 +
+ ...ime-end=57531.38578_time-start=57527.38578.json |    1 +
+ ...ime-end=57531.39546_time-start=57527.39546.json |    1 +
+ ...ime-end=57531.40476_time-start=57527.40476.json |    1 +
+ ...bt_time-end=57543.689_time-start=57539.689.json |    1 +
+ ...ime-end=57545.10007_time-start=57541.10007.json |    1 +
+ ...ime-end=57545.11764_time-start=57541.11764.json |    1 +
+ ...ime-end=57545.76949_time-start=57541.76949.json |    1 +
+ ...ime-end=57545.77773_time-start=57541.77773.json |    1 +
+ ..._time-end=57545.7859_time-start=57541.7859.json |    1 +
+ ...ime-end=57546.59773_time-start=57542.59773.json |    1 +
+ ...ime-end=57579.97164_time-start=57575.97164.json |    1 +
+ ...ime-end=57579.97993_time-start=57575.97993.json |    1 +
+ ...ime-end=57579.98808_time-start=57575.98808.json |    1 +
+ ...ime-end=57608.57938_time-start=57604.57938.json |    1 +
+ ...ime-end=57630.37171_time-start=57626.37171.json |    1 +
+ ...ime-end=57630.37963_time-start=57626.37963.json |    1 +
+ ...ime-end=57630.38759_time-start=57626.38759.json |    1 +
+ ...ime-end=57638.78281_time-start=57634.78281.json |    1 +
+ ...ime-end=57652.63163_time-start=57648.63163.json |    1 +
+ ...ime-end=57666.92316_time-start=57662.92316.json |    1 +
+ ...ime-end=57682.17963_time-start=57678.17963.json |    1 +
+ ..._time-end=57703.5202_time-start=57699.5202.json |    1 +
+ ...ime-end=57703.52824_time-start=57699.52824.json |    1 +
+ ...ime-end=57703.53631_time-start=57699.53631.json |    1 +
+ ...ime-end=57754.90949_time-start=57750.90949.json |    1 +
+ ...ime-end=57754.96094_time-start=57750.96094.json |    1 +
+ ...ime-end=57805.93441_time-start=57801.93441.json |    1 +
+ ...ime-end=57826.98153_time-start=57822.98153.json |    1 +
+ ...ime-end=57826.98958_time-start=57822.98958.json |    1 +
+ ...ime-end=57828.51826_time-start=57824.51826.json |    1 +
+ ...ime-end=57828.52731_time-start=57824.52731.json |    1 +
+ ...ime-end=57828.53628_time-start=57824.53628.json |    1 +
+ ...ime-end=57897.42487_time-start=57893.42487.json |    1 +
+ ...ime-end=57897.43292_time-start=57893.43292.json |    1 +
+ ..._time-end=57897.4409_time-start=57893.4409.json |    1 +
+ ...ime-end=58012.42414_time-start=58008.42414.json |    1 +
+ ...ime-end=58012.43191_time-start=58008.43191.json |    1 +
+ ...ime-end=58012.43963_time-start=58008.43963.json |    1 +
+ ...ime-end=58225.69875_time-start=58221.69875.json |    1 +
+ ...ime-end=58225.70667_time-start=58221.70667.json |    1 +
+ ...ime-end=58225.71455_time-start=58221.71455.json |    1 +
+ ...ime-end=58846.10245_time-start=58842.10245.json |    1 +
+ ...ime-end=58846.10975_time-start=58842.10975.json |    1 +
+ ...ime-end=58846.11718_time-start=58842.11718.json |    1 +
+ ...ime-end=58862.72667_time-start=58858.72667.json |    1 +
+ ...ime-end=58862.73396_time-start=58858.73396.json |    1 +
+ ...ime-end=58862.74125_time-start=58858.74125.json |    1 +
+ ...ime-end=58870.45931_time-start=58866.45931.json |    1 +
+ ...ime-end=58870.46667_time-start=58866.46667.json |    1 +
+ ...ime-end=58870.47397_time-start=58866.47397.json |    1 +
+ ...ime-end=58899.25443_time-start=58895.25443.json |    1 +
+ ...ime-end=58899.26177_time-start=58895.26177.json |    1 +
+ ..._time-end=58899.2692_time-start=58895.2692.json |    1 +
+ data/cadences.json                                 | 6292 ++++++++++++++++++++
+ src/catalog.py                                     |  137 +
+ 119 files changed, 6582 insertions(+)
+
+commit e98552fb590d2bd7c9437b21fc92b71f6dec9372
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T19:54:56-05:00
+
+    candidate list (literature only), sign calibration: turboSETI drift sign = physical sign
+
+ data/candidates_literature.csv | 60 +++++++++++++++++++++++++++++
+ data/fetch_log.csv             |  3 ++
+ results/sign_calibration.json  | 86 ++++++++++++++++++++++++++++++++++++++++++
+ src/blio.py                    | 35 +++++++++++------
+ src/inject.py                  | 40 ++++++++++++++++++++
+ src/sign_calibration.py        | 29 ++++++++++++++
+ src/track.py                   | 63 +++++++++++++++++++++++++++++++
+ src/turbo.py                   | 46 ++++++++++++++++++++++
+ 8 files changed, 350 insertions(+), 12 deletions(-)
+
+commit 96a2bb8473805e2e8fb0e177c2b746f32a1665cf
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T19:46:06-05:00
+
+    A1 pre-outcome amendment (Ma snippet frequencies, MJDs, drift sign, BLC1 format)
+
+ .gitignore           |  1 +
+ FREEZE_AMENDMENTS.md | 17 +++++++++++++++++
+ 2 files changed, 18 insertions(+)
+
+commit 8e1fde9ae5b5475439a4fa6784a5d7a500af3879
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T19:45:49-05:00
+
+    PRIOR_ART, io + earth drift code
+
+ PRIOR_ART.md       |  50 ++++++++++++++++++++++++
+ src/blio.py        | 112 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ src/earth_drift.py |  39 +++++++++++++++++++
+ 3 files changed, 201 insertions(+)
+
+commit f9b6fbe64d9b6e27598d588b69e2976da2b785e4
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-12T19:44:36-05:00
+
+    FREEZE: battery, verdict rule, Phase 2 plan, RFI band list (before candidate data)
+
+ .gitignore         |   5 +++
+ FREEZE.md          | 125 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ data/rfi_bands.csv |  20 +++++++++
+ 3 files changed, 150 insertions(+)

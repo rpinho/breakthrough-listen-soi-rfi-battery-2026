@@ -1,0 +1,11 @@
+{
+ "n_windows": 33,
+ "n_injected": 15,
+ "n_recovered": 0,
+ "gate_n": 9,
+ "gate_recovery": 0.0,
+ "gate_pass": false,
+ "events_total": 0,
+ "events_real": 0,
+ "verdicts_real": {}
+}

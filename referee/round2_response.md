@@ -1,0 +1,8 @@
+# Response to referee round 2
+
+| Item | What we did |
+|---|---|
+| FATAL 1, Parkes pools | `t4_fix.py` drops pool scans of the cadence under test or of the candidate's own target (suffix-normalised); `catalog.py` builds Parkes pools the same way (A6). No replacement scans fetched: P20-09, P20-10, P20-12 are tested against the 6 remaining other-target scans (limitation stated in REPORT §3). Verdicts unchanged; P20-12 has no drift-consistent recurrence left; sensitivity regenerated. |
+| FATAL 2, public interpretation | README, LAUNCH_FACTS and REPORT now say "28 had a nearby ON hit, 26 triggered an indicator (4 by band only)", "rule outputs, not 26 identifications", name the run-A grid, call BLC1 "peaks near the predicted companions", and describe the design as written before the data and later amended (title changed from "pre-registered"). Pardo is described as a recovery comparison. Phase 2 gate failure and the post-hoc status of P20-02 kept. |
+| NON-FATAL 3 | T4 denominator 1,638; P20-02 T4 maximum 5.1; fourth HIP 103388 scan described from the rows; 136 s ends at the first window fetch; 36 two-block reads; rev 1A 2.973 MHz; ratio over 485 hits incl. Parkes; run C denominators and endpoint (E17-02 17, E17-06 0/20 despite ON hits, BLC1 single-scan); BLC1 deviations from A3; Price docstring; evidence column for LIKELY rows; first-scan drift step disclosed; NOT_REDETECTED definition. Drift ratios per candidate are in results/cand/*.json (snr_ratio_turbo_over_setigen). |
+| NON-FATAL 4 | verdict.py fails if the corrected T4 file is missing. Not done: per-range byte logging, slice hashes, Phase 2 dormant branches, strict JSON in score.py (bundled JSON is strict). |

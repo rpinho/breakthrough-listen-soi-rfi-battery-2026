@@ -1,0 +1,17 @@
+run,override,cand_id,frozen,sens,sens_basis
+T1b_narrow_6.0,"{""narrow"": 6.0}",MLc6,RFI SECURE,UNEXPLAINED,no RFI indicator from the battery
+T1b_narrow_6.0,"{""narrow"": 6.0}",P20-01,RFI SECURE,RFI LIKELY,OFF_NEAR_MISS
+T1b_narrow_6.0,"{""narrow"": 6.0}",P20-03,RFI SECURE,RFI LIKELY,IN_RFI_BAND
+T1b_6.0_and_T4_10,"{""narrow"": 6.0, ""t4"": 10.0}",MLc1,RFI LIKELY,RFI SECURE,RECURS
+T1b_6.0_and_T4_10,"{""narrow"": 6.0, ""t4"": 10.0}",MLc8,UNEXPLAINED,RFI SECURE,RECURS
+T1b_6.0_and_T4_10,"{""narrow"": 6.0, ""t4"": 10.0}",E17-11,RFI LIKELY,RFI SECURE,RECURS
+T1b_6.0_and_T4_10,"{""narrow"": 6.0, ""t4"": 10.0}",P20-01,RFI SECURE,RFI LIKELY,OFF_NEAR_MISS
+T1b_6.0_and_T4_10,"{""narrow"": 6.0, ""t4"": 10.0}",P24-01,RFI LIKELY,RFI SECURE,RECURS
+T1b_6.0_and_T4_10,"{""narrow"": 6.0, ""t4"": 10.0}",P24-04,RFI LIKELY,RFI SECURE,RECURS
+T4_drift_consistent_only,{},E17-03,RFI SECURE,RFI LIKELY,IN_RFI_BAND
+T4_drift_consistent_only,{},E17-05,RFI SECURE,RFI LIKELY,IN_RFI_BAND
+T4_drift_consistent_only,{},E17-06,RFI SECURE,RFI LIKELY,IN_RFI_BAND
+T4_drift_consistent_only,{},E17-07,RFI SECURE,RFI LIKELY,IN_RFI_BAND
+T4_drift_consistent_only,{},P20-05,RFI SECURE,UNEXPLAINED,no RFI indicator from the battery
+T4_drift_consistent_only,{},P20-06,RFI SECURE,UNEXPLAINED,no RFI indicator from the battery
+T4_drift_consistent_only,{},P20-08,RFI SECURE,RFI LIKELY,IN_RFI_BAND

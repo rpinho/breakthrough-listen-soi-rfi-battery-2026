@@ -1,0 +1,20 @@
+name,f_lo_mhz,f_hi_mhz,telescope,note
+Parkes mobile/aviation <1.2 GHz,700,1200,Parkes,"LTE/GSM, DME/ATC around Parkes; BLC1 band (Sheikh 2021)"
+DME/TACAN,960,1215,any,aviation navigation pulses
+ADS-B/SSR 1090,1087,1093,any,aircraft transponder
+GPS L5 / Galileo E5a / BeiDou B2a,1164,1189,any,GNSS
+Galileo E5b / BeiDou B2,1189,1214,any,GNSS
+GPS L2,1215.6,1239.6,any,GNSS (1227.60 +- 12)
+GLONASS L2,1242,1252,any,GNSS
+Galileo E6 / BeiDou B3,1258,1300,any,GNSS
+L-band radars,1215,1400,any,ARSR/long-range surveillance radars
+GBT L-band notch,1200,1341,GBT,receiver notch filter
+Inmarsat/Thuraya/MSS downlink,1518,1559,any,mobile satellite downlinks
+BeiDou B1 / Galileo E1 / GPS L1,1559,1592,any,GNSS (1575.42 +- 12)
+GLONASS L1,1593,1610,any,GNSS
+Iridium,1616,1626.5,any,satellite phone downlink/uplink
+MSS uplink (Inmarsat),1626.5,1660.5,any,mobile satellite uplinks
+GOES/NOAA/Meteor/MetOp,1670,1710,any,weather satellite downlinks
+GBT S-band notch,2300,2360,GBT,receiver notch filter (SDARS)
+SDARS (XM/Sirius),2320,2345,any,satellite radio
+2.4 GHz ISM / WiFi,2400,2483.5,any,ISM

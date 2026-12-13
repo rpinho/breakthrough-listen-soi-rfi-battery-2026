@@ -1,0 +1,86 @@
+{
+ "file": "https://bldata.berkeley.edu/pipeline/AGBT16B_999_33/holding/spliced_blc0001020304050607_guppi_57661_33091_HIP13402_0011.gpuspec.0000.h5",
+ "foff_mhz": -2.7939677238464355e-06,
+ "rows": [
+  {
+   "planted_drift": 0.5,
+   "planted_f": 2050.7671875,
+   "turbo_drift": [
+    0.487891
+   ],
+   "turbo_snr": [
+    11.376127
+   ],
+   "turbo_freq": [
+    2050.767116
+   ],
+   "track_drift": 0.49625018589573155,
+   "track_snr": 46.92678797868852,
+   "track_f": 2050.767182931304
+  },
+  {
+   "planted_drift": -0.5,
+   "planted_f": 2051.0671875,
+   "turbo_drift": [
+    -0.497457
+   ],
+   "turbo_snr": [
+    11.46756
+   ],
+   "turbo_freq": [
+    2051.067261
+   ],
+   "track_drift": -0.49866474885566436,
+   "track_snr": 40.142729404360196,
+   "track_f": 2051.0671908035874
+  },
+  {
+   "planted_drift": 2.0,
+   "planted_f": 2051.6671875,
+   "turbo_drift": [
+    1.98983
+   ],
+   "turbo_snr": [
+    10.53942
+   ],
+   "turbo_freq": [
+    2051.666896
+   ],
+   "track_drift": 1.9981890777800508,
+   "track_snr": 42.07234394946219,
+   "track_f": 2051.667170226574
+  },
+  {
+   "planted_drift": -2.0,
+   "planted_f": 2051.9671875,
+   "turbo_drift": [
+    -1.999396
+   ],
+   "turbo_snr": [
+    10.542687
+   ],
+   "turbo_freq": [
+    2051.96748
+   ],
+   "track_drift": -2.010170130497208,
+   "track_snr": 46.32965106399701,
+   "track_f": 2051.9672060385346
+  },
+  {
+   "planted_drift": 0.1,
+   "planted_f": 2052.2671875,
+   "turbo_drift": [
+    0.095665
+   ],
+   "turbo_snr": [
+    10.275375
+   ],
+   "turbo_freq": [
+    2052.267172
+   ],
+   "track_drift": 0.0944576160922832,
+   "track_snr": 44.18067979343621,
+   "track_f": 2052.267185971141
+  }
+ ]
+}

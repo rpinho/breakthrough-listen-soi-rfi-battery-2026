@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Breakthrough Listen signals of interest, re-checked with one RFI battery written down before the data"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-13
