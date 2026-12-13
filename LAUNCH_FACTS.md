@@ -1,7 +1,7 @@
 # Launch facts: Breakthrough Listen signals of interest, one RFI battery written down before the data
 
 Written 2026-12-13 by the seti_radio_1213 lane session. Every number below comes from a released file in this repository
-(DOI: see README badge). The orchestrator's brief for this lane says **nothing on X from this lane**. This file supplies facts only.
+(DOI: [10.5281/zenodo.25146704](https://doi.org/10.5281/zenodo.25146704); repo: https://github.com/rpinho/breakthrough-listen-soi-rfi-battery-2026). The orchestrator's brief for this lane says **nothing on X from this lane**. This file supplies facts only.
 
 ## 1. The finding, in plain sentences
 
