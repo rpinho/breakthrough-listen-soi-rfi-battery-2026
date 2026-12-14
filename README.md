@@ -29,8 +29,9 @@ found (disclosed as post-outcome in `FREEZE_AMENDMENTS.md` A5 and A6).
 **The verdicts depend on choices.** With the frozen default OFF threshold (6.0 instead of the calibrated 3.8), three change. If a
 recurrence on another target must also match the candidate's drift, seven change (`REPORT.md` §4.4).
 
-**The pipeline was the weak link here.** turboSETI with BL's event filter, as we ran it, found none of 1,235 injected signals in our ON-only grid
-at setigen S/N 8 to 25, and 41% at S/N 50. Its noise estimate includes the bandpass. The referee showed that flattening the bandpass first helps a
+**The pipeline missed weak signals, as Choza et al. 2024 already showed.** turboSETI with BL's event filter, as we ran it, found none of 1,235 injected signals in our ON-only grid
+at setigen S/N 8 to 25, and 41% at S/N 50. Its noise estimate includes the bandpass, the bias Choza et al. 2024 measured (a turboSETI
+S/N of 10 behaves like a true S/N of about 33). The referee showed that flattening the bandpass first helps a
 lot, so this is about our configuration, not turboSETI in general. Our Phase 2 re-search of 33 random archive windows found nothing and
 also missed all 15 sealed injections. By our own rule that method is not validated, so it says nothing about what the archive holds.
 
@@ -39,8 +40,10 @@ also missed all 15 sealed injections. By our own rule that method is not validat
 - **It is not peer-reviewed.** An AI referee checked it blind in a clean room (see `referee/`). No human radio astronomer has reviewed it.
 - **UNEXPLAINED does not mean artificial.** It means this battery found no interference indicator.
 - **Most of this agrees with earlier work:** Margot et al. 2023 for Ma's signals (Pardo et al. 2025 also revisit them, as a recovery
-  comparison), Sheikh et al. 2021 for BLC1, and the original authors for the rest. What's new is one frozen battery across these families, with injection tests inside each candidate's own
-  data. See `PRIOR_ART.md`.
+  comparison), Sheikh et al. 2021 for BLC1, and the original authors for the rest. cold-case-seti had already run one written rule set
+  over Ma's 8, BLC1, Price 2020's follow-up list and Painter's six, with hidden test signals in the survey data, and it calls P24-06 local and P24-02/03 local
+  outside its rules. What's new here is the Enriquez and Traas events and Price's published example events scored one by one, and the frozen band test.
+  See `PRIOR_ART.md` (corrected in v1.0.2).
 
 ## Files
 

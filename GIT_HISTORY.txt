@@ -1,3 +1,35 @@
+commit 19c689c16f9c47dc8c9c12fb8b3f8b1ef033b482
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-14T15:00:07-05:00
+
+    v1.0.2: prior-art corrections (cold-case-seti scope and Painter comparison, Margot 2021, Choza 2024), refereed
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ LAUNCH_FACTS.md                     |  5 ++-
+ PRIOR_ART.md                        | 56 +++++++++++++++++++++++-----------
+ README.md                           | 11 ++++---
+ REPORT.md                           | 14 ++++++---
+ referee/round5_prompt.txt           | 10 ++++++
+ referee/round5_response.md          |  9 ++++++
+ referee/round5a_prior_art_report.md | 57 ++++++++++++++++++++++++++++++++++
+ referee/round5b_prior_art_report.md | 61 +++++++++++++++++++++++++++++++++++++
+ 8 files changed, 196 insertions(+), 27 deletions(-)
+
+commit 27012395eea925898a51dca20eb8dac26603152a
+Author: seti_radio_1213 lane <lane@localhost>
+Date:   2026-12-13T02:30:56-05:00
+
+    v1.0.1 released: 10.5281/zenodo.25146855 (concept 25146703)
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ LAUNCH_FACTS.md            |  2 +-
+ README.md                  |  2 +-
+ tools/zenodo_newversion.py | 19 +++++++++++++++++++
+ zenodo_receipt_v1.0.1.json |  8 ++++++++
+ 4 files changed, 29 insertions(+), 2 deletions(-)
+
 commit 9c5b8672a41bb10e4662e858b56eb9f0657a3416
 Author: seti_radio_1213 lane <lane@localhost>
 Date:   2026-12-13T02:29:47-05:00

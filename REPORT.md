@@ -138,7 +138,12 @@ none; at least one such case was wrong.
 - Enriquez 2017: the authors called all their events interference; our 10 scored rows are SECURE (9) or LIKELY (1).
 - Price 2020: the authors called all interference. Of our 11 scored rows, 9 are SECURE or LIKELY; P20-02 is UNEXPLAINED by the battery
   (see §5); P20-09 was not re-detected and its sensitivity is unknown. Painter et al. §V.5 also re-examine the eight GBT Price examples.
-- Painter 2024: the authors called all "likely RFI". Two of our five scored rows are LIKELY; P24-02 is UNEXPLAINED by the battery.
+- Painter 2024: the authors called all "likely RFI". Two of our five scored rows are LIKELY; three are UNEXPLAINED (P24-02; P24-03
+  and P24-05 not re-detected).
+  cold-case-seti (public before our freeze) ran all six: P24-01, P24-04 and P24-06 local by its rules (P24-06 in two OFF scans);
+  P24-02 and P24-03 open under its rules and judged local by the 1412.484 MHz line seen toward two stars 12 days apart and toward 17
+  other stars; P24-05 open. We find that judgement plausible for P24-02 and P24-03 but did not check it; our scorecard is unchanged
+  (added in v1.0.2, see PRIOR_ART.md).
 
 ### 4.3 Population tests (descriptive)
 
@@ -175,8 +180,9 @@ events (the pipeline drops zero drift). 22 of the 24 run-B false passes are at |
 S/N ratio is 0.21 (median; 10–90%: 0.20–0.27 over 485 matched run-A hits, GBT and Parkes; per-injection values in `results/cand/*.json`)
 and 0.92 on the BLC1 Parkes slice; it is measured only where turboSETI detected, so it is biased. Run C ran for 18 entries (20 trials
 each, 17 for E17-02; BLC1 140 single-scan trials); its endpoint is a matching filter-3 event, stricter than an ON hit (E17-06 scores 0/20
-although its injections were hit in the second and third ONs). BLC1 ON-scan recovery: 8/30 at S/N 10, 23/30 at 25 and 50. Choza et al. (2024) describe a related
-coarse-channel bias in turboSETI S/N; Margot et al. (2023) report ~6% recovery for a BL-style pipeline in a different experiment. Limits:
+although its injections were hit in the second and third ONs). BLC1 ON-scan recovery: 8/30 at S/N 10, 23/30 at 25 and 50. Choza et al. (2024, §III.1) measured this
+coarse-channel bias first: a turboSETI S/N of 10 behaves like a true S/N of about 33 (a ratio of about 0.30, not equal to our 0.21, which was
+measured differently), so our low completeness largely repeats their result; Margot et al. (2023) report ~6% recovery for a BL-style pipeline in a different experiment. Limits:
 idealised sinc² lines planted into integrated spectra (no smearing within an integration), and for older files the window crosses a
 coarse-channel boundary.
 
@@ -238,7 +244,7 @@ mv results/cand results/cand_bundled && mkdir results/cand
 
 ## 8. Literature checked
 
-Ma et al. 2023 (Nat. Astron. 7, 492); Margot et al. 2023 (AJ 166, 206) and 2021 (AJ 161, 55); Smith et al. 2021 and Sheikh et al. 2021
+Ma et al. 2023 (Nat. Astron. 7, 492); Margot et al. 2023 (AJ 166, 206) and 2021 (AJ 161, 55; UCLA's own GBT data); Smith et al. 2021 and Sheikh et al. 2021
 (Nat. Astron. 5, 1148 and 1153); Enriquez et al. 2017; Price et al. 2020; Traas et al. 2021; Franz et al. 2022; Siemion et al. 2013; Gajjar
 et al. 2021; Painter et al. 2024/2025 (arXiv 2412.05786); Choza et al. 2024 (arXiv 2312.03943); Pardo et al. 2025 (arXiv 2505.03927);
 Sheikh et al. 2019; Li et al. 2023; setigen (Brzycki et al.); public repositories Phuderoso/seti-case-files, luizpersechini/cold-case-seti,

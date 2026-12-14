@@ -43,7 +43,10 @@ The standard BL pipeline, as we ran it, missed every injected signal of our ON-o
 - Never "26 signals confirmed as RFI" or "BLC1 verified". Say "26 of 28 triggered an interference indicator" and "peaks near the predicted companions".
 - Phase 2 is "method not validated", not "nothing there".
 - Most of this agrees with earlier work (Margot et al. 2023 for Ma's signals, Pardo et al. 2025 as a recovery comparison, Sheikh et al. 2021 for BLC1, the original authors for the rest).
-  What's new is one frozen battery applied to all of them, with injection tests inside each candidate's own data.
+  cold-case-seti had already run one written rule set over Ma's 8, BLC1, Price's follow-up list and Painter's six, with hidden test
+  signals in the survey data. What's new here is the Enriquez and Traas events and Price's published example events scored one by one,
+  and the frozen band test. Never call the battery
+  or the low turboSETI completeness a first (Choza et al. 2024).
 - AI agents did the work under Ricardo's direction. The referee was an AI. No human expert has reviewed it.
 
 ## 4. Sensitivities
